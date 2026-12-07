@@ -1,0 +1,25 @@
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: elastic_transform
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false

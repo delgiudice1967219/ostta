@@ -1,0 +1,4 @@
+- method=cell_energy_l1
+- corruption=brightness
+- seed=0
+- device=cuda

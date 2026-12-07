@@ -1,0 +1,73 @@
+[2026-06-29 19:09:54,638][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 2
+seed: 0
+n_diag: 12
+batch_size: 8
+device: cpu
+out_dir: /leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/221b16e3-4991-4428-826a-b69327bab466/scratchpad/tsne_smoke
+n_examples: 300
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: true
+
+[2026-06-29 19:09:55,006][__main__][INFO] - Loaded csID=300, csOOD=26032
+[2026-06-29 19:09:55,303][__main__][INFO] - Method=nova (frozen=False)
+[2026-06-29 19:09:56,417][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/221b16e3-4991-4428-826a-b69327bab466/scratchpad/tsne_smoke
+[2026-06-29 19:09:56,461][__main__][INFO] - Saved dump.npz (per-sample=False, features=True) to /leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/221b16e3-4991-4428-826a-b69327bab466/scratchpad/tsne_smoke
+[2026-06-29 19:09:56,461][__main__][INFO] - Summary:
+{
+  "n_points": 3,
+  "t0": 0,
+  "tT": 2,
+  "auroc": {
+    "t0": 0.7638888888888888,
+    "tT": 0.7638888888888888
+  },
+  "acc": {
+    "t0": 0.5,
+    "tT": 0.5
+  },
+  "fpr": {
+    "t0": 0.8333333333333334,
+    "tT": 0.8333333333333334
+  },
+  "oscr": {
+    "t0": 0.4097222222222222,
+    "tT": 0.4097222222222222
+  },
+  "norm_gap_l2": {
+    "t0": 0.15851116180419922,
+    "tT": 0.16820573806762695
+  },
+  "norm_gap_l1": {
+    "t0": -0.9257526397705078,
+    "tT": -0.8565177917480469
+  },
+  "maxcos_id": {
+    "t0": 0.4893699884414673,
+    "tT": 0.4894779622554779
+  },
+  "maxcos_ood": {
+    "t0": 0.38917312026023865,
+    "tT": 0.3898099958896637
+  },
+  "conf_ood": {
+    "t0": 0.7133263945579529,
+    "tT": 0.7148489952087402
+  }
+}

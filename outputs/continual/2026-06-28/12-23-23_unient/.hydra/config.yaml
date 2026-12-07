@@ -1,0 +1,22 @@
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: true
+  frozen: false
+severity: 5
+ood_source: svhn_c
+n_examples: 120
+batch_csid: 40
+seed: 0
+svhnc_cache: false
+device: cpu
+out_dir: /leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/12a2d38c-00e8-42d2-9b7f-1307b8062a2a/scratchpad/unient_continual_smoke
+corruptions:
+- gaussian_noise

@@ -1,0 +1,12 @@
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 20
+T: 80
+seed: 0
+n_diag: 2000
+n_examples: 10000
+n_ood_examples: null
+batch_size: 200
+device: cuda
+out_dir: results/dyn_N20

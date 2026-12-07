@@ -1,0 +1,26 @@
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: impulse_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false

@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=jpeg_compression
+- seed=2
+- device=cuda

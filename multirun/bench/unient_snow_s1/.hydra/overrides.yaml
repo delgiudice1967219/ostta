@@ -1,0 +1,5 @@
+- method=unient
+- corruption=snow
+- seed=1
+- device=cuda
+- ++method.reliability_gate=False

@@ -1,0 +1,5 @@
+- method=unient
+- method.reliability_gate=False
+- corruption=glass_blur
+- seed=1
+- device=cuda

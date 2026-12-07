@@ -1,0 +1,5 @@
+- method=nova
+- method.lam=0.1
+- corruption=zoom_blur
+- seed=1
+- device=cuda

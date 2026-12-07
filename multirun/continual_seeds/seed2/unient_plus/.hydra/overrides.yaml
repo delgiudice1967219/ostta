@@ -1,0 +1,3 @@
+- method=unient_plus
+- device=cuda
+- seed=2

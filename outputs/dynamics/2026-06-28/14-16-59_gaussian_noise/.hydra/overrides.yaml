@@ -1,0 +1,2 @@
+- corruption=gaussian_noise
+- device=cuda

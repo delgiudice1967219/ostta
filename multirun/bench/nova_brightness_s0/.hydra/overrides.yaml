@@ -1,0 +1,4 @@
+- method=nova
+- corruption=brightness
+- seed=0
+- device=cuda

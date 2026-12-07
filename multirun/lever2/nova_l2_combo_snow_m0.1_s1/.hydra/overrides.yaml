@@ -1,0 +1,5 @@
+- method=nova_l2_combo
+- method.mu=0.1
+- corruption=snow
+- seed=1
+- device=cuda

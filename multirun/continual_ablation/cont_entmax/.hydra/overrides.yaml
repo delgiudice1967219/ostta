@@ -1,0 +1,3 @@
+- method=cont_entmax
+- device=cuda
+- seed=0

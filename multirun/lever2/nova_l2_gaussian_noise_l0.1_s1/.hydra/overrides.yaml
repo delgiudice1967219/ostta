@@ -1,0 +1,5 @@
+- method=nova_l2
+- method.lam=0.1
+- corruption=gaussian_noise
+- seed=1
+- device=cuda

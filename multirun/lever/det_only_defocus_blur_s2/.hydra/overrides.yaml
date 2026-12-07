@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=defocus_blur
+- seed=2
+- device=cuda

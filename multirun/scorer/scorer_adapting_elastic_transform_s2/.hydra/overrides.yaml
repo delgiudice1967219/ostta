@@ -1,0 +1,4 @@
+- method=cell_scorer_adapting
+- corruption=elastic_transform
+- seed=2
+- device=cuda

@@ -1,0 +1,26 @@
+method:
+  name: maxcos_perbatch_l1
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: glass_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false

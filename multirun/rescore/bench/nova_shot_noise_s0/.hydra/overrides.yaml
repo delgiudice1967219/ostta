@@ -1,0 +1,5 @@
+- method=nova
+- corruption=shot_noise
+- seed=0
+- device=cuda
+- ++dump_per_sample=True

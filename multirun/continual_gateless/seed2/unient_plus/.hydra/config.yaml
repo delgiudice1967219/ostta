@@ -1,0 +1,21 @@
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+severity: 5
+ood_source: svhn_c
+n_examples: 10000
+batch_csid: 100
+seed: 2
+svhnc_cache: true
+device: cuda
+out_dir: null
+corruptions: null

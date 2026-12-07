@@ -1,0 +1,3 @@
+- method=cell_novadet_entmax
+- corruption=gaussian_noise
+- device=cuda

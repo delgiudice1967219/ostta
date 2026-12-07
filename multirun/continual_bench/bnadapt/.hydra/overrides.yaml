@@ -1,0 +1,4 @@
+- method=bnadapt
+- device=cuda
+- seed=0
+- method.warmup_K=0

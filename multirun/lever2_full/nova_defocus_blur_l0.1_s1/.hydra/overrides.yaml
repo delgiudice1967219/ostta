@@ -1,0 +1,5 @@
+- method=nova
+- method.lam=0.1
+- corruption=defocus_blur
+- seed=1
+- device=cuda

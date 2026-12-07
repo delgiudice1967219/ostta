@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=snow
+- seed=1
+- device=cuda

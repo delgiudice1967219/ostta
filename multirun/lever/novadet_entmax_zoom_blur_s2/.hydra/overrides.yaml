@@ -1,0 +1,4 @@
+- method=cell_novadet_entmax
+- corruption=zoom_blur
+- seed=2
+- device=cuda

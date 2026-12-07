@@ -1,0 +1,3 @@
+- method=tent
+- corruption=motion_blur
+- device=cuda

@@ -1,0 +1,184 @@
+[2026-06-27 12:12:52,812][HYDRA] Launching 3 jobs locally
+[2026-06-27 12:12:52,813][HYDRA] 	#0 : method=bnadapt corruption=gaussian_noise device=cuda
+[2026-06-27 12:12:52,875][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+
+[2026-06-27 12:12:58,554][__main__][INFO] - Loaded csID=10000, csOOD=10000
+[2026-06-27 12:13:00,900][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-06-27 12:13:34,699][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/2026-06-27/12-12-52/bnadapt_gaussian_noise
+[2026-06-27 12:13:34,700][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.78296525,
+    "tT": 0.78296525
+  },
+  "acc": {
+    "t0": 0.7765000462532043,
+    "tT": 0.7765000462532043
+  },
+  "norm_gap_l2": {
+    "t0": 0.3352985382080078,
+    "tT": 0.3352985382080078
+  },
+  "norm_gap_l1": {
+    "t0": -1.9193973541259766,
+    "tT": -1.9193973541259766
+  },
+  "maxcos_id": {
+    "t0": 0.543101966381073,
+    "tT": 0.543101966381073
+  },
+  "maxcos_ood": {
+    "t0": 0.40543484687805176,
+    "tT": 0.40543484687805176
+  },
+  "conf_ood": {
+    "t0": 0.7024723291397095,
+    "tT": 0.7024723291397095
+  }
+}
+[2026-06-27 12:13:34,711][HYDRA] 	#1 : method=tent corruption=gaussian_noise device=cuda
+[2026-06-27 12:13:34,774][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+
+[2026-06-27 12:13:38,465][__main__][INFO] - Loaded csID=10000, csOOD=10000
+[2026-06-27 12:13:38,529][__main__][INFO] - Method=tent (frozen=False)
+[2026-06-27 12:13:58,556][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/2026-06-27/12-12-52/tent_gaussian_noise
+[2026-06-27 12:13:58,556][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7797377499999999,
+    "tT": 0.7140905
+  },
+  "acc": {
+    "t0": 0.7745000123977661,
+    "tT": 0.8165000677108765
+  },
+  "norm_gap_l2": {
+    "t0": 0.30278682708740234,
+    "tT": 0.9316835403442383
+  },
+  "norm_gap_l1": {
+    "t0": -2.0380802154541016,
+    "tT": 2.5952415466308594
+  },
+  "maxcos_id": {
+    "t0": 0.5429215431213379,
+    "tT": 0.5690373182296753
+  },
+  "maxcos_ood": {
+    "t0": 0.4018115997314453,
+    "tT": 0.55998295545578
+  },
+  "conf_ood": {
+    "t0": 0.6951723098754883,
+    "tT": 0.8798846006393433
+  }
+}
+[2026-06-27 12:13:58,567][HYDRA] 	#2 : method=nova corruption=gaussian_noise device=cuda
+[2026-06-27 12:13:58,629][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+
+[2026-06-27 12:14:02,286][__main__][INFO] - Loaded csID=10000, csOOD=10000
+[2026-06-27 12:14:02,395][__main__][INFO] - Method=nova (frozen=False)
+[2026-06-27 12:14:24,195][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/2026-06-27/12-12-52/nova_gaussian_noise
+[2026-06-27 12:14:24,196][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.78662075,
+    "tT": 0.9217865000000001
+  },
+  "acc": {
+    "t0": 0.7720000147819519,
+    "tT": 0.8010000586509705
+  },
+  "norm_gap_l2": {
+    "t0": 0.31681394577026367,
+    "tT": 2.4194276332855225
+  },
+  "norm_gap_l1": {
+    "t0": -2.0456504821777344,
+    "tT": 10.168840408325195
+  },
+  "maxcos_id": {
+    "t0": 0.5435889959335327,
+    "tT": 0.6051821708679199
+  },
+  "maxcos_ood": {
+    "t0": 0.39987680315971375,
+    "tT": 0.48036688566207886
+  },
+  "conf_ood": {
+    "t0": 0.6939681768417358,
+    "tT": 0.6512501239776611
+  }
+}

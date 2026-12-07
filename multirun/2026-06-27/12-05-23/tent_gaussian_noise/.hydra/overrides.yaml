@@ -1,0 +1,3 @@
+- method=tent
+- corruption=gaussian_noise
+- device=cuda

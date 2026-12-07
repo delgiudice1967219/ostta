@@ -1,0 +1,4 @@
+- method=cell_maxcos_perbatch_l1
+- corruption=frost
+- seed=2
+- device=cuda

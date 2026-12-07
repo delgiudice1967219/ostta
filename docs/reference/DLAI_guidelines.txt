@@ -1,0 +1,68 @@
+# Extracted from: /leonardo_work/IscrC_AIM/meldir/docs/guidelines (4).pdf
+# Pages: 3
+
+
+===== PAGE 1 =====
+DLAI 2025/2026 Project Guidelines 
+ 
+This a.y., the exam will be held exclusively in BYOP format (Bring Your Own Project). 
+Please read and follow these guidelines thoroughly. 
+1. Topics 
+Students do not need to email the professor to communicate the topic of their project. 
+Likewise, prior approval is not required, provided that the project clearly falls within one or 
+more of the following areas: 
+training dynamics                                              model merging 
+multitask learning                                              artificial life 
+optimization for deep learning                           gaming and AI 
+deep learning theory                                         distributed learning 
+representation learning                                     program synthesis 
+multimodal learning                                           quantization 
+language models                                               image/video generation 
+deep learning for audio                                      reasoning 
+If a project fits cleanly within these areas, students may proceed without requesting permission. 
+Projects are not allowed if they fall outside these areas or move primarily toward the following 
+application domains: 
+robotics                                               biomedical applications 
+time series forecasting                        graph learning 
+Gaussian splatting                              neural rendering 
+finance                                                sports 
+education                                            non-AI or non-ML topics 
+In borderline cases, students should contact the professor for clarification. 
+
+===== PAGE 2 =====
+2. Deliverables 
+The required deliverables for the project are: 
+●​ a link to the project repository 
+○​ the repository may be public or private 
+○​ if private, it must be shared with the professor and the teaching assistants 
+●​ a 2-page report prepared according to the fixed template available on the course page 
+●​ a statement describing the use of AI tools in the development of the project 
+The AI-use statement is mandatory. It is a new requirement this year, and it is not included in 
+the 2-page limit. Its length may be as long as necessary. Students should refer to the 
+instructions provided in the report template. 
+Reports that do not comply with the official template will be graded only up to the length 
+corresponding to the official template. Any material beyond the maximum permitted length will 
+be ignored. 
+3. Delivery method 
+Send all the material required in the previous section at the following email addresses, using the 
+the “[DLAI 2026] Project delivery” subject line: {rodola,strano,solombrino}@di.uniroma1.it 
+Sending your project to other email addresses might interfere with the grading process, so 
+please do NOT use different addresses from the provided ones. 
+4. Individual and group projects 
+The default format is a single-student project. 
+Group projects are also allowed, and no prior permission is needed. However, a larger team 
+is expected to produce a correspondingly larger project. Perceived match between project scale 
+and team size will be one of the grading criteria. 
+To account for this, the maximum report length (excluding AI statement, references and 
+appendix) increases by one page for each additional team member. For example: 
+●​ 1 student → 2 pages 
+●​ 2 students → 3 pages 
+●​ 3 students → 4 pages 
+and so on. 
+
+===== PAGE 3 =====
+5. Grading timeline 
+Projects will be graded only close to the official exam date for the selected session. Students 
+should therefore not request early grading. 
+A project will be graded only if the student is registered on Infostud for the chosen exam 
+session. 

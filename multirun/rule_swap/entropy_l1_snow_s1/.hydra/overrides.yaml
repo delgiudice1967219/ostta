@@ -1,0 +1,4 @@
+- method=cell_entropy_l1
+- corruption=snow
+- seed=1
+- device=cuda

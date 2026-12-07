@@ -1,0 +1,4 @@
+- method=bnadapt
+- corruption=motion_blur
+- seed=2
+- device=cuda

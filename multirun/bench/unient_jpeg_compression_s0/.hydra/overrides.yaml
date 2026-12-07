@@ -1,0 +1,5 @@
+- method=unient
+- corruption=jpeg_compression
+- seed=0
+- device=cuda
+- ++method.reliability_gate=False

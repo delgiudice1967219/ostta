@@ -1,0 +1,87 @@
+[2026-07-06 01:56:02,612][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: true
+dump_features: false
+
+[2026-07-06 01:56:02,937][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-06 01:56:03,744][__main__][INFO] - Method=unient (frozen=False)
+[2026-07-06 01:56:28,786][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_jpeg_compression_s0
+[2026-07-06 01:56:28,954][__main__][INFO] - Saved dump.npz (per-sample=True, features=False) to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_jpeg_compression_s0
+[2026-07-06 01:56:28,954][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8261942499999999,
+    "tT": 0.8995945000000001
+  },
+  "acc": {
+    "t0": 0.7925000190734863,
+    "tT": 0.8115000128746033
+  },
+  "fpr": {
+    "t0": 0.544,
+    "tT": 0.4095
+  },
+  "oscr": {
+    "t0": 0.6946595,
+    "tT": 0.7556652500000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.5796356201171875,
+    "tT": 1.500521183013916
+  },
+  "norm_gap_l1": {
+    "t0": -0.4138469696044922,
+    "tT": 4.658288955688477
+  },
+  "maxcos_id": {
+    "t0": 0.5499873757362366,
+    "tT": 0.5778704881668091
+  },
+  "maxcos_ood": {
+    "t0": 0.40691205859184265,
+    "tT": 0.4271421730518341
+  },
+  "conf_ood": {
+    "t0": 0.670793354511261,
+    "tT": 0.7003645300865173
+  },
+  "srccos_ood": {
+    "t0": 0.40649116039276123,
+    "tT": 0.4116230010986328
+  },
+  "cdist_id": {
+    "t0": 2.446570873260498,
+    "tT": 2.6645143032073975
+  },
+  "cdist_ood": {
+    "t0": 2.868701696395874,
+    "tT": 2.7637007236480713
+  }
+}

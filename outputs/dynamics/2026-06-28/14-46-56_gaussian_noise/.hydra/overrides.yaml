@@ -1,0 +1,4 @@
+- corruption=gaussian_noise
+- device=cuda
+- N=200
+- out_dir=results/dyn_N200

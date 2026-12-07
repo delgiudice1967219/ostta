@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=brightness
+- seed=2
+- device=cuda

@@ -1,0 +1,72 @@
+[2026-06-29 15:29:06,019][__main__][INFO] - Config:
+method:
+  name: det_only
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.0
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: glass_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:29:06,503][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:29:06,583][__main__][INFO] - Method=det_only (frozen=False)
+[2026-06-29 15:29:30,062][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever/det_only_glass_blur_s2
+[2026-06-29 15:29:30,062][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.6721155,
+    "tT": 0.668977
+  },
+  "acc": {
+    "t0": 0.703000009059906,
+    "tT": 0.7410000562667847
+  },
+  "fpr": {
+    "t0": 0.7255,
+    "tT": 0.6635
+  },
+  "oscr": {
+    "t0": 0.542171125,
+    "tT": 0.57557225
+  },
+  "norm_gap_l2": {
+    "t0": 0.3838510513305664,
+    "tT": 1.1939492225646973
+  },
+  "norm_gap_l1": {
+    "t0": -1.4322452545166016,
+    "tT": 3.3539466857910156
+  },
+  "maxcos_id": {
+    "t0": 0.49911874532699585,
+    "tT": 0.5281612873077393
+  },
+  "maxcos_ood": {
+    "t0": 0.4511646330356598,
+    "tT": 0.5992342829704285
+  },
+  "conf_ood": {
+    "t0": 0.7092822790145874,
+    "tT": 0.8715627789497375
+  }
+}

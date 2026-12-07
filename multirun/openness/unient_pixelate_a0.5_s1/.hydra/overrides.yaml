@@ -1,0 +1,6 @@
+- method=unient
+- corruption=pixelate
+- alpha=0.5
+- seed=1
+- device=cuda
+- ++method.reliability_gate=False

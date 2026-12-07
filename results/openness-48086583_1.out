@@ -1,0 +1,268 @@
+[2026-06-29 15:37:51,515][HYDRA] Launching 9 jobs locally
+[2026-06-29 15:37:51,515][HYDRA] 	#0 : method=nova corruption=fog alpha=0.25 seed=0 device=cuda
+[2026-06-29 15:37:51,578][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.25
+dump_per_sample: false
+
+[2026-06-29 15:37:52,398][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:37:57,510][HYDRA] 	#1 : method=nova corruption=fog alpha=0.25 seed=1 device=cuda
+[2026-06-29 15:37:57,577][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.25
+dump_per_sample: false
+
+[2026-06-29 15:37:58,103][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:38:02,259][HYDRA] 	#2 : method=nova corruption=fog alpha=0.25 seed=2 device=cuda
+[2026-06-29 15:38:02,324][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.25
+dump_per_sample: false
+
+[2026-06-29 15:38:02,851][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:38:06,999][HYDRA] 	#3 : method=nova corruption=fog alpha=0.5 seed=0 device=cuda
+[2026-06-29 15:38:07,063][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:38:07,359][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:38:11,506][HYDRA] 	#4 : method=nova corruption=fog alpha=0.5 seed=1 device=cuda
+[2026-06-29 15:38:11,574][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:38:11,868][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:38:16,025][HYDRA] 	#5 : method=nova corruption=fog alpha=0.5 seed=2 device=cuda
+[2026-06-29 15:38:16,089][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:38:16,383][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:38:20,529][HYDRA] 	#6 : method=nova corruption=fog alpha=0.75 seed=0 device=cuda
+[2026-06-29 15:38:20,593][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.75
+dump_per_sample: false
+
+[2026-06-29 15:38:20,884][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:38:25,043][HYDRA] 	#7 : method=nova corruption=fog alpha=0.75 seed=1 device=cuda
+[2026-06-29 15:38:25,109][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.75
+dump_per_sample: false
+
+[2026-06-29 15:38:25,401][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:38:29,548][HYDRA] 	#8 : method=nova corruption=fog alpha=0.75 seed=2 device=cuda
+[2026-06-29 15:38:29,614][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.75
+dump_per_sample: false
+
+[2026-06-29 15:38:29,912][__main__][INFO] - Loaded csID=10000, csOOD=26032
+Error executing job with overrides: ['method=nova', 'corruption=fog', 'alpha=0.25', 'seed=0', 'device=cuda']
+Traceback (most recent call last):
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/run.py", line 236, in main
+    run_pipeline(cfg, out_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/run.py", line 182, in run_pipeline
+    x_csid=x_csid[pools.csid_diag].to(device),
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+RuntimeError: CUDA error: uncorrectable ECC error encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

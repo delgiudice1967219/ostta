@@ -1,0 +1,7 @@
+- method=tent
+- corruption=snow
+- seed=0
+- dump_per_sample=True
+- device=cuda
+- method.marginal_lambda=0.0
+- method.warmup_K=10

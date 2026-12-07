@@ -1,0 +1,4 @@
+- method=cell_novadet_entmax
+- corruption=jpeg_compression
+- seed=2
+- device=cuda

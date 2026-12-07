@@ -1,0 +1,87 @@
+[2026-07-06 01:51:59,874][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: contrast
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: true
+dump_features: false
+
+[2026-07-06 01:52:00,187][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-06 01:52:00,856][__main__][INFO] - Method=unient (frozen=False)
+[2026-07-06 01:52:29,671][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_contrast_s0
+[2026-07-06 01:52:29,836][__main__][INFO] - Saved dump.npz (per-sample=True, features=False) to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_contrast_s0
+[2026-07-06 01:52:29,836][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.85114025,
+    "tT": 0.90122025
+  },
+  "acc": {
+    "t0": 0.8770000338554382,
+    "tT": 0.8880000710487366
+  },
+  "fpr": {
+    "t0": 0.4655,
+    "tT": 0.3635
+  },
+  "oscr": {
+    "t0": 0.785243375,
+    "tT": 0.830281875
+  },
+  "norm_gap_l2": {
+    "t0": 0.9898009300231934,
+    "tT": 1.8782157897949219
+  },
+  "norm_gap_l1": {
+    "t0": 1.3733024597167969,
+    "tT": 5.865245819091797
+  },
+  "maxcos_id": {
+    "t0": 0.5893195867538452,
+    "tT": 0.6166757345199585
+  },
+  "maxcos_ood": {
+    "t0": 0.42424893379211426,
+    "tT": 0.41668739914894104
+  },
+  "conf_ood": {
+    "t0": 0.6724663376808167,
+    "tT": 0.657139241695404
+  },
+  "srccos_ood": {
+    "t0": 0.4238875210285187,
+    "tT": 0.382893443107605
+  },
+  "cdist_id": {
+    "t0": 2.3442022800445557,
+    "tT": 2.5192818641662598
+  },
+  "cdist_ood": {
+    "t0": 2.9295802116394043,
+    "tT": 2.9001262187957764
+  }
+}

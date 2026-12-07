@@ -1,0 +1,5 @@
+- method=nova
+- corruption=shot_noise
+- seed=1
+- device=cuda
+- method.lam=0.075

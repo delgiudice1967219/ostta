@@ -1,0 +1,8 @@
+- method=unient
+- device=cpu
+- corruptions=[gaussian_noise]
+- n_examples=120
+- batch_csid=40
+- seed=0
+- svhnc_cache=false
+- out_dir=/leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/12a2d38c-00e8-42d2-9b7f-1307b8062a2a/scratchpad/unient_continual_smoke

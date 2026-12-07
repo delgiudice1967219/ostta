@@ -1,0 +1,3286 @@
+[2026-07-03 09:40:22,498][HYDRA] Launching 45 jobs locally
+[2026-07-03 09:40:22,499][HYDRA] 	#0 : method=nova_l2 method.lam=0.1 corruption=gaussian_noise seed=0 device=cuda
+[2026-07-03 09:40:22,561][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:40:23,721][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:40:27,039][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:42:03,735][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_gaussian_noise_l0.1_s0
+[2026-07-03 09:42:03,737][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.790510625,
+    "tT": 0.9635072499999999
+  },
+  "acc": {
+    "t0": 0.7705000638961792,
+    "tT": 0.7910000085830688
+  },
+  "fpr": {
+    "t0": 0.602,
+    "tT": 0.166
+  },
+  "oscr": {
+    "t0": 0.662686375,
+    "tT": 0.777051
+  },
+  "norm_gap_l2": {
+    "t0": 0.3564753532409668,
+    "tT": 3.552216053009033
+  },
+  "norm_gap_l1": {
+    "t0": -1.8464031219482422,
+    "tT": 16.840648651123047
+  },
+  "maxcos_id": {
+    "t0": 0.5426061153411865,
+    "tT": 0.5424628257751465
+  },
+  "maxcos_ood": {
+    "t0": 0.40105611085891724,
+    "tT": 0.40046426653862
+  },
+  "conf_ood": {
+    "t0": 0.6894789338111877,
+    "tT": 0.4368716776371002
+  }
+}
+[2026-07-03 09:42:03,755][HYDRA] 	#1 : method=nova_l2 method.lam=0.1 corruption=gaussian_noise seed=1 device=cuda
+[2026-07-03 09:42:03,881][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:42:04,237][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:42:05,140][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:43:12,610][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_gaussian_noise_l0.1_s1
+[2026-07-03 09:43:12,610][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.78048375,
+    "tT": 0.9652737499999999
+  },
+  "acc": {
+    "t0": 0.7665000557899475,
+    "tT": 0.7750000357627869
+  },
+  "fpr": {
+    "t0": 0.595,
+    "tT": 0.1635
+  },
+  "oscr": {
+    "t0": 0.648461875,
+    "tT": 0.7613472499999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.36452531814575195,
+    "tT": 3.579848527908325
+  },
+  "norm_gap_l1": {
+    "t0": -1.8202457427978516,
+    "tT": 16.81711196899414
+  },
+  "maxcos_id": {
+    "t0": 0.5449089407920837,
+    "tT": 0.5340787768363953
+  },
+  "maxcos_ood": {
+    "t0": 0.40715524554252625,
+    "tT": 0.39174848794937134
+  },
+  "conf_ood": {
+    "t0": 0.7030894160270691,
+    "tT": 0.42062801122665405
+  }
+}
+[2026-07-03 09:43:12,632][HYDRA] 	#2 : method=nova_l2 method.lam=0.1 corruption=gaussian_noise seed=2 device=cuda
+[2026-07-03 09:43:12,858][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:43:13,304][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:43:14,386][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:44:24,850][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_gaussian_noise_l0.1_s2
+[2026-07-03 09:44:24,850][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.791080625,
+    "tT": 0.9496827500000001
+  },
+  "acc": {
+    "t0": 0.7720000147819519,
+    "tT": 0.7895000576972961
+  },
+  "fpr": {
+    "t0": 0.583,
+    "tT": 0.2025
+  },
+  "oscr": {
+    "t0": 0.661252875,
+    "tT": 0.7688338750000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.39778661727905273,
+    "tT": 3.3701300621032715
+  },
+  "norm_gap_l1": {
+    "t0": -1.7120628356933594,
+    "tT": 15.739079475402832
+  },
+  "maxcos_id": {
+    "t0": 0.5461248755455017,
+    "tT": 0.5375210046768188
+  },
+  "maxcos_ood": {
+    "t0": 0.40375494956970215,
+    "tT": 0.41564759612083435
+  },
+  "conf_ood": {
+    "t0": 0.6952376961708069,
+    "tT": 0.4614993631839752
+  }
+}
+[2026-07-03 09:44:24,879][HYDRA] 	#3 : method=nova_l2 method.lam=0.1 corruption=shot_noise seed=0 device=cuda
+[2026-07-03 09:44:25,009][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: shot_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:44:25,474][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:44:26,933][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:45:40,801][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_shot_noise_l0.1_s0
+[2026-07-03 09:45:40,801][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8414675,
+    "tT": 0.9827797500000001
+  },
+  "acc": {
+    "t0": 0.8060000538825989,
+    "tT": 0.8215000629425049
+  },
+  "fpr": {
+    "t0": 0.5135,
+    "tT": 0.082
+  },
+  "oscr": {
+    "t0": 0.7176612499999999,
+    "tT": 0.8149863749999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.6954827308654785,
+    "tT": 3.9723854064941406
+  },
+  "norm_gap_l1": {
+    "t0": -0.21043014526367188,
+    "tT": 18.977787017822266
+  },
+  "maxcos_id": {
+    "t0": 0.5584954023361206,
+    "tT": 0.5515091419219971
+  },
+  "maxcos_ood": {
+    "t0": 0.3938940763473511,
+    "tT": 0.3829669952392578
+  },
+  "conf_ood": {
+    "t0": 0.668969988822937,
+    "tT": 0.3858273923397064
+  }
+}
+[2026-07-03 09:45:40,821][HYDRA] 	#4 : method=nova_l2 method.lam=0.1 corruption=shot_noise seed=1 device=cuda
+[2026-07-03 09:45:40,928][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: shot_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:45:41,330][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:45:42,418][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:46:51,443][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_shot_noise_l0.1_s1
+[2026-07-03 09:46:51,443][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.84274,
+    "tT": 0.9801645000000001
+  },
+  "acc": {
+    "t0": 0.7885000109672546,
+    "tT": 0.812000036239624
+  },
+  "fpr": {
+    "t0": 0.518,
+    "tT": 0.107
+  },
+  "oscr": {
+    "t0": 0.7040422500000001,
+    "tT": 0.80462425
+  },
+  "norm_gap_l2": {
+    "t0": 0.7430624961853027,
+    "tT": 3.991694927215576
+  },
+  "norm_gap_l1": {
+    "t0": -0.0458984375,
+    "tT": 19.19354248046875
+  },
+  "maxcos_id": {
+    "t0": 0.5611864924430847,
+    "tT": 0.5428701043128967
+  },
+  "maxcos_ood": {
+    "t0": 0.39683741331100464,
+    "tT": 0.40325477719306946
+  },
+  "conf_ood": {
+    "t0": 0.671546220779419,
+    "tT": 0.39383620023727417
+  }
+}
+[2026-07-03 09:46:51,464][HYDRA] 	#5 : method=nova_l2 method.lam=0.1 corruption=shot_noise seed=2 device=cuda
+[2026-07-03 09:46:51,597][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: shot_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:46:52,053][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:46:53,327][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:48:01,392][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_shot_noise_l0.1_s2
+[2026-07-03 09:48:01,392][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8495305000000001,
+    "tT": 0.9835972500000001
+  },
+  "acc": {
+    "t0": 0.8115000128746033,
+    "tT": 0.8260000348091125
+  },
+  "fpr": {
+    "t0": 0.505,
+    "tT": 0.089
+  },
+  "oscr": {
+    "t0": 0.724597125,
+    "tT": 0.8178256250000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.7965693473815918,
+    "tT": 4.100625991821289
+  },
+  "norm_gap_l1": {
+    "t0": 0.24176597595214844,
+    "tT": 19.554086685180664
+  },
+  "maxcos_id": {
+    "t0": 0.5616011023521423,
+    "tT": 0.5484219789505005
+  },
+  "maxcos_ood": {
+    "t0": 0.3946100175380707,
+    "tT": 0.39795807003974915
+  },
+  "conf_ood": {
+    "t0": 0.6639420390129089,
+    "tT": 0.38846486806869507
+  }
+}
+[2026-07-03 09:48:01,422][HYDRA] 	#6 : method=nova_l2 method.lam=0.1 corruption=impulse_noise seed=0 device=cuda
+[2026-07-03 09:48:01,530][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: impulse_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:48:02,087][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:48:03,722][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:49:15,835][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_impulse_noise_l0.1_s0
+[2026-07-03 09:49:15,835][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.73807775,
+    "tT": 0.901997125
+  },
+  "acc": {
+    "t0": 0.7065000534057617,
+    "tT": 0.737500011920929
+  },
+  "fpr": {
+    "t0": 0.631,
+    "tT": 0.3515
+  },
+  "oscr": {
+    "t0": 0.58528325,
+    "tT": 0.69668275
+  },
+  "norm_gap_l2": {
+    "t0": 0.4626498222351074,
+    "tT": 2.618635892868042
+  },
+  "norm_gap_l1": {
+    "t0": -0.34873199462890625,
+    "tT": 11.986272811889648
+  },
+  "maxcos_id": {
+    "t0": 0.5160298347473145,
+    "tT": 0.530724048614502
+  },
+  "maxcos_ood": {
+    "t0": 0.41264718770980835,
+    "tT": 0.4200659990310669
+  },
+  "conf_ood": {
+    "t0": 0.6967607736587524,
+    "tT": 0.5269154906272888
+  }
+}
+[2026-07-03 09:49:15,859][HYDRA] 	#7 : method=nova_l2 method.lam=0.1 corruption=impulse_noise seed=1 device=cuda
+[2026-07-03 09:49:15,998][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: impulse_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:49:16,806][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:49:18,634][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:50:26,524][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_impulse_noise_l0.1_s1
+[2026-07-03 09:50:26,524][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7384345,
+    "tT": 0.89483025
+  },
+  "acc": {
+    "t0": 0.706000030040741,
+    "tT": 0.7350000143051147
+  },
+  "fpr": {
+    "t0": 0.653,
+    "tT": 0.357
+  },
+  "oscr": {
+    "t0": 0.58213925,
+    "tT": 0.6919084999999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.45258188247680664,
+    "tT": 2.5859243869781494
+  },
+  "norm_gap_l1": {
+    "t0": -0.4264106750488281,
+    "tT": 11.711732864379883
+  },
+  "maxcos_id": {
+    "t0": 0.5174309611320496,
+    "tT": 0.5284684300422668
+  },
+  "maxcos_ood": {
+    "t0": 0.4160347580909729,
+    "tT": 0.42880597710609436
+  },
+  "conf_ood": {
+    "t0": 0.6989130973815918,
+    "tT": 0.5401942133903503
+  }
+}
+[2026-07-03 09:50:26,553][HYDRA] 	#8 : method=nova_l2 method.lam=0.1 corruption=impulse_noise seed=2 device=cuda
+[2026-07-03 09:50:26,694][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: impulse_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:50:27,307][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:50:28,986][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:51:43,942][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_impulse_noise_l0.1_s2
+[2026-07-03 09:51:43,942][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7558365,
+    "tT": 0.903409625
+  },
+  "acc": {
+    "t0": 0.7170000076293945,
+    "tT": 0.7505000233650208
+  },
+  "fpr": {
+    "t0": 0.659,
+    "tT": 0.345
+  },
+  "oscr": {
+    "t0": 0.597582125,
+    "tT": 0.7070482499999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.5250811576843262,
+    "tT": 2.5952706336975098
+  },
+  "norm_gap_l1": {
+    "t0": -0.029582977294921875,
+    "tT": 11.747482299804688
+  },
+  "maxcos_id": {
+    "t0": 0.5206931829452515,
+    "tT": 0.5366219878196716
+  },
+  "maxcos_ood": {
+    "t0": 0.4123646318912506,
+    "tT": 0.43039706349372864
+  },
+  "conf_ood": {
+    "t0": 0.6901939511299133,
+    "tT": 0.5383720993995667
+  }
+}
+[2026-07-03 09:51:43,969][HYDRA] 	#9 : method=nova_l2 method.lam=0.1 corruption=defocus_blur seed=0 device=cuda
+[2026-07-03 09:51:44,082][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: defocus_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:51:44,912][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:51:46,688][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:52:56,950][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_defocus_blur_l0.1_s0
+[2026-07-03 09:52:56,950][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.79711725,
+    "tT": 0.8354281250000001
+  },
+  "acc": {
+    "t0": 0.8385000228881836,
+    "tT": 0.8650000691413879
+  },
+  "fpr": {
+    "t0": 0.523,
+    "tT": 0.378
+  },
+  "oscr": {
+    "t0": 0.7149365000000001,
+    "tT": 0.768123375
+  },
+  "norm_gap_l2": {
+    "t0": 0.8543553352355957,
+    "tT": 3.1155028343200684
+  },
+  "norm_gap_l1": {
+    "t0": 0.3292884826660156,
+    "tT": 14.628632545471191
+  },
+  "maxcos_id": {
+    "t0": 0.5441238880157471,
+    "tT": 0.5328237414360046
+  },
+  "maxcos_ood": {
+    "t0": 0.4367443919181824,
+    "tT": 0.6939033269882202
+  },
+  "conf_ood": {
+    "t0": 0.6906273365020752,
+    "tT": 0.8097842335700989
+  }
+}
+[2026-07-03 09:52:56,980][HYDRA] 	#10 : method=nova_l2 method.lam=0.1 corruption=defocus_blur seed=1 device=cuda
+[2026-07-03 09:52:57,072][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: defocus_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:52:57,821][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:52:59,779][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:54:08,803][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_defocus_blur_l0.1_s1
+[2026-07-03 09:54:08,803][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7807172499999999,
+    "tT": 0.8380256250000001
+  },
+  "acc": {
+    "t0": 0.8235000371932983,
+    "tT": 0.8475000262260437
+  },
+  "fpr": {
+    "t0": 0.562,
+    "tT": 0.3935
+  },
+  "oscr": {
+    "t0": 0.694196,
+    "tT": 0.75534925
+  },
+  "norm_gap_l2": {
+    "t0": 0.8287644386291504,
+    "tT": 3.0924887657165527
+  },
+  "norm_gap_l1": {
+    "t0": 0.18989944458007812,
+    "tT": 14.251298904418945
+  },
+  "maxcos_id": {
+    "t0": 0.5403929948806763,
+    "tT": 0.5306993722915649
+  },
+  "maxcos_ood": {
+    "t0": 0.44192731380462646,
+    "tT": 0.6644912362098694
+  },
+  "conf_ood": {
+    "t0": 0.6985957622528076,
+    "tT": 0.7773356437683105
+  }
+}
+[2026-07-03 09:54:08,830][HYDRA] 	#11 : method=nova_l2 method.lam=0.1 corruption=defocus_blur seed=2 device=cuda
+[2026-07-03 09:54:08,977][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: defocus_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:54:09,870][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:54:11,749][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:55:24,386][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_defocus_blur_l0.1_s2
+[2026-07-03 09:55:24,386][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8066819999999999,
+    "tT": 0.8386782500000001
+  },
+  "acc": {
+    "t0": 0.8495000600814819,
+    "tT": 0.8725000619888306
+  },
+  "fpr": {
+    "t0": 0.5555,
+    "tT": 0.401
+  },
+  "oscr": {
+    "t0": 0.7240302500000001,
+    "tT": 0.77268925
+  },
+  "norm_gap_l2": {
+    "t0": 0.9133806228637695,
+    "tT": 3.065889596939087
+  },
+  "norm_gap_l1": {
+    "t0": 0.5495662689208984,
+    "tT": 14.199203491210938
+  },
+  "maxcos_id": {
+    "t0": 0.5482662320137024,
+    "tT": 0.5378895401954651
+  },
+  "maxcos_ood": {
+    "t0": 0.4390714466571808,
+    "tT": 0.676983118057251
+  },
+  "conf_ood": {
+    "t0": 0.6956384181976318,
+    "tT": 0.7886273860931396
+  }
+}
+[2026-07-03 09:55:24,420][HYDRA] 	#12 : method=nova_l2 method.lam=0.1 corruption=glass_blur seed=0 device=cuda
+[2026-07-03 09:55:24,557][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: glass_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:55:25,327][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:55:27,242][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:56:36,402][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_glass_blur_l0.1_s0
+[2026-07-03 09:56:36,402][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.64145025,
+    "tT": 0.6876757499999999
+  },
+  "acc": {
+    "t0": 0.7015000581741333,
+    "tT": 0.7270000576972961
+  },
+  "fpr": {
+    "t0": 0.7615,
+    "tT": 0.751
+  },
+  "oscr": {
+    "t0": 0.51897925,
+    "tT": 0.563957
+  },
+  "norm_gap_l2": {
+    "t0": 0.3059425354003906,
+    "tT": 1.2169413566589355
+  },
+  "norm_gap_l1": {
+    "t0": -1.7296772003173828,
+    "tT": 3.7288341522216797
+  },
+  "maxcos_id": {
+    "t0": 0.491809219121933,
+    "tT": 0.5029622912406921
+  },
+  "maxcos_ood": {
+    "t0": 0.45560941100120544,
+    "tT": 0.5094537138938904
+  },
+  "conf_ood": {
+    "t0": 0.7231629490852356,
+    "tT": 0.708343505859375
+  }
+}
+[2026-07-03 09:56:36,417][HYDRA] 	#13 : method=nova_l2 method.lam=0.1 corruption=glass_blur seed=1 device=cuda
+[2026-07-03 09:56:36,578][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: glass_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:56:37,520][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:56:39,402][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:57:50,896][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_glass_blur_l0.1_s1
+[2026-07-03 09:57:50,896][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.6390809999999999,
+    "tT": 0.6898303750000001
+  },
+  "acc": {
+    "t0": 0.690000057220459,
+    "tT": 0.7290000319480896
+  },
+  "fpr": {
+    "t0": 0.7555,
+    "tT": 0.7445
+  },
+  "oscr": {
+    "t0": 0.5176942499999999,
+    "tT": 0.569834
+  },
+  "norm_gap_l2": {
+    "t0": 0.30701303482055664,
+    "tT": 1.2624378204345703
+  },
+  "norm_gap_l1": {
+    "t0": -1.7660446166992188,
+    "tT": 3.9509449005126953
+  },
+  "maxcos_id": {
+    "t0": 0.4899473786354065,
+    "tT": 0.4939669966697693
+  },
+  "maxcos_ood": {
+    "t0": 0.4551422894001007,
+    "tT": 0.5028402209281921
+  },
+  "conf_ood": {
+    "t0": 0.7179975509643555,
+    "tT": 0.7011016607284546
+  }
+}
+[2026-07-03 09:57:50,924][HYDRA] 	#14 : method=nova_l2 method.lam=0.1 corruption=glass_blur seed=2 device=cuda
+[2026-07-03 09:57:51,041][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: glass_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:57:51,741][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:57:53,107][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 09:58:59,936][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_glass_blur_l0.1_s2
+[2026-07-03 09:58:59,936][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.6721155,
+    "tT": 0.7052165000000001
+  },
+  "acc": {
+    "t0": 0.703000009059906,
+    "tT": 0.7440000176429749
+  },
+  "fpr": {
+    "t0": 0.7255,
+    "tT": 0.6995
+  },
+  "oscr": {
+    "t0": 0.542171125,
+    "tT": 0.591242
+  },
+  "norm_gap_l2": {
+    "t0": 0.3838510513305664,
+    "tT": 1.328890323638916
+  },
+  "norm_gap_l1": {
+    "t0": -1.4322452545166016,
+    "tT": 4.249876022338867
+  },
+  "maxcos_id": {
+    "t0": 0.49911874532699585,
+    "tT": 0.5046120882034302
+  },
+  "maxcos_ood": {
+    "t0": 0.4511646330356598,
+    "tT": 0.5157081484794617
+  },
+  "conf_ood": {
+    "t0": 0.7092822790145874,
+    "tT": 0.7056122422218323
+  }
+}
+[2026-07-03 09:58:59,963][HYDRA] 	#15 : method=nova_l2 method.lam=0.1 corruption=motion_blur seed=0 device=cuda
+[2026-07-03 09:59:00,085][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 09:59:00,953][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 09:59:02,628][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:00:08,464][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_motion_blur_l0.1_s0
+[2026-07-03 10:00:08,464][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8001455,
+    "tT": 0.9157297499999999
+  },
+  "acc": {
+    "t0": 0.8655000329017639,
+    "tT": 0.8770000338554382
+  },
+  "fpr": {
+    "t0": 0.6115,
+    "tT": 0.325
+  },
+  "oscr": {
+    "t0": 0.729128,
+    "tT": 0.824727875
+  },
+  "norm_gap_l2": {
+    "t0": 0.6127448081970215,
+    "tT": 3.335191011428833
+  },
+  "norm_gap_l1": {
+    "t0": -0.07382011413574219,
+    "tT": 15.7400484085083
+  },
+  "maxcos_id": {
+    "t0": 0.5679860711097717,
+    "tT": 0.5618879795074463
+  },
+  "maxcos_ood": {
+    "t0": 0.431356281042099,
+    "tT": 0.5553396344184875
+  },
+  "conf_ood": {
+    "t0": 0.6984188556671143,
+    "tT": 0.6446346044540405
+  }
+}
+[2026-07-03 10:00:08,484][HYDRA] 	#16 : method=nova_l2 method.lam=0.1 corruption=motion_blur seed=1 device=cuda
+[2026-07-03 10:00:08,575][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:00:09,244][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:00:11,078][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:01:20,384][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_motion_blur_l0.1_s1
+[2026-07-03 10:01:20,384][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.78225425,
+    "tT": 0.919664
+  },
+  "acc": {
+    "t0": 0.8370000123977661,
+    "tT": 0.8520000576972961
+  },
+  "fpr": {
+    "t0": 0.637,
+    "tT": 0.3065
+  },
+  "oscr": {
+    "t0": 0.698585375,
+    "tT": 0.8097876250000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.552215576171875,
+    "tT": 3.348222255706787
+  },
+  "norm_gap_l1": {
+    "t0": -0.3733100891113281,
+    "tT": 15.845184326171875
+  },
+  "maxcos_id": {
+    "t0": 0.5626333355903625,
+    "tT": 0.5499148368835449
+  },
+  "maxcos_ood": {
+    "t0": 0.4340324401855469,
+    "tT": 0.542883574962616
+  },
+  "conf_ood": {
+    "t0": 0.7041527628898621,
+    "tT": 0.6314051747322083
+  }
+}
+[2026-07-03 10:01:20,411][HYDRA] 	#17 : method=nova_l2 method.lam=0.1 corruption=motion_blur seed=2 device=cuda
+[2026-07-03 10:01:20,557][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:01:21,205][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:01:23,390][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:02:31,821][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_motion_blur_l0.1_s2
+[2026-07-03 10:02:31,821][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.809779625,
+    "tT": 0.923754
+  },
+  "acc": {
+    "t0": 0.8660000562667847,
+    "tT": 0.8850000500679016
+  },
+  "fpr": {
+    "t0": 0.6165,
+    "tT": 0.3025
+  },
+  "oscr": {
+    "t0": 0.736589625,
+    "tT": 0.83869625
+  },
+  "norm_gap_l2": {
+    "t0": 0.6651573181152344,
+    "tT": 3.4120893478393555
+  },
+  "norm_gap_l1": {
+    "t0": 0.17209434509277344,
+    "tT": 16.150192260742188
+  },
+  "maxcos_id": {
+    "t0": 0.5681595802307129,
+    "tT": 0.5579885244369507
+  },
+  "maxcos_ood": {
+    "t0": 0.4276942014694214,
+    "tT": 0.5556879639625549
+  },
+  "conf_ood": {
+    "t0": 0.6924253106117249,
+    "tT": 0.6382341980934143
+  }
+}
+[2026-07-03 10:02:31,858][HYDRA] 	#18 : method=nova_l2 method.lam=0.1 corruption=zoom_blur seed=0 device=cuda
+[2026-07-03 10:02:32,011][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:02:32,903][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:02:34,627][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:03:48,442][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_zoom_blur_l0.1_s0
+[2026-07-03 10:03:48,443][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.82239525,
+    "tT": 0.9421047499999999
+  },
+  "acc": {
+    "t0": 0.8960000276565552,
+    "tT": 0.9045000672340393
+  },
+  "fpr": {
+    "t0": 0.5445,
+    "tT": 0.225
+  },
+  "oscr": {
+    "t0": 0.7722396249999999,
+    "tT": 0.869469625
+  },
+  "norm_gap_l2": {
+    "t0": 0.5138092041015625,
+    "tT": 3.4816412925720215
+  },
+  "norm_gap_l1": {
+    "t0": -1.363861083984375,
+    "tT": 16.221141815185547
+  },
+  "maxcos_id": {
+    "t0": 0.5890156626701355,
+    "tT": 0.5642943382263184
+  },
+  "maxcos_ood": {
+    "t0": 0.4261868894100189,
+    "tT": 0.5147513747215271
+  },
+  "conf_ood": {
+    "t0": 0.6955856084823608,
+    "tT": 0.56584632396698
+  }
+}
+[2026-07-03 10:03:48,470][HYDRA] 	#19 : method=nova_l2 method.lam=0.1 corruption=zoom_blur seed=1 device=cuda
+[2026-07-03 10:03:48,610][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:03:49,300][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:03:51,420][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:05:09,557][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_zoom_blur_l0.1_s1
+[2026-07-03 10:05:09,557][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8196304999999999,
+    "tT": 0.9508065
+  },
+  "acc": {
+    "t0": 0.8735000491142273,
+    "tT": 0.8845000267028809
+  },
+  "fpr": {
+    "t0": 0.5505,
+    "tT": 0.1975
+  },
+  "oscr": {
+    "t0": 0.755741,
+    "tT": 0.85620975
+  },
+  "norm_gap_l2": {
+    "t0": 0.4964866638183594,
+    "tT": 3.5115067958831787
+  },
+  "norm_gap_l1": {
+    "t0": -1.4560184478759766,
+    "tT": 16.196754455566406
+  },
+  "maxcos_id": {
+    "t0": 0.5873991250991821,
+    "tT": 0.5674723982810974
+  },
+  "maxcos_ood": {
+    "t0": 0.4255809485912323,
+    "tT": 0.4859884977340698
+  },
+  "conf_ood": {
+    "t0": 0.6923314332962036,
+    "tT": 0.5286813378334045
+  }
+}
+[2026-07-03 10:05:09,613][HYDRA] 	#20 : method=nova_l2 method.lam=0.1 corruption=zoom_blur seed=2 device=cuda
+[2026-07-03 10:05:09,735][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:05:10,471][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:05:12,499][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:06:23,612][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_zoom_blur_l0.1_s2
+[2026-07-03 10:06:23,612][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8385573749999999,
+    "tT": 0.9465885
+  },
+  "acc": {
+    "t0": 0.8895000219345093,
+    "tT": 0.8960000276565552
+  },
+  "fpr": {
+    "t0": 0.523,
+    "tT": 0.1985
+  },
+  "oscr": {
+    "t0": 0.7784528749999999,
+    "tT": 0.8640481250000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.5908646583557129,
+    "tT": 3.528409004211426
+  },
+  "norm_gap_l1": {
+    "t0": -1.0377082824707031,
+    "tT": 16.332599639892578
+  },
+  "maxcos_id": {
+    "t0": 0.5930196642875671,
+    "tT": 0.578018069267273
+  },
+  "maxcos_ood": {
+    "t0": 0.4223049581050873,
+    "tT": 0.5273911356925964
+  },
+  "conf_ood": {
+    "t0": 0.6845105290412903,
+    "tT": 0.5793376564979553
+  }
+}
+[2026-07-03 10:06:23,639][HYDRA] 	#21 : method=nova_l2 method.lam=0.1 corruption=snow seed=0 device=cuda
+[2026-07-03 10:06:23,839][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: snow
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:06:24,616][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:06:26,635][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:07:37,384][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_snow_l0.1_s0
+[2026-07-03 10:07:37,384][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7444135000000001,
+    "tT": 0.9133035
+  },
+  "acc": {
+    "t0": 0.8355000615119934,
+    "tT": 0.8600000143051147
+  },
+  "fpr": {
+    "t0": 0.6255,
+    "tT": 0.277
+  },
+  "oscr": {
+    "t0": 0.675597875,
+    "tT": 0.813041625
+  },
+  "norm_gap_l2": {
+    "t0": 0.042711734771728516,
+    "tT": 2.9235949516296387
+  },
+  "norm_gap_l1": {
+    "t0": -3.559072494506836,
+    "tT": 12.900586128234863
+  },
+  "maxcos_id": {
+    "t0": 0.5608740448951721,
+    "tT": 0.5678497552871704
+  },
+  "maxcos_ood": {
+    "t0": 0.42268264293670654,
+    "tT": 0.453406423330307
+  },
+  "conf_ood": {
+    "t0": 0.7153088450431824,
+    "tT": 0.5474963784217834
+  }
+}
+[2026-07-03 10:07:37,401][HYDRA] 	#22 : method=nova_l2 method.lam=0.1 corruption=snow seed=1 device=cuda
+[2026-07-03 10:07:37,498][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: snow
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:07:38,217][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:07:40,350][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:08:49,112][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_snow_l0.1_s1
+[2026-07-03 10:08:49,112][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.74168875,
+    "tT": 0.9074297499999999
+  },
+  "acc": {
+    "t0": 0.8135000467300415,
+    "tT": 0.8495000600814819
+  },
+  "fpr": {
+    "t0": 0.635,
+    "tT": 0.285
+  },
+  "oscr": {
+    "t0": 0.660853,
+    "tT": 0.804579625
+  },
+  "norm_gap_l2": {
+    "t0": 0.006333827972412109,
+    "tT": 2.888091564178467
+  },
+  "norm_gap_l1": {
+    "t0": -3.708986282348633,
+    "tT": 12.695511817932129
+  },
+  "maxcos_id": {
+    "t0": 0.5593805909156799,
+    "tT": 0.5655446648597717
+  },
+  "maxcos_ood": {
+    "t0": 0.4222399592399597,
+    "tT": 0.45920756459236145
+  },
+  "conf_ood": {
+    "t0": 0.713728666305542,
+    "tT": 0.5565047264099121
+  }
+}
+[2026-07-03 10:08:49,148][HYDRA] 	#23 : method=nova_l2 method.lam=0.1 corruption=snow seed=2 device=cuda
+[2026-07-03 10:08:49,377][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: snow
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:08:49,974][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:08:51,713][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:10:02,820][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_snow_l0.1_s2
+[2026-07-03 10:10:02,820][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.750251625,
+    "tT": 0.9161949999999999
+  },
+  "acc": {
+    "t0": 0.8380000591278076,
+    "tT": 0.8640000224113464
+  },
+  "fpr": {
+    "t0": 0.664,
+    "tT": 0.2815
+  },
+  "oscr": {
+    "t0": 0.67825575,
+    "tT": 0.8180795
+  },
+  "norm_gap_l2": {
+    "t0": 0.04514455795288086,
+    "tT": 2.9499595165252686
+  },
+  "norm_gap_l1": {
+    "t0": -3.5137710571289062,
+    "tT": 13.031709671020508
+  },
+  "maxcos_id": {
+    "t0": 0.5641207098960876,
+    "tT": 0.5663832426071167
+  },
+  "maxcos_ood": {
+    "t0": 0.4250660836696625,
+    "tT": 0.4504903554916382
+  },
+  "conf_ood": {
+    "t0": 0.7203486561775208,
+    "tT": 0.5361206531524658
+  }
+}
+[2026-07-03 10:10:02,847][HYDRA] 	#24 : method=nova_l2 method.lam=0.1 corruption=frost seed=0 device=cuda
+[2026-07-03 10:10:02,990][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:10:03,965][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:10:05,935][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:11:15,842][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_frost_l0.1_s0
+[2026-07-03 10:11:15,842][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.75346875,
+    "tT": 0.8983797500000001
+  },
+  "acc": {
+    "t0": 0.8260000348091125,
+    "tT": 0.8470000624656677
+  },
+  "fpr": {
+    "t0": 0.5765,
+    "tT": 0.283
+  },
+  "oscr": {
+    "t0": 0.6851703750000001,
+    "tT": 0.7995591249999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.1580367088317871,
+    "tT": 3.230806589126587
+  },
+  "norm_gap_l1": {
+    "t0": -2.939321517944336,
+    "tT": 14.87991714477539
+  },
+  "maxcos_id": {
+    "t0": 0.5625453591346741,
+    "tT": 0.5555814504623413
+  },
+  "maxcos_ood": {
+    "t0": 0.42119163274765015,
+    "tT": 0.48218080401420593
+  },
+  "conf_ood": {
+    "t0": 0.71012943983078,
+    "tT": 0.5529893040657043
+  }
+}
+[2026-07-03 10:11:15,858][HYDRA] 	#25 : method=nova_l2 method.lam=0.1 corruption=frost seed=1 device=cuda
+[2026-07-03 10:11:15,979][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:11:16,687][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:11:18,706][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:12:29,295][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_frost_l0.1_s1
+[2026-07-03 10:12:29,295][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7498585,
+    "tT": 0.877907
+  },
+  "acc": {
+    "t0": 0.8195000290870667,
+    "tT": 0.8330000638961792
+  },
+  "fpr": {
+    "t0": 0.5885,
+    "tT": 0.3205
+  },
+  "oscr": {
+    "t0": 0.6785523750000001,
+    "tT": 0.7770225
+  },
+  "norm_gap_l2": {
+    "t0": 0.08747673034667969,
+    "tT": 3.027428388595581
+  },
+  "norm_gap_l1": {
+    "t0": -3.2833251953125,
+    "tT": 13.723862648010254
+  },
+  "maxcos_id": {
+    "t0": 0.5633720755577087,
+    "tT": 0.5515066385269165
+  },
+  "maxcos_ood": {
+    "t0": 0.422621488571167,
+    "tT": 0.4918375015258789
+  },
+  "conf_ood": {
+    "t0": 0.7141246795654297,
+    "tT": 0.5743171572685242
+  }
+}
+[2026-07-03 10:12:29,335][HYDRA] 	#26 : method=nova_l2 method.lam=0.1 corruption=frost seed=2 device=cuda
+[2026-07-03 10:12:29,534][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:12:30,205][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:12:31,664][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:13:39,005][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_frost_l0.1_s2
+[2026-07-03 10:13:39,005][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7592695,
+    "tT": 0.8861375
+  },
+  "acc": {
+    "t0": 0.8190000653266907,
+    "tT": 0.8345000147819519
+  },
+  "fpr": {
+    "t0": 0.548,
+    "tT": 0.31
+  },
+  "oscr": {
+    "t0": 0.686412625,
+    "tT": 0.7834853749999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.16923189163208008,
+    "tT": 3.123616933822632
+  },
+  "norm_gap_l1": {
+    "t0": -2.9315032958984375,
+    "tT": 14.137292861938477
+  },
+  "maxcos_id": {
+    "t0": 0.5661803483963013,
+    "tT": 0.5589980483055115
+  },
+  "maxcos_ood": {
+    "t0": 0.423688143491745,
+    "tT": 0.4908342659473419
+  },
+  "conf_ood": {
+    "t0": 0.7120551466941833,
+    "tT": 0.5695037245750427
+  }
+}
+[2026-07-03 10:13:39,020][HYDRA] 	#27 : method=nova_l2 method.lam=0.1 corruption=fog seed=0 device=cuda
+[2026-07-03 10:13:39,117][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:13:39,900][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:13:41,522][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:14:52,698][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_fog_l0.1_s0
+[2026-07-03 10:14:52,698][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.907179875,
+    "tT": 0.9648939999999999
+  },
+  "acc": {
+    "t0": 0.8440000414848328,
+    "tT": 0.8635000586509705
+  },
+  "fpr": {
+    "t0": 0.3655,
+    "tT": 0.163
+  },
+  "oscr": {
+    "t0": 0.793544375,
+    "tT": 0.8451722500000001
+  },
+  "norm_gap_l2": {
+    "t0": 1.3679180145263672,
+    "tT": 4.018272399902344
+  },
+  "norm_gap_l1": {
+    "t0": 3.5736331939697266,
+    "tT": 19.686206817626953
+  },
+  "maxcos_id": {
+    "t0": 0.5695973038673401,
+    "tT": 0.5473148226737976
+  },
+  "maxcos_ood": {
+    "t0": 0.4018692076206207,
+    "tT": 0.5630605816841125
+  },
+  "conf_ood": {
+    "t0": 0.6383834481239319,
+    "tT": 0.5664642453193665
+  }
+}
+[2026-07-03 10:14:52,714][HYDRA] 	#28 : method=nova_l2 method.lam=0.1 corruption=fog seed=1 device=cuda
+[2026-07-03 10:14:52,898][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:14:53,415][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:14:55,146][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:16:02,684][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_fog_l0.1_s1
+[2026-07-03 10:16:02,684][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.9027975000000001,
+    "tT": 0.9585497500000001
+  },
+  "acc": {
+    "t0": 0.8500000238418579,
+    "tT": 0.8650000691413879
+  },
+  "fpr": {
+    "t0": 0.3645,
+    "tT": 0.1835
+  },
+  "oscr": {
+    "t0": 0.7931857499999999,
+    "tT": 0.8433897499999998
+  },
+  "norm_gap_l2": {
+    "t0": 1.3693017959594727,
+    "tT": 3.9023189544677734
+  },
+  "norm_gap_l1": {
+    "t0": 3.5234298706054688,
+    "tT": 19.17592430114746
+  },
+  "maxcos_id": {
+    "t0": 0.5687543153762817,
+    "tT": 0.5469239354133606
+  },
+  "maxcos_ood": {
+    "t0": 0.4054822027683258,
+    "tT": 0.578723132610321
+  },
+  "conf_ood": {
+    "t0": 0.645409345626831,
+    "tT": 0.5972033143043518
+  }
+}
+[2026-07-03 10:16:02,710][HYDRA] 	#29 : method=nova_l2 method.lam=0.1 corruption=fog seed=2 device=cuda
+[2026-07-03 10:16:02,842][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: fog
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:16:03,392][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:16:05,081][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:17:11,890][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_fog_l0.1_s2
+[2026-07-03 10:17:11,890][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.9130935,
+    "tT": 0.96189975
+  },
+  "acc": {
+    "t0": 0.8490000367164612,
+    "tT": 0.8735000491142273
+  },
+  "fpr": {
+    "t0": 0.3255,
+    "tT": 0.1765
+  },
+  "oscr": {
+    "t0": 0.799754125,
+    "tT": 0.85135925
+  },
+  "norm_gap_l2": {
+    "t0": 1.4039888381958008,
+    "tT": 4.039942264556885
+  },
+  "norm_gap_l1": {
+    "t0": 3.653596878051758,
+    "tT": 19.79021644592285
+  },
+  "maxcos_id": {
+    "t0": 0.5721048712730408,
+    "tT": 0.5517850518226624
+  },
+  "maxcos_ood": {
+    "t0": 0.4016062319278717,
+    "tT": 0.5687573552131653
+  },
+  "conf_ood": {
+    "t0": 0.6347396969795227,
+    "tT": 0.5733222961425781
+  }
+}
+[2026-07-03 10:17:11,913][HYDRA] 	#30 : method=nova_l2 method.lam=0.1 corruption=brightness seed=0 device=cuda
+[2026-07-03 10:17:12,108][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: brightness
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:17:13,038][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:17:14,906][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:18:29,313][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_brightness_l0.1_s0
+[2026-07-03 10:18:29,313][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.79953,
+    "tT": 0.9524899999999998
+  },
+  "acc": {
+    "t0": 0.8965000510215759,
+    "tT": 0.9065000414848328
+  },
+  "fpr": {
+    "t0": 0.5745,
+    "tT": 0.193
+  },
+  "oscr": {
+    "t0": 0.75365875,
+    "tT": 0.8787268749999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.14850330352783203,
+    "tT": 3.6070780754089355
+  },
+  "norm_gap_l1": {
+    "t0": -3.5165767669677734,
+    "tT": 16.527565002441406
+  },
+  "maxcos_id": {
+    "t0": 0.5948803424835205,
+    "tT": 0.5818741917610168
+  },
+  "maxcos_ood": {
+    "t0": 0.4203736186027527,
+    "tT": 0.47246843576431274
+  },
+  "conf_ood": {
+    "t0": 0.7100985646247864,
+    "tT": 0.5049774050712585
+  }
+}
+[2026-07-03 10:18:29,339][HYDRA] 	#31 : method=nova_l2 method.lam=0.1 corruption=brightness seed=1 device=cuda
+[2026-07-03 10:18:29,459][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: brightness
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:18:30,214][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:18:31,799][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:19:49,279][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_brightness_l0.1_s1
+[2026-07-03 10:19:49,279][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.79502075,
+    "tT": 0.948075
+  },
+  "acc": {
+    "t0": 0.8805000185966492,
+    "tT": 0.8895000219345093
+  },
+  "fpr": {
+    "t0": 0.567,
+    "tT": 0.1875
+  },
+  "oscr": {
+    "t0": 0.7430396250000001,
+    "tT": 0.86103125
+  },
+  "norm_gap_l2": {
+    "t0": 0.13428878784179688,
+    "tT": 3.6409969329833984
+  },
+  "norm_gap_l1": {
+    "t0": -3.4922008514404297,
+    "tT": 17.059642791748047
+  },
+  "maxcos_id": {
+    "t0": 0.5917461514472961,
+    "tT": 0.5696084499359131
+  },
+  "maxcos_ood": {
+    "t0": 0.42196011543273926,
+    "tT": 0.5161315202713013
+  },
+  "conf_ood": {
+    "t0": 0.7118334174156189,
+    "tT": 0.5361649990081787
+  }
+}
+[2026-07-03 10:19:49,301][HYDRA] 	#32 : method=nova_l2 method.lam=0.1 corruption=brightness seed=2 device=cuda
+[2026-07-03 10:19:49,445][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: brightness
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:19:49,985][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:19:51,814][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:21:04,879][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_brightness_l0.1_s2
+[2026-07-03 10:21:04,880][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.81861275,
+    "tT": 0.952276
+  },
+  "acc": {
+    "t0": 0.893000066280365,
+    "tT": 0.9045000672340393
+  },
+  "fpr": {
+    "t0": 0.549,
+    "tT": 0.1845
+  },
+  "oscr": {
+    "t0": 0.766860375,
+    "tT": 0.8759275000000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.22841405868530273,
+    "tT": 3.6462764739990234
+  },
+  "norm_gap_l1": {
+    "t0": -3.1498985290527344,
+    "tT": 16.878345489501953
+  },
+  "maxcos_id": {
+    "t0": 0.6004064679145813,
+    "tT": 0.5767872333526611
+  },
+  "maxcos_ood": {
+    "t0": 0.4185323119163513,
+    "tT": 0.4894202649593353
+  },
+  "conf_ood": {
+    "t0": 0.7009364366531372,
+    "tT": 0.510547399520874
+  }
+}
+[2026-07-03 10:21:04,906][HYDRA] 	#33 : method=nova_l2 method.lam=0.1 corruption=contrast seed=0 device=cuda
+[2026-07-03 10:21:05,059][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: contrast
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:21:06,048][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:21:08,160][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:22:17,096][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_contrast_l0.1_s0
+[2026-07-03 10:22:17,096][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.85114025,
+    "tT": 0.9375413750000001
+  },
+  "acc": {
+    "t0": 0.8770000338554382,
+    "tT": 0.8945000171661377
+  },
+  "fpr": {
+    "t0": 0.4655,
+    "tT": 0.1955
+  },
+  "oscr": {
+    "t0": 0.785243375,
+    "tT": 0.86343175
+  },
+  "norm_gap_l2": {
+    "t0": 0.9898009300231934,
+    "tT": 3.933152914047241
+  },
+  "norm_gap_l1": {
+    "t0": 1.3733024597167969,
+    "tT": 19.160676956176758
+  },
+  "maxcos_id": {
+    "t0": 0.5893195867538452,
+    "tT": 0.5721535682678223
+  },
+  "maxcos_ood": {
+    "t0": 0.42424893379211426,
+    "tT": 0.6271530985832214
+  },
+  "conf_ood": {
+    "t0": 0.6724663376808167,
+    "tT": 0.6759303212165833
+  }
+}
+[2026-07-03 10:22:17,127][HYDRA] 	#34 : method=nova_l2 method.lam=0.1 corruption=contrast seed=1 device=cuda
+[2026-07-03 10:22:17,306][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: contrast
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:22:18,033][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:22:19,889][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:23:30,824][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_contrast_l0.1_s1
+[2026-07-03 10:23:30,825][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.84427225,
+    "tT": 0.92441225
+  },
+  "acc": {
+    "t0": 0.8705000281333923,
+    "tT": 0.8805000185966492
+  },
+  "fpr": {
+    "t0": 0.4735,
+    "tT": 0.2165
+  },
+  "oscr": {
+    "t0": 0.775789625,
+    "tT": 0.8457817500000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.9862055778503418,
+    "tT": 3.8083536624908447
+  },
+  "norm_gap_l1": {
+    "t0": 1.4020977020263672,
+    "tT": 18.505184173583984
+  },
+  "maxcos_id": {
+    "t0": 0.5861664414405823,
+    "tT": 0.5688923597335815
+  },
+  "maxcos_ood": {
+    "t0": 0.42919132113456726,
+    "tT": 0.6329661011695862
+  },
+  "conf_ood": {
+    "t0": 0.6778090596199036,
+    "tT": 0.6949008107185364
+  }
+}
+[2026-07-03 10:23:30,842][HYDRA] 	#35 : method=nova_l2 method.lam=0.1 corruption=contrast seed=2 device=cuda
+[2026-07-03 10:23:31,034][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: contrast
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:23:31,915][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:23:33,759][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:24:41,315][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_contrast_l0.1_s2
+[2026-07-03 10:24:41,315][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8628731250000001,
+    "tT": 0.9155577500000001
+  },
+  "acc": {
+    "t0": 0.8830000162124634,
+    "tT": 0.8895000219345093
+  },
+  "fpr": {
+    "t0": 0.432,
+    "tT": 0.2435
+  },
+  "oscr": {
+    "t0": 0.796278,
+    "tT": 0.8443375
+  },
+  "norm_gap_l2": {
+    "t0": 1.0380072593688965,
+    "tT": 3.742048978805542
+  },
+  "norm_gap_l1": {
+    "t0": 1.6082687377929688,
+    "tT": 18.27719497680664
+  },
+  "maxcos_id": {
+    "t0": 0.5922559499740601,
+    "tT": 0.5719548463821411
+  },
+  "maxcos_ood": {
+    "t0": 0.42469313740730286,
+    "tT": 0.647490382194519
+  },
+  "conf_ood": {
+    "t0": 0.6718669533729553,
+    "tT": 0.7100704312324524
+  }
+}
+[2026-07-03 10:24:41,344][HYDRA] 	#36 : method=nova_l2 method.lam=0.1 corruption=elastic_transform seed=0 device=cuda
+[2026-07-03 10:24:41,521][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: elastic_transform
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:24:42,267][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:24:44,289][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:25:53,751][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_elastic_transform_l0.1_s0
+[2026-07-03 10:25:53,752][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8195804999999999,
+    "tT": 0.9496352499999999
+  },
+  "acc": {
+    "t0": 0.7820000648498535,
+    "tT": 0.7945000529289246
+  },
+  "fpr": {
+    "t0": 0.5225,
+    "tT": 0.242
+  },
+  "oscr": {
+    "t0": 0.6866456249999999,
+    "tT": 0.7726252499999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.7292804718017578,
+    "tT": 3.3382441997528076
+  },
+  "norm_gap_l1": {
+    "t0": 1.5659351348876953,
+    "tT": 16.151958465576172
+  },
+  "maxcos_id": {
+    "t0": 0.5456327199935913,
+    "tT": 0.5500392913818359
+  },
+  "maxcos_ood": {
+    "t0": 0.40500035881996155,
+    "tT": 0.41043350100517273
+  },
+  "conf_ood": {
+    "t0": 0.6869655251502991,
+    "tT": 0.49044716358184814
+  }
+}
+[2026-07-03 10:25:53,790][HYDRA] 	#37 : method=nova_l2 method.lam=0.1 corruption=elastic_transform seed=1 device=cuda
+[2026-07-03 10:25:53,889][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: elastic_transform
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:25:54,492][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:25:56,475][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:27:08,150][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_elastic_transform_l0.1_s1
+[2026-07-03 10:27:08,150][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8131573749999998,
+    "tT": 0.9492985
+  },
+  "acc": {
+    "t0": 0.7760000228881836,
+    "tT": 0.796000063419342
+  },
+  "fpr": {
+    "t0": 0.5535,
+    "tT": 0.2325
+  },
+  "oscr": {
+    "t0": 0.67368275,
+    "tT": 0.7724425
+  },
+  "norm_gap_l2": {
+    "t0": 0.7311630249023438,
+    "tT": 3.311691999435425
+  },
+  "norm_gap_l1": {
+    "t0": 1.5860671997070312,
+    "tT": 16.06587791442871
+  },
+  "maxcos_id": {
+    "t0": 0.5436338186264038,
+    "tT": 0.5556519031524658
+  },
+  "maxcos_ood": {
+    "t0": 0.40685397386550903,
+    "tT": 0.4021722078323364
+  },
+  "conf_ood": {
+    "t0": 0.6857625842094421,
+    "tT": 0.4865410327911377
+  }
+}
+[2026-07-03 10:27:08,182][HYDRA] 	#38 : method=nova_l2 method.lam=0.1 corruption=elastic_transform seed=2 device=cuda
+[2026-07-03 10:27:08,412][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: elastic_transform
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:27:09,131][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:27:10,912][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:28:23,966][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_elastic_transform_l0.1_s2
+[2026-07-03 10:28:23,966][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8304625000000001,
+    "tT": 0.9513250000000001
+  },
+  "acc": {
+    "t0": 0.7785000205039978,
+    "tT": 0.7950000166893005
+  },
+  "fpr": {
+    "t0": 0.5105,
+    "tT": 0.218
+  },
+  "oscr": {
+    "t0": 0.6863353749999999,
+    "tT": 0.7730024999999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.8161091804504395,
+    "tT": 3.3783466815948486
+  },
+  "norm_gap_l1": {
+    "t0": 2.001096725463867,
+    "tT": 16.500011444091797
+  },
+  "maxcos_id": {
+    "t0": 0.5453575253486633,
+    "tT": 0.5504490733146667
+  },
+  "maxcos_ood": {
+    "t0": 0.40350672602653503,
+    "tT": 0.4053249657154083
+  },
+  "conf_ood": {
+    "t0": 0.6816284656524658,
+    "tT": 0.48803773522377014
+  }
+}
+[2026-07-03 10:28:23,999][HYDRA] 	#39 : method=nova_l2 method.lam=0.1 corruption=pixelate seed=0 device=cuda
+[2026-07-03 10:28:24,134][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:28:25,061][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:28:26,986][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:29:37,466][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_pixelate_l0.1_s0
+[2026-07-03 10:29:37,466][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8884697500000001,
+    "tT": 0.98741375
+  },
+  "acc": {
+    "t0": 0.8320000171661377,
+    "tT": 0.8440000414848328
+  },
+  "fpr": {
+    "t0": 0.399,
+    "tT": 0.0655
+  },
+  "oscr": {
+    "t0": 0.7669555,
+    "tT": 0.8380886249999998
+  },
+  "norm_gap_l2": {
+    "t0": 1.131765365600586,
+    "tT": 4.327108383178711
+  },
+  "norm_gap_l1": {
+    "t0": 2.637256622314453,
+    "tT": 21.007511138916016
+  },
+  "maxcos_id": {
+    "t0": 0.5538723468780518,
+    "tT": 0.5444755554199219
+  },
+  "maxcos_ood": {
+    "t0": 0.3786497414112091,
+    "tT": 0.47171255946159363
+  },
+  "conf_ood": {
+    "t0": 0.6327183842658997,
+    "tT": 0.4418371319770813
+  }
+}
+[2026-07-03 10:29:37,493][HYDRA] 	#40 : method=nova_l2 method.lam=0.1 corruption=pixelate seed=1 device=cuda
+[2026-07-03 10:29:37,625][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:29:38,427][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:29:40,627][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:30:51,954][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_pixelate_l0.1_s1
+[2026-07-03 10:30:51,955][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8739215,
+    "tT": 0.9837263749999999
+  },
+  "acc": {
+    "t0": 0.8095000386238098,
+    "tT": 0.815000057220459
+  },
+  "fpr": {
+    "t0": 0.4645,
+    "tT": 0.074
+  },
+  "oscr": {
+    "t0": 0.73949625,
+    "tT": 0.8092261249999999
+  },
+  "norm_gap_l2": {
+    "t0": 1.100008487701416,
+    "tT": 4.242527961730957
+  },
+  "norm_gap_l1": {
+    "t0": 2.5851268768310547,
+    "tT": 20.705921173095703
+  },
+  "maxcos_id": {
+    "t0": 0.5465012788772583,
+    "tT": 0.5325067639350891
+  },
+  "maxcos_ood": {
+    "t0": 0.38345569372177124,
+    "tT": 0.5437222123146057
+  },
+  "conf_ood": {
+    "t0": 0.6392214298248291,
+    "tT": 0.5174174308776855
+  }
+}
+[2026-07-03 10:30:51,983][HYDRA] 	#41 : method=nova_l2 method.lam=0.1 corruption=pixelate seed=2 device=cuda
+[2026-07-03 10:30:52,123][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:30:52,772][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:30:54,630][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:32:08,769][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_pixelate_l0.1_s2
+[2026-07-03 10:32:08,769][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.895000375,
+    "tT": 0.9889332500000001
+  },
+  "acc": {
+    "t0": 0.8330000638961792,
+    "tT": 0.8370000123977661
+  },
+  "fpr": {
+    "t0": 0.362,
+    "tT": 0.0465
+  },
+  "oscr": {
+    "t0": 0.771098625,
+    "tT": 0.8323791249999998
+  },
+  "norm_gap_l2": {
+    "t0": 1.1968741416931152,
+    "tT": 4.39066743850708
+  },
+  "norm_gap_l1": {
+    "t0": 2.98248291015625,
+    "tT": 21.47146987915039
+  },
+  "maxcos_id": {
+    "t0": 0.5549203753471375,
+    "tT": 0.5456346869468689
+  },
+  "maxcos_ood": {
+    "t0": 0.37750154733657837,
+    "tT": 0.5110045671463013
+  },
+  "conf_ood": {
+    "t0": 0.6240666508674622,
+    "tT": 0.47140032052993774
+  }
+}
+[2026-07-03 10:32:08,793][HYDRA] 	#42 : method=nova_l2 method.lam=0.1 corruption=jpeg_compression seed=0 device=cuda
+[2026-07-03 10:32:08,983][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:32:09,806][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:32:11,707][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:33:24,192][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_jpeg_compression_l0.1_s0
+[2026-07-03 10:33:24,192][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8261942499999999,
+    "tT": 0.9502732500000001
+  },
+  "acc": {
+    "t0": 0.7925000190734863,
+    "tT": 0.8265000581741333
+  },
+  "fpr": {
+    "t0": 0.544,
+    "tT": 0.217
+  },
+  "oscr": {
+    "t0": 0.6946595,
+    "tT": 0.8023478749999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.5796356201171875,
+    "tT": 3.304605722427368
+  },
+  "norm_gap_l1": {
+    "t0": -0.4138469696044922,
+    "tT": 15.61190414428711
+  },
+  "maxcos_id": {
+    "t0": 0.5499873757362366,
+    "tT": 0.5492832064628601
+  },
+  "maxcos_ood": {
+    "t0": 0.40691205859184265,
+    "tT": 0.49276041984558105
+  },
+  "conf_ood": {
+    "t0": 0.670793354511261,
+    "tT": 0.5636576414108276
+  }
+}
+[2026-07-03 10:33:24,206][HYDRA] 	#43 : method=nova_l2 method.lam=0.1 corruption=jpeg_compression seed=1 device=cuda
+[2026-07-03 10:33:24,323][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:33:25,053][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:33:26,948][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:34:36,233][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_jpeg_compression_l0.1_s1
+[2026-07-03 10:34:36,233][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8108912500000001,
+    "tT": 0.944219
+  },
+  "acc": {
+    "t0": 0.7710000276565552,
+    "tT": 0.8105000257492065
+  },
+  "fpr": {
+    "t0": 0.58,
+    "tT": 0.264
+  },
+  "oscr": {
+    "t0": 0.6741065000000002,
+    "tT": 0.7853103749999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.5580596923828125,
+    "tT": 3.2210769653320312
+  },
+  "norm_gap_l1": {
+    "t0": -0.4710254669189453,
+    "tT": 14.93140983581543
+  },
+  "maxcos_id": {
+    "t0": 0.5467389225959778,
+    "tT": 0.5500752329826355
+  },
+  "maxcos_ood": {
+    "t0": 0.4117470383644104,
+    "tT": 0.481929212808609
+  },
+  "conf_ood": {
+    "t0": 0.6794800162315369,
+    "tT": 0.5585055947303772
+  }
+}
+[2026-07-03 10:34:36,261][HYDRA] 	#44 : method=nova_l2 method.lam=0.1 corruption=jpeg_compression seed=2 device=cuda
+[2026-07-03 10:34:36,387][__main__][INFO] - Config:
+method:
+  name: nova_l2
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: sq_l2_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-03 10:34:37,301][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-03 10:34:39,377][__main__][INFO] - Method=nova_l2 (frozen=False)
+[2026-07-03 10:35:51,553][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever2_full/nova_l2_jpeg_compression_l0.1_s2
+[2026-07-03 10:35:51,553][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.82381,
+    "tT": 0.9432745
+  },
+  "acc": {
+    "t0": 0.7865000367164612,
+    "tT": 0.8265000581741333
+  },
+  "fpr": {
+    "t0": 0.5825,
+    "tT": 0.258
+  },
+  "oscr": {
+    "t0": 0.6899305,
+    "tT": 0.7978002499999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.6363282203674316,
+    "tT": 3.1905150413513184
+  },
+  "norm_gap_l1": {
+    "t0": 0.014881134033203125,
+    "tT": 14.817709922790527
+  },
+  "maxcos_id": {
+    "t0": 0.5530101656913757,
+    "tT": 0.553829550743103
+  },
+  "maxcos_ood": {
+    "t0": 0.41344496607780457,
+    "tT": 0.4916926324367523
+  },
+  "conf_ood": {
+    "t0": 0.6780285835266113,
+    "tT": 0.5693562030792236
+  }
+}

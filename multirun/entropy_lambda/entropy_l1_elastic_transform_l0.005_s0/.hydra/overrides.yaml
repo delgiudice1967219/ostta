@@ -1,0 +1,5 @@
+- method=cell_entropy_l1
+- corruption=elastic_transform
+- seed=0
+- device=cuda
+- method.lam=0.005

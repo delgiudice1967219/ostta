@@ -1,0 +1,25 @@
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 2
+seed: 0
+n_diag: 8
+batch_size: 8
+device: cpu
+out_dir: /leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/cac2e1fd-26b9-4a6b-b496-07f6aa52e82c/scratchpad/smoke_absorb
+n_examples: 300
+n_ood_examples: null
+alpha: 0.25
+dump_per_sample: true
+dump_features: false

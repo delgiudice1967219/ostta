@@ -1,0 +1,123 @@
+\begin{thebibliography}{14}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Croce et~al.(2020)Croce, Andriushchenko, Sehwag, Debenedetti,
+  Flammarion, Chiang, Mittal, and Hein]{croce2021robustbench}
+Croce, F., Andriushchenko, M., Sehwag, V., Debenedetti, E., Flammarion, N.,
+  Chiang, M., Mittal, P., and Hein, M.
+\newblock {RobustBench}: A standardized adversarial robustness benchmark.
+\newblock arXiv:2010.09670, 2020.
+\newblock URL \url{https://arxiv.org/abs/2010.09670}.
+
+\bibitem[Gao et~al.(2024)Gao, Zhang, and Liu]{gao2024unient}
+Gao, Z., Zhang, X.-Y., and Liu, C.-L.
+\newblock Unified entropy optimization for open-set test-time adaptation.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.06065}.
+\newblock arXiv:2404.06065.
+
+\bibitem[Hendrycks \& Dietterich(2019)Hendrycks and
+  Dietterich]{hendrycks2019corruptions}
+Hendrycks, D. and Dietterich, T.
+\newblock Benchmarking neural network robustness to common corruptions and
+  perturbations.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1903.12261}.
+\newblock arXiv:1903.12261.
+
+\bibitem[Hendrycks et~al.(2020)Hendrycks, Mu, Cubuk, Zoph, Gilmer, and
+  Lakshminarayanan]{hendrycks2020augmix}
+Hendrycks, D., Mu, N., Cubuk, E.~D., Zoph, B., Gilmer, J., and
+  Lakshminarayanan, B.
+\newblock {AugMix}: A simple data processing method to improve robustness and
+  uncertainty.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2020.
+\newblock URL \url{https://arxiv.org/abs/1912.02781}.
+\newblock arXiv:1912.02781.
+
+\bibitem[Lee et~al.(2023)Lee, Das, Choo, and Choi]{lee2023ostta}
+Lee, J., Das, D., Choo, J., and Choi, S.
+\newblock Towards open-set test-time adaptation utilizing the wisdom of crowds
+  in entropy minimization.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2308.06879}.
+\newblock arXiv:2308.06879.
+
+\bibitem[Li et~al.(2023)Li, Xu, Su, and Jia]{li2023owttt}
+Li, Y., Xu, X., Su, Y., and Jia, K.
+\newblock On the robustness of open-world test-time training: Self-training
+  with dynamic prototype expansion.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2308.09942}.
+\newblock arXiv:2308.09942.
+
+\bibitem[Li \& Shelhamer(2026)Li and Shelhamer]{li2026closerlook}
+Li, Z. and Shelhamer, E.
+\newblock A closer look at in-distribution vs. out-of-distribution accuracy for
+  open-set test-time adaptation.
+\newblock arXiv:2606.01973, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.01973}.
+
+\bibitem[Liu et~al.(2020)Liu, Wang, Owens, and Li]{liu2020energy}
+Liu, W., Wang, X., Owens, J.~D., and Li, Y.
+\newblock Energy-based out-of-distribution detection.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2010.03759}.
+\newblock arXiv:2010.03759.
+
+\bibitem[Netzer et~al.(2011)Netzer, Wang, Coates, Bissacco, Wu, and
+  Ng]{netzer2011svhn}
+Netzer, Y., Wang, T., Coates, A., Bissacco, A., Wu, B., and Ng, A.~Y.
+\newblock Reading digits in natural images with unsupervised feature learning.
+\newblock In \emph{NIPS Workshop on Deep Learning and Unsupervised Feature
+  Learning}, 2011.
+
+\bibitem[Park et~al.(2023)Park, Chai, Yoon, and Teoh]{park2023featurenorm}
+Park, J., Chai, J. C.~L., Yoon, J., and Teoh, A. B.~J.
+\newblock Understanding the feature norm for out-of-distribution detection.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, pp.\  1557--1567, 2023.
+
+\bibitem[Schneider et~al.(2020)Schneider, Rusak, Eck, Bringmann, Brendel, and
+  Bethge]{schneider2020bnadapt}
+Schneider, S., Rusak, E., Eck, L., Bringmann, O., Brendel, W., and Bethge, M.
+\newblock Improving robustness against common corruptions by covariate shift
+  adaptation.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2006.16971}.
+\newblock arXiv:2006.16971.
+
+\bibitem[Wang et~al.(2021)Wang, Shelhamer, Liu, Olshausen, and
+  Darrell]{wang2021tent}
+Wang, D., Shelhamer, E., Liu, S., Olshausen, B., and Darrell, T.
+\newblock Tent: Fully test-time adaptation by entropy minimization.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2021.
+\newblock URL \url{https://arxiv.org/abs/2006.10726}.
+\newblock arXiv:2006.10726.
+
+\bibitem[Zagoruyko \& Komodakis(2016)Zagoruyko and Komodakis]{zagoruyko2016wrn}
+Zagoruyko, S. and Komodakis, N.
+\newblock Wide residual networks.
+\newblock In \emph{British Machine Vision Conference (BMVC)}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1605.07146}.
+\newblock arXiv:1605.07146.
+
+\bibitem[Zhao et~al.(2026)Zhao, Li, Dong, Tian, Xiang, and Guo]{zhao2026idood}
+Zhao, W., Li, J., Dong, X., Tian, Y., Xiang, Y., and Guo, Y.
+\newblock Mitigating the id-ood tradeoff in open-set test-time adaptation.
+\newblock arXiv:2604.01589, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.01589}.
+
+\end{thebibliography}

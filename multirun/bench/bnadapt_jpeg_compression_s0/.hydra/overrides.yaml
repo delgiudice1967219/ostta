@@ -1,0 +1,4 @@
+- method=bnadapt
+- corruption=jpeg_compression
+- seed=0
+- device=cuda

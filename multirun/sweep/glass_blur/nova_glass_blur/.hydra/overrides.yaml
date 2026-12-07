@@ -1,0 +1,3 @@
+- method=nova
+- corruption=glass_blur
+- device=cuda

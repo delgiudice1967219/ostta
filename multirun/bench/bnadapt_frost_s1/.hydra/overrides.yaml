@@ -1,0 +1,4 @@
+- method=bnadapt
+- corruption=frost
+- seed=1
+- device=cuda

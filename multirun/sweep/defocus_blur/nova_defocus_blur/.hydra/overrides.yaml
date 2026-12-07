@@ -1,0 +1,3 @@
+- method=nova
+- corruption=defocus_blur
+- device=cuda

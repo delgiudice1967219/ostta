@@ -1,0 +1,7 @@
+- method=unient
+- corruption=gaussian_noise
+- seed=0
+- dump_features=true
+- device=cuda
+- method.reliability_gate=false
+- out_dir=multirun/tsne/unient

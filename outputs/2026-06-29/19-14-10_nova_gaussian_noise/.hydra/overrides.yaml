@@ -1,0 +1,6 @@
+- method=nova
+- corruption=gaussian_noise
+- seed=0
+- dump_features=true
+- device=cuda
+- out_dir=multirun/tsne/nova

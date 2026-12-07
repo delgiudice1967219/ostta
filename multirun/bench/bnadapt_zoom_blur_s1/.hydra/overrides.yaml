@@ -1,0 +1,4 @@
+- method=bnadapt
+- corruption=zoom_blur
+- seed=1
+- device=cuda

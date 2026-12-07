@@ -1,0 +1,4 @@
+- method=cell_energy_l1
+- corruption=elastic_transform
+- seed=1
+- device=cuda

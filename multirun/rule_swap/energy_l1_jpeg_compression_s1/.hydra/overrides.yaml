@@ -1,0 +1,4 @@
+- method=cell_energy_l1
+- corruption=jpeg_compression
+- seed=1
+- device=cuda

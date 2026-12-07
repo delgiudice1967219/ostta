@@ -1,0 +1,5 @@
+- method=nova
+- method.lam=0.1
+- corruption=contrast
+- seed=2
+- device=cuda

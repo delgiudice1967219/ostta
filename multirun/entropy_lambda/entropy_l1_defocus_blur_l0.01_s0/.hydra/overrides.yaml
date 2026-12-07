@@ -1,0 +1,5 @@
+- method=cell_entropy_l1
+- corruption=defocus_blur
+- seed=0
+- device=cuda
+- method.lam=0.01

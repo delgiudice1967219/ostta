@@ -1,0 +1,6 @@
+- method=unient
+- corruption=defocus_blur
+- seed=0
+- device=cuda
+- ++method.reliability_gate=False
+- ++dump_per_sample=True

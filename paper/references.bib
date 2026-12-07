@@ -1,0 +1,151 @@
+% ---------------------------------------------------------------------------
+% References for "The Geometry of Open-Set Test-Time Adaptation".
+%
+% Provenance: every arXiv entry below was fetched programmatically as BibTeX
+% via DataCite DOI content negotiation (https://doi.org/10.48550/arXiv.<id>),
+% so authors/titles/years/IDs are verified, not hand-typed. Published-venue
+% fields (booktitle/journal) were cross-checked against the proceedings pages
+% in docs/literature_review_open_set_tta.md.
+%
+% EXCEPTION: netzer2011svhn is a 2011 NIPS workshop paper with no DOI and no
+% arXiv record; the online lookup services were unavailable at fetch time, so
+% this single entry was entered manually and should be double-checked.
+% ---------------------------------------------------------------------------
+
+% --- The closed-set ancestors and the t=0 start ---------------------------
+@inproceedings{wang2021tent,
+  author    = {Wang, Dequan and Shelhamer, Evan and Liu, Shaoteng and Olshausen, Bruno and Darrell, Trevor},
+  title     = {Tent: Fully Test-Time Adaptation by Entropy Minimization},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2021},
+  note      = {arXiv:2006.10726},
+  url       = {https://arxiv.org/abs/2006.10726}
+}
+
+@inproceedings{schneider2020bnadapt,
+  author    = {Schneider, Steffen and Rusak, Evgenia and Eck, Luisa and Bringmann, Oliver and Brendel, Wieland and Bethge, Matthias},
+  title     = {Improving Robustness Against Common Corruptions by Covariate Shift Adaptation},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2020},
+  note      = {arXiv:2006.16971},
+  url       = {https://arxiv.org/abs/2006.16971}
+}
+
+% --- The OOD-detection score the AUROC reads -------------------------------
+@inproceedings{liu2020energy,
+  author    = {Liu, Weitang and Wang, Xiaoyun and Owens, John D. and Li, Yixuan},
+  title     = {Energy-based Out-of-distribution Detection},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2020},
+  note      = {arXiv:2010.03759},
+  url       = {https://arxiv.org/abs/2010.03759}
+}
+
+% --- Open-set / open-world TTA: the regime NOVA targets --------------------
+@inproceedings{lee2023ostta,
+  author    = {Lee, Jungsoo and Das, Debasmit and Choo, Jaegul and Choi, Sungha},
+  title     = {Towards Open-Set Test-Time Adaptation Utilizing the Wisdom of Crowds in Entropy Minimization},
+  booktitle = {IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2023},
+  note      = {arXiv:2308.06879},
+  url       = {https://arxiv.org/abs/2308.06879}
+}
+
+@inproceedings{li2023owttt,
+  author    = {Li, Yushu and Xu, Xun and Su, Yongyi and Jia, Kui},
+  title     = {On the Robustness of Open-World Test-Time Training: Self-Training with Dynamic Prototype Expansion},
+  booktitle = {IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2023},
+  note      = {arXiv:2308.09942},
+  url       = {https://arxiv.org/abs/2308.09942}
+}
+
+% --- The main baseline: UniEnt / UniEnt+ -----------------------------------
+@inproceedings{gao2024unient,
+  author    = {Gao, Zhengqing and Zhang, Xu-Yao and Liu, Cheng-Lin},
+  title     = {Unified Entropy Optimization for Open-Set Test-Time Adaptation},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2024},
+  note      = {arXiv:2404.06065},
+  url       = {https://arxiv.org/abs/2404.06065}
+}
+
+% --- Concurrent / recent work on the same problem --------------------------
+@misc{zhao2026idood,
+  author       = {Zhao, Wenjie and Li, Jia and Dong, Xin and Tian, Yapeng and Xiang, Yu and Guo, Yunhui},
+  title        = {Mitigating the ID-OOD Tradeoff in Open-Set Test-Time Adaptation},
+  howpublished = {arXiv:2604.01589},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2604.01589}
+}
+
+@misc{li2026closerlook,
+  author       = {Li, Zefeng and Shelhamer, Evan},
+  title        = {A Closer Look at In-Distribution vs. Out-of-Distribution Accuracy for Open-Set Test-time Adaptation},
+  howpublished = {arXiv:2606.01973},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2606.01973}
+}
+
+@misc{lee2026dart,
+  author       = {Lee, Wooseok and Yang, Jin Mo and Bahk, Saewoong and Kim, Hyung-Sin},
+  title        = {Tracking the Discriminative Axis: Dual Prototypes for Test-Time OOD Detection Under Covariate Shift},
+  howpublished = {arXiv:2603.15213},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2603.15213}
+}
+
+% --- Backbone, data, benchmark provenance ----------------------------------
+@inproceedings{hendrycks2019corruptions,
+  author    = {Hendrycks, Dan and Dietterich, Thomas},
+  title     = {Benchmarking Neural Network Robustness to Common Corruptions and Perturbations},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2019},
+  note      = {arXiv:1903.12261},
+  url       = {https://arxiv.org/abs/1903.12261}
+}
+
+@inproceedings{hendrycks2020augmix,
+  author    = {Hendrycks, Dan and Mu, Norman and Cubuk, Ekin D. and Zoph, Barret and Gilmer, Justin and Lakshminarayanan, Balaji},
+  title     = {{AugMix}: A Simple Data Processing Method to Improve Robustness and Uncertainty},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2020},
+  note      = {arXiv:1912.02781},
+  url       = {https://arxiv.org/abs/1912.02781}
+}
+
+@inproceedings{zagoruyko2016wrn,
+  author    = {Zagoruyko, Sergey and Komodakis, Nikos},
+  title     = {Wide Residual Networks},
+  booktitle = {British Machine Vision Conference (BMVC)},
+  year      = {2016},
+  note      = {arXiv:1605.07146},
+  url       = {https://arxiv.org/abs/1605.07146}
+}
+
+@misc{croce2021robustbench,
+  author       = {Croce, Francesco and Andriushchenko, Maksym and Sehwag, Vikash and Debenedetti, Edoardo and Flammarion, Nicolas and Chiang, Mung and Mittal, Prateek and Hein, Matthias},
+  title        = {{RobustBench}: A Standardized Adversarial Robustness Benchmark},
+  howpublished = {arXiv:2010.09670},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2010.09670}
+}
+
+% MANUAL ENTRY -- VERIFIED 2026-07-02 against the ICCV 2023 proceedings record
+% (authors, title, pages 1557-1567 all match; no DOI/arXiv used here):
+@inproceedings{park2023featurenorm,
+  author    = {Park, Jaewoo and Chai, Jacky Chen Long and Yoon, Jaeho and Teoh, Andrew Beng Jin},
+  title     = {Understanding the Feature Norm for Out-of-Distribution Detection},
+  booktitle = {IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2023},
+  pages     = {1557--1567}
+}
+
+% MANUAL ENTRY -- VERIFIED 2026-07-02 against the Google Research publication
+% record (NIPS Workshop on Deep Learning and Unsupervised Feature Learning, 2011):
+@inproceedings{netzer2011svhn,
+  author    = {Netzer, Yuval and Wang, Tao and Coates, Adam and Bissacco, Alessandro and Wu, Bo and Ng, Andrew Y.},
+  title     = {Reading Digits in Natural Images with Unsupervised Feature Learning},
+  booktitle = {NIPS Workshop on Deep Learning and Unsupervised Feature Learning},
+  year      = {2011}
+}

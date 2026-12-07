@@ -1,0 +1,72 @@
+[2026-06-29 15:24:46,092][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:24:46,374][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:24:46,440][__main__][INFO] - Method=tent (frozen=False)
+[2026-06-29 15:25:04,664][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/tent_jpeg_compression_s1
+[2026-06-29 15:25:04,664][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8108912500000001,
+    "tT": 0.6193719999999999
+  },
+  "acc": {
+    "t0": 0.7710000276565552,
+    "tT": 0.7990000247955322
+  },
+  "fpr": {
+    "t0": 0.58,
+    "tT": 0.918
+  },
+  "oscr": {
+    "t0": 0.6741065000000002,
+    "tT": 0.5495546250000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.5580596923828125,
+    "tT": 0.43259477615356445
+  },
+  "norm_gap_l1": {
+    "t0": -0.4710254669189453,
+    "tT": 1.1273918151855469
+  },
+  "maxcos_id": {
+    "t0": 0.5467389225959778,
+    "tT": 0.5751293897628784
+  },
+  "maxcos_ood": {
+    "t0": 0.4117470383644104,
+    "tT": 0.5776293277740479
+  },
+  "conf_ood": {
+    "t0": 0.6794800162315369,
+    "tT": 0.8933132886886597
+  }
+}

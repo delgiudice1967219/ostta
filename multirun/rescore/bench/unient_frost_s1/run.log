@@ -1,0 +1,87 @@
+[2026-07-06 01:47:54,073][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: true
+dump_features: false
+
+[2026-07-06 01:47:54,524][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-06 01:47:55,719][__main__][INFO] - Method=unient (frozen=False)
+[2026-07-06 01:48:27,848][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_frost_s1
+[2026-07-06 01:48:28,031][__main__][INFO] - Saved dump.npz (per-sample=True, features=False) to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_frost_s1
+[2026-07-06 01:48:28,031][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.7498585,
+    "tT": 0.8353342500000001
+  },
+  "acc": {
+    "t0": 0.8195000290870667,
+    "tT": 0.8370000123977661
+  },
+  "fpr": {
+    "t0": 0.5885,
+    "tT": 0.453
+  },
+  "oscr": {
+    "t0": 0.6785523750000001,
+    "tT": 0.751160375
+  },
+  "norm_gap_l2": {
+    "t0": 0.08747673034667969,
+    "tT": 1.0366578102111816
+  },
+  "norm_gap_l1": {
+    "t0": -3.2833251953125,
+    "tT": 1.727691650390625
+  },
+  "maxcos_id": {
+    "t0": 0.5633720755577087,
+    "tT": 0.5877724289894104
+  },
+  "maxcos_ood": {
+    "t0": 0.422621488571167,
+    "tT": 0.42859840393066406
+  },
+  "conf_ood": {
+    "t0": 0.7141246795654297,
+    "tT": 0.7140477895736694
+  },
+  "srccos_ood": {
+    "t0": 0.4223102033138275,
+    "tT": 0.4173920452594757
+  },
+  "cdist_id": {
+    "t0": 2.3488755226135254,
+    "tT": 2.538261651992798
+  },
+  "cdist_ood": {
+    "t0": 2.8149800300598145,
+    "tT": 2.759169578552246
+  }
+}

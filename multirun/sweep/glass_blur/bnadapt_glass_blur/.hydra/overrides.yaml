@@ -1,0 +1,3 @@
+- method=bnadapt
+- corruption=glass_blur
+- device=cuda

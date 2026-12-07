@@ -1,0 +1,5 @@
+- method=nova
+- corruption=elastic_transform
+- seed=2
+- device=cuda
+- ++dump_per_sample=True

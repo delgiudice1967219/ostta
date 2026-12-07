@@ -1,0 +1,5 @@
+- method=nova
+- corruption=brightness
+- seed=2
+- device=cuda
+- method.lam=0.05

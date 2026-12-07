@@ -1,0 +1,46 @@
+[2026-06-29 15:28:41,623][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  marginal_lambda: 0.2
+  warmup_K: 0
+  frozen: false
+severity: 5
+ood_source: svhn_c
+n_examples: 10000
+batch_csid: 100
+seed: 2
+svhnc_cache: true
+device: cuda
+out_dir: null
+corruptions: null
+
+[2026-06-29 15:28:41,678][__main__][INFO] - Method=tent (frozen=False); continual over 15 corruptions
+[2026-06-29 15:28:50,057][__main__][INFO] - [gaussian_noise] {"acc": 0.8123000264167786, "auroc": 0.7042283, "fpr": 0.7607, "oscr": 0.6240874249999999}
+[2026-06-29 15:28:53,642][__main__][INFO] - [shot_noise] {"acc": 0.8217999935150146, "auroc": 0.67140434, "fpr": 0.6995, "oscr": 0.61251013}
+[2026-06-29 15:28:57,221][__main__][INFO] - [impulse_noise] {"acc": 0.7305999994277954, "auroc": 0.63410094, "fpr": 0.6798, "oscr": 0.53787284}
+[2026-06-29 15:29:00,822][__main__][INFO] - [defocus_blur] {"acc": 0.8027999997138977, "auroc": 0.67883435, "fpr": 0.6514, "oscr": 0.6099866}
+[2026-06-29 15:29:04,430][__main__][INFO] - [glass_blur] {"acc": 0.6887999773025513, "auroc": 0.609665465, "fpr": 0.7657, "oscr": 0.48719625}
+[2026-06-29 15:29:08,030][__main__][INFO] - [motion_blur] {"acc": 0.7533000111579895, "auroc": 0.732553885, "fpr": 0.6458, "oscr": 0.6086781}
+[2026-06-29 15:29:11,634][__main__][INFO] - [zoom_blur] {"acc": 0.791700005531311, "auroc": 0.65242462, "fpr": 0.8171, "oscr": 0.56578101}
+[2026-06-29 15:29:15,230][__main__][INFO] - [snow] {"acc": 0.7283999919891357, "auroc": 0.6143806900000001, "fpr": 0.8226, "oscr": 0.49739962}
+[2026-06-29 15:29:18,826][__main__][INFO] - [frost] {"acc": 0.7099000215530396, "auroc": 0.6500945650000001, "fpr": 0.7678, "oscr": 0.513284125}
+[2026-06-29 15:29:22,430][__main__][INFO] - [fog] {"acc": 0.6901999711990356, "auroc": 0.665881785, "fpr": 0.7449, "oscr": 0.51152948}
+[2026-06-29 15:29:26,030][__main__][INFO] - [brightness] {"acc": 0.7307999730110168, "auroc": 0.6252058850000001, "fpr": 0.8544, "oscr": 0.49929240500000005}
+[2026-06-29 15:29:29,636][__main__][INFO] - [contrast] {"acc": 0.6643999814987183, "auroc": 0.737172365, "fpr": 0.6538, "oscr": 0.533183325}
+[2026-06-29 15:29:33,214][__main__][INFO] - [elastic_transform] {"acc": 0.6226999759674072, "auroc": 0.699404355, "fpr": 0.7529, "oscr": 0.478887615}
+[2026-06-29 15:29:36,787][__main__][INFO] - [pixelate] {"acc": 0.6432999968528748, "auroc": 0.69126944, "fpr": 0.8133, "oscr": 0.47864438}
+[2026-06-29 15:29:40,403][__main__][INFO] - [jpeg_compression] {"acc": 0.6205000281333923, "auroc": 0.679295975, "fpr": 0.7823, "oscr": 0.47035141}
+[2026-06-29 15:29:40,407][__main__][INFO] - Saved summary.json + continual.npz to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/continual_seeds/seed2/tent
+[2026-06-29 15:29:40,407][__main__][INFO] - Summary mean:
+{
+  "acc": 0.7207666635513306,
+  "auroc": 0.6697277973333333,
+  "fpr": 0.7474666666666667,
+  "oscr": 0.5352456476666666
+}

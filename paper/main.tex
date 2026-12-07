@@ -1,0 +1,381 @@
+
+\documentclass{article}
+
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xspace}
+\usepackage{float}
+\usepackage{stfloats}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+
+\usepackage[accepted]{dlaiml2026}
+
+\dlaititlerunning{The Geometry of Open-Set Test-Time Adaptation}
+
+\usepackage{tikz}
+\usetikzlibrary{calc}
+
+\newcommand{\csid}{cs\textsc{id}\xspace}
+\newcommand{\csood}{cs\textsc{ood}\xspace}
+\newcommand{\note}{\textcolor{red}}
+
+\begin{document}
+
+\twocolumn[
+\dlaititle{The Geometry of Open-Set Test-Time Adaptation}
+
+\begin{center}\today\end{center}
+
+\begin{dlaiauthorlist}
+\dlaiauthor{Xavier Del Giudice}{}
+\end{dlaiauthorlist}
+
+\dlaicorrespondingauthor{Xavier Del Giudice}{delgiudice.1967219@studenti.uniroma1.it}
+
+\vskip 0.3in
+]
+
+\printAffiliationsAndNotice{Sapienza University of Rome, Italy}
+
+\begin{abstract}
+Open-set test-time adaptation asks a deployed classifier to keep improving on corrupted known classes while flagging inputs that belong to none of them. The standard rule, entropy minimization, makes the model more confident on whatever it sees and quietly defeats the second goal: accuracy rises, detection collapses. The last-layer geometry explains why: 
+% a class score multiplies a feature's size by its alignment with the class direction; 
+adaptation breaks detection through alignment, rotating novel features onto known classes.
+% --- while the size, the quantity the novelty score actually reads, stays free. 
+We introduce then \textbf{NOVA} (Norm-Oriented Vector Alignment): it scores novelty with the frozen source model --- a signal adaptation cannot corrupt --- and shrinks the feature norm of likely-novel inputs while adapting the rest as usual.
+% Across $15$ CIFAR-10-C corruptions, varying only the loss on suspected-novel inputs moves detection $82.8\!\to\!89.7$ AUROC. 
+Code: \url{https://github.com/delgiudice1967219/ostta}.
+\end{abstract}
+
+% ------------------------------------------------------------------------------
+\section{Introduction}
+\label{sec:intro}
+
+Deployed classifiers face corruptions (e.g., noise, blur, weather): a \emph{covariate shift}~\cite{schneider2020bnadapt} that degrades accuracy while the classes stay the same. Test-time adaptation (TTA) repairs this online and label-free; the standard method, Tent~\cite{wang2021tent}, lowers prediction entropy through the batch-normalization scale and shift parameters.
+Real streams, however, are open-set: they also carry semantically novel inputs the model should refuse to classify~\cite{lee2023ostta,gao2024unient}; yet entropy minimization is a closed-set rule that lowers uncertainty on every input, novel ones included, so accuracy rises while detection quietly erodes --- a trade-off current open-set methods struggle to escape~\cite{li2026closerlook}.
+This project asks why, and what to do about it: we diagnose the failure geometrically, then ablate every open-set method into its two independent parts: a detection rule and a novel-input loss,
+% ; so we can isolate which one earns the detection (\S\ref{sec:setup}), 
+and build \textbf{NOVA} (Norm-Oriented Vector Alignment), which suppresses the feature norm of likely-novel inputs flagged by the frozen source model (Fig.~\ref{fig:teaser}).
+
+% --- the free quantity ---
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{figures/fig_geometry.png}
+\caption{\textbf{The diagnosis over adaptation} (gaussian-noise; all $15$ corruptions agree, Appendix~\ref{app:figs}; mean $\pm$ std over $3$ seeds). Tent (red) recovers known-class accuracy by rotating novel features onto the known classes: novel alignment rises and detection collapses even as the norm gap widens. NOVA (blue) opens the norm gap widest and detects best at matched accuracy; UniEnt (orange) barely moves either axis.}
+\label{fig:geometry}
+\end{figure}
+
+\section{Related work}
+\label{sec:related}
+Closed-set TTA repairs covariate shift online for known (\csid) inputs --- Tent~\cite{wang2021tent} by entropy minimization on the batch-norm parameters, BN-adapt~\cite{schneider2020bnadapt} by recomputing batch statistics --- but grows confident on novel (\csood) ones. Open-set TTA adds novelty handling: OSTTA~\cite{lee2023ostta} gates adaptation by reliability, OWTTT~\cite{li2023owttt} keeps unknown prototypes, and UniEnt~\cite{gao2024unient}, our main baseline, splits each batch with a Gaussian mixture, opposing entropy minimization on the reliable side with maximization on the novel side. Novelty is scored by energy~\cite{liu2020energy}, tied to the feature norm~\cite{park2023featurenorm}. Closest to us, concurrent work~\cite{zhao2026idood} shares the feature-norm loss but not NOVA's frozen, stream-pooled soft detection rule or its warm-up.
+
+\section{Method}
+\label{sec:setup}
+
+
+\paragraph{Notation and background.} A classifier splits into a feature extractor $g_\theta(x)\in\mathbb{R}^d$ and a linear head whose weight vectors $\{w_c\}$ act as class prototypes, scoring class $c$ by $\ell_c = w_c^\top g_\theta(x) + b_c$. Equivalently,
+\begin{equation}
+\ell_c = \|w_c\|\,\|g_\theta(x)\|\,\cos\phi_c + b_c \label{eq:logit}
+\end{equation}
+with $\phi_c$ the angle between the feature embedding and $w_c$. With a frozen head ($w_c$ and $b_c$ fixed) a score grows only two ways: larger feature norm, or better alignment to the prototype (Fig.~\ref{fig:levers}).
+
+Novelty is scored by the energy $E(x)=-\log\sum_c e^{\ell_c}$~\cite{liu2020energy}, low when some class scores high (detection uses the AUROC of $-E$); it tracks the largest logit, so at comparable alignment it reads the feature norm~\cite{park2023featurenorm} (Appendix~\ref{app:math}).
+
+% \paragraph{Benchmark.} Following UniEnt~\cite{gao2024unient}, the classifier is a frozen WideResNet-40-2~\cite{zagoruyko2016wrn,hendrycks2020augmix,croce2021robustbench} adapting only its batch-norm affine parameters $\gamma,\beta$; known inputs are CIFAR-10-C~\cite{hendrycks2019corruptions}, novel inputs are SVHN~\cite{netzer2011svhn} under the \emph{same} corruptions --- so separating them demands semantic novelty, not corruption artifacts --- mixed equally as \csid/\csood{} (covariate-shifted in-/out-of-distribution). Two protocols, \emph{per-corruption} (adapt $80$ steps, reset) and \emph{continual} (one pass, each sample once)~\cite{lee2023ostta}, are detailed with all hyperparameters in App.~C--D.
+
+We read the last-layer geometry through two quantities, tracked per step on a held-out set the model never adapts on (Appendix~\ref{app:protocol}). The \emph{norm gap} $\Delta=\mathbb{E}_{\csid}\|g_\theta(x)\|-\mathbb{E}_{\csood}\|g_\theta(x)\|$ is the magnitude signal the energy detector reads; the \emph{alignment} $\max_c\cos(g_\theta(x),w_c)$ --- the largest cosine to any frozen source-class prototype --- is the angular factor of Eq.~\eqref{eq:logit}. Alongside we track the \emph{accuracy} adaptation recovers and the \emph{AUROC} it costs (Fig.~\ref{fig:geometry}).
+% \section{Diagnosis and method}
+% \label{sec:diagnosis}
+\paragraph{How adaptation breaks detection.} Figure~\ref{fig:geometry} follows both factors over adaptation, with the accuracy and detection they induce. Tent recovers known-class accuracy, but does so by rotating novel features onto the known class directions (alignment $0.40\!\to\!0.55$), inflating their confidence ($0.69\!\to\!0.87$, Fig.~\ref{fig:confidence}); detection falls $79\!\to\!70$ AUROC even though the norm gap the energy detector reads widens ($0.36\!\to\!0.69$). Detection fails through the angle, while per sample the populations still separate by norm (Fig.~\ref{fig:dist}); so why repair the norm and not the angle? Alignment is a cosine, bounded by $1$ and already high for known inputs, so separating the two populations on the angular axis has little room to work; the feature norm is unbounded, so the same effort opens a far larger gap. The rotation, moreover, comes from the adaptation objective itself: an angular counter-loss would fight the very update that recovers accuracy, whereas the norm is orthogonal to it.
+
+\paragraph{Two choices, ablated separately.} Every open-set TTA method makes two independent choices: a \emph{detection rule} deciding how likely each input is to be novel, and a \emph{loss} applied to the flagged inputs. Methods differ in both at once (Tent makes no split at all), so a raw benchmark gap cannot say which choice earns the detection. Fixing one and varying the other turns the comparison into a controlled ablation; throughout we hold the \emph{score} fixed at max-cosine and vary the split and the loss.
+
+\paragraph{Our solution.} NOVA (Fig.~\ref{fig:teaser}) scores each input by its maximum cosine alignment to the class prototypes, read from the frozen source model $g_{\theta_0}$; a two-component Gaussian mixture over the scores pooled so far converts each into the posterior probability $\pi_i$ of being novel (Appendix~\ref{app:method}). The loss mixes entropy minimization on likely-known inputs with an $L_1$ feature-norm penalty on likely-novel ones, weighted per input by the posterior:
+\begin{equation}
+\mathcal{L}_t=\frac{1}{N}\sum_i \Big[\,(1-\pi_i)\,H(p_i)\;+\;\pi_i\,\lambda\,\|g_{\theta_t}(x_i)\|_1\,\Big] \label{eq:loss}
+\end{equation}
+with $\lambda=0.03$ and a learning-rate warm-up (Appendix~\ref{app:method}).
+
+\section{Results}
+\label{sec:exp}
+
+\paragraph{Isolating the loss.} This ablation makes the question testable. We hold the detection rule fixed (NOVA's soft split) and change only the loss on flagged inputs: (i) \emph{none}; (ii) \emph{entropy maximization} (UniEnt's loss); (iii) \emph{feature-norm suppression} (NOVA). Detection rises monotonically, $82.8\to86.6\to89.7$ AUROC, ordered the same on all $15$ corruptions (Fig.~\ref{fig:ablation}): the loss carries detection, not the rule --- provided the rule reads the \emph{frozen} source model, without which detection collapses (Appendix~\ref{app:figs}).
+
+NOVA has the best mean on every per-corruption metric: accuracy, AUROC ($89.7$ vs.\ UniEnt $86.9$, Tent $66.1$), FPR95 and OSCR, and the highest AUROC on $13$ of the $15$ corruptions (Appendix~\ref{app:figs}); its margin over UniEnt grows with the novel fraction (Fig.~\ref{fig:open}). This is the \emph{per-corruption} protocol ($T{=}80$, reset each corruption). Under the \emph{continual} protocol --- one online pass, no reset --- the lead slightly reverses: UniEnt edges NOVA ($86.1$ vs.\ $84.6$ AUROC); its single-step entropy maximization is more sample-efficient than NOVA's multi-step norm penalty. 
+% OSTTA's separable \emph{reliability gate} lifts UniEnt further to $97.5$ (Appendix~\ref{app:limits}).
+
+\section{Conclusion} 
+Online adaptation is meant to help, yet it quietly destroys open-set detection. The cause is geometric: with a frozen head, entropy minimization sharpens a prediction only by reshaping the feature, and on novel inputs it rotates them onto known classes, erasing the energy gap the detector reads while accuracy climbs. NOVA leaves that rotation alone and shrinks the feature norm of inputs flagged by a frozen scorer, reopening the gap at no cost to accuracy. The advantage is largest when adaptation runs for several steps; under a strict single pass UniEnt is marginally ahead.
+
+\section*{Statement on the use of AI}
+\label{sec:ai}
+
+AI tools were used throughout this project, always under my direction and supervision. Every step started with me: I had the research idea, brainstormed it, and thought it through before involving any tool; I produced the first draft myself, in code and in text, and only then let the AI refine it, checking every derivation and answer it returned. I never delegated the work to the AI; I used it as an instrument to accelerate work I was supervising. Every claim and decision is mine and I can defend it from first principles.
+% : that open-set adaptation fails on the \emph{angular} lever, that the cure belongs on the orthogonal \emph{norm} lever, the factorization separating the loss from the detection rule, and NOVA itself, with its frozen score, pooled posterior, and $L_1$ penalty.
+
+Specifically: Claude Code implemented mechanical code I had fully specified, debugged, and styled the plots; it ported the UniEnt baseline from the authors' released code, whose reproduction I verified against their published numbers before trusting any comparison. I read and corrected every change against my specs. Deep-research tools surfaced candidate related work, which I read and checked myself. I wrote the report and used Claude to edit and tighten the prose over several passes, reviewing every sentence.
+
+I understand, can verify, and can explain every result, derivation, and design choice in this submission; the responsibility for it is mine.
+
+\bibliography{references.bib}
+\bibliographystyle{dlaiml2026}
+
+% ==============================================================================
+\onecolumn
+\section*{Appendix}
+\appendix
+% --- appendix float packing (scoped here; two-column body layout unaffected) ---
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.9}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\section{Energy reads the feature norm; entropy reshapes the feature.}
+\label{app:math}
+This appendix substantiates two claims used in \S\ref{sec:setup}: that the energy detector is governed by the feature norm, and that entropy minimization can move the logits only by reshaping the feature: the collision that makes a closed-set adaptation rule break open-set detection.
+
+\textbf{Energy reads the feature norm.} Let $m(x)=\max_c \ell_c$ be the \emph{winning logit}, the largest class score and the term the softmax is dominated by. By Eq.~\eqref{eq:logit}, $m(x)=\|g_\theta(x)\|\,\max_c(\|w_c\|\cos\phi_c)$: at a fixed alignment it grows linearly with the feature norm $\|g_\theta(x)\|$. The log-sum-exp obeys the standard bounds --- for $C$ classes, $\max_c \ell_c \le \log\sum_c e^{\ell_c} \le \max_c \ell_c + \log C$ --- which give
+\begin{equation}
+m(x)\;\le\;-E(x)\;\le\;m(x)+\log C
+\end{equation}
+So $-E$ is pinned within $\log C$ of the winning logit: up to a bounded slack, the energy detector ranks inputs by $m(x)$, hence by feature norm at comparable alignment. Suppressing the norm of a likely-novel input therefore lowers $-E$ (raises its energy) without touching the frozen prototypes: the lever NOVA uses, and the reason we track the norm gap as the quantity the detector reads.
+
+\textbf{Why entropy minimization collides with detection.} The classifier and the detector read the same logits differently. Everything the classifier reports is a function of the softmax $p_c \propto e^{\ell_c}$ alone: the predicted class, the accuracy, and the entropy $H(p) = -\sum_c p_c \log p_c$. The softmax depends only on logit differences (adding a constant to every $\ell_c$ cancels between numerator and denominator), so all three inherit that invariance, and $H\!\to\!0$ exactly as the winning-logit gap grows, the absolute scale left free. Energy is the opposite: $E(x)=-\log\sum_c e^{\ell_c}$ has no normalization, so adding a constant $c$ to every logit lowers $E$ by exactly $c$; it sees the absolute scale the classifier discards. With the head frozen the model can only reshape the feature (the two levers of Fig.~\ref{fig:levers}), which widens the gap entropy wants while inflating the absolute scale as a side effect --- invisible to entropy, but exactly what the detector reads. On a mixed batch this confidence is forced on novel inputs too: their energy falls toward the known level and the separating gap erodes, so accuracy improves ``for free'' while detection collapses.
+
+\begin{figure}[htbp]
+\centering
+% First subfigure (General Geometry)
+\begin{subfigure}[b]{0.32\textwidth}
+  \centering
+  \begin{tikzpicture}[>=stealth, scale=1.0, baseline=0]
+    \draw[thick] (-2.2,0) -- (2.2,0);
+    \draw[->, very thick, blue!60!black] (0,0) -- (0,2.2) node[above] {\scriptsize $\mathbf{w}_{c^*}$};
+    \draw[->, very thick, red!65!black] (0,0) -- (50:2.4) node[right] {\scriptsize $\|g_\theta(x)\|$};
+    \draw[dashed, gray] (50:2.4) -- (0,1.84);
+    \draw[gray] (-0.05,1.84) -- (0.05,1.84);
+    \node[left] at (-0.05,1.84) {\scriptsize $\|g_\theta\|\cos\varphi_{c^*}$};
+    \draw (0,0.6) arc (90:50:0.6);
+    \node at (70:0.85) {\scriptsize $\varphi_{c^*}$};
+  \end{tikzpicture}
+  \caption{General geometry}
+\end{subfigure}\hfill
+% Second subfigure (Norm inflation)
+\begin{subfigure}[b]{0.32\textwidth}
+  \centering
+  \begin{tikzpicture}[>=stealth, scale=1.0, baseline=0]
+    \draw[thick] (-1.5,0) -- (2.5,0);
+    \draw[gray!55, dashed] (1.96,1.41) -- (-1.2,1.41);
+    \draw[gray!55, dashed] (1.96,1.96) -- (-1.2,1.96);
+    \draw[<->] (-1.0,0) -- (-1.0,1.41) node[midway,left]{\scriptsize $d$};
+    \draw[<->] (-0.5,0) -- (-0.5,1.96) node[midway,right]{\scriptsize $d'$};
+    \draw[->, blue!60!black, thick] (0,0) -- (0,2.2) node[above]{\scriptsize $\mathbf{w}_{c^*}$};
+    \draw[->, gray, dashed, thick] (0,0) -- (1.41,1.41);
+    \draw[->, red!65!black, thick] (0,0) -- (1.96,1.96) node[above right]{\scriptsize $\|g_\theta(x)\|$};
+    \draw (0,0.6) arc (90:45:0.6);
+    \node at (67:1.0) {\scriptsize $\varphi_{c^*}$};
+  \end{tikzpicture}
+  \caption{Norm inflation ($\varphi_{c^*}$ fixed, $\|g_\theta\|\uparrow$)}
+\end{subfigure}\hfill
+% Third subfigure (Re-alignment)
+\begin{subfigure}[b]{0.32\textwidth}
+  \centering
+  \begin{tikzpicture}[>=stealth, scale=1.0, baseline=0]
+    \draw[thick] (-1.5,0) -- (2.5,0);
+    \draw[gray!55, dashed] (1.41,1.41) -- (-1.2,1.41);
+    \draw[gray!55, dashed] (0.42,1.96) -- (-1.2,1.96);
+    \draw[<->] (-1.0,0) -- (-1.0,1.41) node[midway,left]{\scriptsize $d$};
+    \draw[<->] (-0.5,0) -- (-0.5,1.96) node[midway,right]{\scriptsize $d'$};
+    \draw[->, blue!60!black, thick] (0,0) -- (0,2.2) node[above]{\scriptsize $\mathbf{w}_{c^*}$};
+    \draw[->, gray, dashed, thick] (0,0) -- (1.41,1.41);
+    \draw[->, red!65!black, thick] (0,0) -- (0.42,1.96) node[above right]{\scriptsize $\|g_\theta(x)\|$};
+    \draw (0,0.6) arc (90:45:0.6);
+    \draw[red!65!black] (0,1.0) arc (90:78:1.0);
+    \node at (60:0.8) {\scriptsize $\varphi_{c^*}$};
+  \end{tikzpicture}
+  \caption{Re-alignment ($\|g_\theta\|$ fixed, $\varphi_{c^*}\!\downarrow$)}
+\end{subfigure}
+\caption{\textbf{Last-layer geometry and the two levers of adaptation.} (a) The winning logit $\ell_{c^*}(x)$ is proportional to the projection of the feature embedding $g_\theta(x)$ (red) onto the class weight vector $\mathbf{w}_{c^*}$ (blue); the horizontal line is the decision hyperplane $\{\,v:\ \mathbf{w}_{c^*}^{\top}v=0\,\}$. (b) Norm inflation stretches $g_\theta(x)$ without altering its direction. (c) Re-alignment rotates $g_\theta(x)$ closer to $\mathbf{w}_{c^*}$ without changing its length. Both increase the projection from $d$ to $d'$ --- so the logit alone cannot say which lever adaptation used, which is why \S\ref{sec:setup} tracks norm and alignment separately.}
+\label{fig:levers}
+\end{figure}
+
+\section{NOVA's loss and detection rule.}
+\label{app:method}
+Each input gets a frozen alignment score $s(x)=\max_c \cos(g_{\theta_0}(x), w_c)$, read from the source weights $\theta_0$: the model as deployed, before any adaptation step, kept untouched throughout.
+
+\textbf{Why a frozen scorer.} One cannot supervise adaptation with a signal adaptation destroys: a rule scored on the adapting $\theta_t$ would degrade together with the very failure it is meant to catch (\S\ref{sec:setup}), growing confident that novel inputs are known exactly as the model does. The frozen max-cosine avoids this on two counts: it is \emph{norm-invariant} (a cosine, so the norm inflation of App.~\ref{app:math} cannot move it) and \emph{frozen} on $\theta_0$ (adaptation rotates its own features, never the ones the score reads). The score is thus stationary across the stream: the scorer is frozen and, within a corruption, every batch is drawn from the same mixture (the pool is reset when the corruption changes). It already separates the populations at $t{=}0$ (Fig.~\ref{fig:scoredens}), so its pooled history is a valid sample to fit. 
+% A linear learning-rate warm-up over $K{=}10$ steps keeps the early, small-sample posterior from driving large updates (see the mixture below).
+
+The rule decomposes into a score, a posterior, and a weighting: UniEnt uses per-batch scores with a hard split (soft in UniEnt+), NOVA the same score pooled over the stream with a soft posterior (Fig.~\ref{fig:teaser}).
+
+\textbf{Mixture and posterior.} We model the pooled scores $\mathcal{S}_t=\bigcup_{\tau\le t}\{s(x_i)\}_{i\in\mathcal{B}_\tau}$ as a two-component Gaussian mixture, $p(s)=\sum_{k\in\{\mathrm{id},\mathrm{ood}\}}\pi_k\,\mathcal{N}(s\mid\mu_k,\sigma_k^2)$, and fit the five parameters $\{\pi_k,\mu_k,\sigma_k\}$ by expectation-maximization on $\mathcal{S}_t$. The components stand in for the \csid{} and \csood{} score populations, which we identify by mean --- frozen alignment is systematically higher for \csid{} than \csood{} on all $15$ corruptions (mean $0.56$ vs.\ $0.42$ at $t{=}0$; Fig.~\ref{fig:scoredens} shows gaussian-noise), so the higher-mean component is the known one. The per-input novelty posterior used in Eq.~\eqref{eq:loss} is then the posterior probability that its score was drawn from the low-mean (\csood) component,
+\begin{equation}
+\pi(\csood\mid x)=\frac{\pi_{\mathrm{ood}}\,\mathcal{N}\!\big(s(x)\mid\mu_{\mathrm{ood}},\sigma_{\mathrm{ood}}^2\big)}{\sum_{k}\pi_k\,\mathcal{N}\!\big(s(x)\mid\mu_k,\sigma_k^2\big)} .
+\end{equation}
+The only assumption is that the two \emph{score} populations are approximately Gaussian and separated in mean, which their $t{=}0$ statistics support. Because the score comes from the frozen source model, pooling accumulates scores across steps rather than re-scoring the same inputs, and the five-parameter fit sharpens over the stream. A per-batch fit instead re-estimates all five parameters from a single batch, which is far noisier. The warm-up protects against the same small-sample problem: over the first steps the pool holds only a few batches of scores, so the mixture fit, and with it the posterior that weights every term of the loss, is at its least reliable. The learning rate therefore ramps linearly to its full value over the first $K{=}10$ steps: small steps while the fit is poor, full steps once the pooled sample has sharpened it. The ramp is a fixed proxy for fit quality; replacing it with a rate gated on the posterior's own confidence is the open direction of Appendix~\ref{app:limits}.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.74\linewidth]{figures/teaser_tta.png}
+\caption{\textbf{NOVA at a glance.} Each test batch $\mathcal{B}_t$ mixes corrupted known (CIFAR-10-C) and novel (SVHN-C) inputs. The \emph{frozen} source network scores each input by its alignment to the class directions; a Gaussian mixture pooled over the stream turns the score into a posterior probability of novelty $\pi$, which splits the loss: entropy minimization on likely-known inputs, feature-norm ($L_1$) suppression on likely-novel ones. Only the batch-norm parameters $\gamma,\beta$ adapt.}
+\label{fig:teaser}
+\end{figure}
+
+\section{Experimental setup.}
+\label{app:protocol}
+\label{app:impl}
+\textbf{Protocols.} We use two standard open-set TTA regimes. \emph{Per-corruption} ($T{=}80$, reset): for each of the $15$ corruptions we adapt $T{=}80$ steps on its mixed stream, then reset --- a single zero-repeat pass over the pool ($80\times100$ known draws). This controlled \emph{analysis} regime exposes the adaptation dynamics of Fig.~\ref{fig:geometry}. \emph{Continual} (single pass): one online pass over all $15$ corruptions, no reset, each sample seen once --- the \emph{deployment} regime, which stresses error accumulation and sample-efficiency (the gain a method extracts from each sample seen once). The difference in adaptation budget between the two is exactly why the NOVA/UniEnt ranking can invert (\S\ref{sec:exp}). All trajectory figures use a time-tracking pipeline: each iterate $\theta_t$ is frozen and evaluated on a fixed diagnostic set, disjoint from the adaptation pool, so every metric is comparable across $t$.
+
+\textbf{Model and adaptation.} A frozen WideResNet-40-2 (AugMix-trained~\cite{hendrycks2020augmix}, from RobustBench~\cite{croce2021robustbench,zagoruyko2016wrn}), feature dimension $d{=}128$; following UniEnt~\cite{gao2024unient} we adapt only the batch-norm affine scale and shift parameters $(\gamma,\beta)$ --- all convolutional weights and the linear head stay frozen --- with Adam at learning rate $10^{-3}$ and a $K{=}10$-step warm-up. \\ 
+\textbf{Data.} Known inputs are CIFAR-10-C~\cite{hendrycks2019corruptions}; novel inputs are SVHN~\cite{netzer2011svhn} under the same corruption and severity. Each test batch holds $200$ inputs, an equal split of $100$ \csid{} (covariate-shifted in-distribution, corrupted known) and $100$ \csood{} (covariate-shifted out-of-distribution, corrupted novel), drawn from a zero-repeat pool. The \emph{openness} $\alpha$ is the fraction of a batch that is novel; the equal split gives $\alpha{=}0.5$, and Fig.~\ref{fig:open} sweeps it. SVHN corruptions are seeded and disk-cached for reproducibility. \\
+\textbf{Metrics.} Both protocols (App.~\ref{app:protocol}) report four numbers. \emph{Accuracy} is classification accuracy on the \csid{} half. \emph{AUROC} is threshold-free detection quality: the probability that a randomly drawn novel input receives a higher energy than a randomly drawn known one ($0.5$ is chance, $1$ perfect separation). \emph{FPR95} fixes the threshold at which $95\%$ of known inputs are retained and reports the fraction of novel inputs wrongly admitted at that operating point (lower is better), the standard convention of the OOD-detection literature~\cite{liu2020energy,gao2024unient}. \emph{OSCR} (open-set classification rate) scores classification and rejection jointly: sweeping an acceptance threshold, it integrates the fraction of known inputs both admitted and correctly classified against the fraction of novel inputs wrongly admitted. All runs use $3$ different seeds; A100 GPUs (CINECA Leonardo).
+
+\section{Full results and figures.}
+\label{app:figs}
+
+Table~\ref{tab:full} reports all four metrics in both protocols (mean over $15$ corruptions $\pm$ std over $3$ seeds); Table~\ref{tab:percorr} breaks per-corruption detection down, where NOVA leads on $13$ of $15$ (the shared \texttt{glass\_blur} failure is analysed in App.~\ref{app:limits}).
+
+\textbf{Diagnosis over adaptation (Fig.~\ref{fig:geometry}).} Across all $15$ corruptions the geometry averages agree with gaussian-noise: entropy maximization holds novel alignment near its source value ($0.42\!\to\!0.44$, norm gap only $1.6$), whereas the $L_1$ penalty lets alignment drift ($0.42\!\to\!0.56$) but drives the gap to $2.8$ and wins detection ($89.7$ vs.\ $86.6$).
+
+\textbf{The loss carries detection (Fig.~\ref{fig:ablation}).} Variant (ii) --- NOVA's rule under UniEnt's entropy-maximization loss --- scores $86.6$, matching UniEnt's own $86.9$: NOVA's margin is the loss, not the rule. Even the \emph{none} variant clears Tent: dropping flagged inputs from the loss means only the known half adapts, so the source geometry that separates the two populations is preserved rather than overwritten.
+
+\textbf{The detection rule is secondary.} With the loss fixed to $L_1$, swapping the score (cosine vs.\ energy) or the mixture (pooled vs.\ per-batch) moves AUROC by ${\le}0.3$ points. The one property that matters is reading the \emph{frozen} source model: scoring with the adapting $\theta_t$ collapses detection to $38.5$ AUROC (vs.\ $89.7$). The remaining choice, max-cosine against an entropy score, needs care because $\lambda$ couples accuracy and detection: a stronger norm penalty raises AUROC but costs csID accuracy, so each scorer traces a frontier of accuracy--detection pairs as $\lambda$ sweeps (Fig.~\ref{fig:tradeoff}), and two scorers at the same $\lambda$ generally sit at different accuracies. At the reference $\lambda{=}0.03$ the entropy split indeed detects better, but it pays with accuracy that the max-cosine split keeps; the comparison is fair only at matched accuracy. There the max-cosine frontier dominates, $95.2$ vs.\ $90.3$ AUROC at ${\approx}83.3\%$ accuracy, and it extends to accuracies the entropy split cannot reach at any $\lambda$. Max-cosine is the stronger score at every operating point, besides being UniEnt's own.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}[t]{0.44\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_lambda.png}
+\caption{$\lambda$ sweep}
+\label{fig:lambda}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.44\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_tradeoff.png}
+\caption{accuracy--detection frontier}
+\label{fig:tradeoff}
+\end{subfigure}
+\caption{\textbf{The $\lambda$ knob and the accuracy--detection frontier} ($15$ corruptions $\times$ $3$ seeds, $\pm$ seed std). \textbf{(a)} Over $\lambda\in[0.03,0.1]$, detection climbs $89.7\!\to\!95.2$ AUROC while csID accuracy eases $84.5\!\to\!83.2\%$; the reference $\lambda{=}0.03$ is the conservative end, keeping the best accuracy at already-strong detection. \textbf{(b)} Sweeping $\lambda$ for each frozen score, the max-cosine (NOVA) frontier dominates the entropy one at every matched accuracy and reaches accuracies the entropy split cannot (\S\ref{app:figs}).}
+\label{fig:lambda_tradeoff}
+\end{figure}
+
+\textbf{Why $L_1$, not $L_2$.} NOVA leaves a mild alignment drift ($0.42\!\to\!0.56$); it is the footprint of the penalty's selectivity, not a defect. Much of the drift is not the penalty's at all: with no loss on flagged inputs, the known-side objective, acting through the shared batch-norm parameters, already lifts novel alignment to $0.49$. The two penalties differ in their pull on the feature. The $L_1$ gradient is the same for every active channel, so weakly active channels are driven to zero first and the surviving direction rotates toward the dominant coordinates (soft-thresholding); this adds the rest of the drift ($0.58$ at $\lambda{=}0.1$) but opens ${\approx}1.5\times$ the norm gap of the $L_2$ alternative at equal accuracy cost ($5.0$ vs.\ $3.3$). The $\|g\|_2^2$ gradient is proportional to the feature itself, a radial pull that shrinks without rotating (novel alignment stays at the no-penalty $0.50$), and it detects \emph{worse} at matched accuracy: $91.7$ vs.\ $95.2$ AUROC at ${\approx}83.3\%$ ($\lambda{=}0.1$). The drift is a price worth paying.
+
+\begin{table}[h]
+\caption{All metrics, mean over $15$ corruptions $\pm$ std over $3$ seeds. $\uparrow$ higher better, $\downarrow$ lower better. Best per column per protocol in \textbf{bold}. Continual UniEnt/UniEnt+ are reported \emph{gateless} for a matched comparison; adding OSTTA's reliability gate (a separable add-on) raises continual UniEnt to $97.5$ AUROC (\S\ref{sec:exp}).}
+\label{tab:full}
+\begin{center}\begin{small}
+\begin{tabular}{l|cccc|cccc}
+\toprule
+ & \multicolumn{4}{c|}{Per-corruption ($T{=}80$)} & \multicolumn{4}{c}{Continual (single-pass)} \\
+Method & Acc$\uparrow$ & AUROC$\uparrow$ & FPR95$\downarrow$ & OSCR$\uparrow$ & Acc$\uparrow$ & AUROC$\uparrow$ & FPR95$\downarrow$ & OSCR$\uparrow$ \\
+\midrule
+BN-adapt    & 81.4{\scriptsize$\pm$.8} & 80.3{\scriptsize$\pm$.9} & 76.3{\scriptsize$\pm$2.0} & 70.0{\scriptsize$\pm$1.0} & 81.5{\scriptsize$\pm$.0} & 79.9{\scriptsize$\pm$.0} & 76.9{\scriptsize$\pm$.1} & 69.8{\scriptsize$\pm$.0} \\
+Tent        & 83.7{\scriptsize$\pm$.6} & 66.1{\scriptsize$\pm$1.5} & 93.9{\scriptsize$\pm$.4} & 60.7{\scriptsize$\pm$1.5} & 72.8{\scriptsize$\pm$2.0} & 65.4{\scriptsize$\pm$1.5} & 95.4{\scriptsize$\pm$.6} & 52.7{\scriptsize$\pm$1.8} \\
+UniEnt      & 82.9{\scriptsize$\pm$.7} & 86.9{\scriptsize$\pm$.6} & 57.3{\scriptsize$\pm$2.1} & 75.8{\scriptsize$\pm$.9} & 82.5{\scriptsize$\pm$.1} & \textbf{86.1}{\scriptsize$\pm$.1} & \textbf{58.8}{\scriptsize$\pm$.4} & \textbf{74.8}{\scriptsize$\pm$.1} \\
+UniEnt+     & 82.8{\scriptsize$\pm$.6} & 86.8{\scriptsize$\pm$.6} & 57.2{\scriptsize$\pm$2.0} & 75.6{\scriptsize$\pm$.9} & 82.4{\scriptsize$\pm$.0} & 85.8{\scriptsize$\pm$.0} & 59.5{\scriptsize$\pm$.4} & 74.6{\scriptsize$\pm$.0} \\
+\textbf{NOVA} & \textbf{84.5}{\scriptsize$\pm$.7} & \textbf{89.7}{\scriptsize$\pm$.4} & \textbf{51.4}{\scriptsize$\pm$2.0} & \textbf{79.0}{\scriptsize$\pm$.8} & \textbf{83.4}{\scriptsize$\pm$.1} & 84.6{\scriptsize$\pm$.9} & 71.9{\scriptsize$\pm$5.4} & 74.7{\scriptsize$\pm$.3} \\
+\bottomrule
+\end{tabular}
+\end{small}\end{center}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Per-corruption novelty-detection AUROC$\uparrow$ (per-corruption protocol, $T{=}80$), mean over $3$ seeds. Best per row in \textbf{bold}. NOVA leads on $13$ of $15$; \texttt{glass\_blur}, where the corruption itself blurs the known/novel boundary, is the shared failure case discussed in App.~\ref{app:limits}.}
+\label{tab:percorr}
+\begin{center}\begin{small}
+\begin{tabular}{lccccc}
+\toprule
+Corruption & BN-adapt & Tent & UniEnt & UniEnt+ & NOVA \\
+\midrule
+\texttt{gaussian\_noise} & 78.7 & 68.4 & 88.8 & 89.0 & \textbf{92.6} \\
+\texttt{shot\_noise} & 84.5 & 68.4 & 92.9 & 93.0 & \textbf{96.1} \\
+\texttt{impulse\_noise} & 74.4 & 64.5 & 80.2 & 79.9 & \textbf{85.2} \\
+\texttt{defocus\_blur} & 79.5 & 72.7 & 84.3 & 83.0 & \textbf{86.1} \\
+\texttt{glass\_blur} & 65.1 & \textbf{75.1} & 63.5 & 63.8 & 69.7 \\
+\texttt{motion\_blur} & 79.7 & 59.8 & 87.3 & 87.1 & \textbf{89.5} \\
+\texttt{zoom\_blur} & 82.7 & 71.6 & 89.9 & 89.9 & \textbf{92.0} \\
+\texttt{snow} & 74.5 & 59.0 & 84.7 & 84.5 & \textbf{88.6} \\
+\texttt{frost} & 75.4 & 56.9 & 83.4 & 83.3 & \textbf{87.3} \\
+\texttt{fog} & 90.8 & 75.8 & 94.1 & 94.2 & \textbf{95.0} \\
+\texttt{brightness} & 80.4 & 70.3 & 90.5 & 90.6 & \textbf{93.5} \\
+\texttt{contrast} & 85.3 & 64.2 & 89.6 & 89.1 & \textbf{90.7} \\
+\texttt{elastic\_transform} & 82.1 & 61.8 & 89.2 & 88.6 & \textbf{91.7} \\
+\texttt{pixelate} & 88.6 & 59.0 & 96.4 & \textbf{96.8} & 96.2 \\
+\texttt{jpeg\_compression} & 82.0 & 63.5 & 89.2 & 88.9 & \textbf{91.3} \\
+\midrule
+mean & 80.3 & 66.1 & 86.9 & 86.8 & \textbf{89.7} \\
+\bottomrule
+\end{tabular}
+\end{small}\end{center}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[t]{0.40\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_ablation.png}
+\caption{\textbf{The loss, not the detection rule, drives detection.} The detection rule is held fixed at NOVA's (frozen max-cosine score, pooled Gaussian-mixture posterior); only the loss on likely-novel inputs changes: \emph{none} (flagged inputs excluded), entropy maximization, feature-norm suppression. Tent, which has no detector and adapts on every input, is the hatched reference bar. Mean over $15$ corruptions, error bars $\pm$ std over $3$ seeds.}
+\label{fig:ablation}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.46\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_openness.png}
+\caption{Detection AUROC vs.\ the fraction of novel inputs per batch (subset of corruptions, $\pm$ std over $3$ seeds). NOVA stays above UniEnt at every level, and its margin grows as novelty increases.}
+\label{fig:open}
+\end{minipage}
+\end{figure}
+
+\section{Relabelling and absorption.}
+\label{app:absorb}
+Where does the rotation of \S\ref{sec:setup} send novel features? Two diagnostics answer this, both measured against the frozen source model $\theta_0$ as a fixed reference (Fig.~\ref{fig:absorb}; gaussian-noise, seed 0). Under Tent it is a \emph{relabelling} --- the \csood{} cosine to each input's $\theta_0$-predicted class falls ($0.40\!\to\!0.32$) while its max cosine rises, so novel features rotate onto \emph{other} prototypes --- and an \emph{absorption}: the \csood{} distance to the nearest frozen clean-CIFAR centroid shrinks ($2.82\!\to\!2.30$) below the corrupted-\csid{} distance ($2.40\!\to\!2.68$), leaving novel inputs closer to the clean centroids than known ones. NOVA halts both (source-cosine $0.40\!\to\!0.43$, centroid $2.82\!\to\!2.82$).
+
+\begin{figure}[t]
+\centering
+\begin{subfigure}[b]{0.54\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_absorption.png}
+\caption{relabelling \& absorption over adaptation}
+\label{fig:absorb}
+\end{subfigure}\hfill
+\begin{subfigure}[b]{0.40\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_score_density.png}
+\caption{frozen score at $t{=}0$}
+\label{fig:scoredens}
+\end{subfigure}\\[6pt]
+\begin{subfigure}[b]{0.52\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_distributions.png}
+\caption{per-sample energy \& feature norm at end of adaptation}
+\label{fig:dist}
+\end{subfigure}\hfill
+\begin{subfigure}[b]{0.40\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/fig_confidence.png}
+\caption{novel confidence over adaptation}
+\label{fig:confidence}
+\end{subfigure}
+\caption{\textbf{Geometry diagnostics (gaussian-noise).} \textbf{(a)} \csood{} cosine to the $\theta_0$-predicted class (\emph{left}) and distance to the nearest frozen clean-CIFAR centroid (\emph{right}): Tent rotates novel features onto \emph{other} prototypes and pulls them into the source classes; NOVA halts both (seed 0). \textbf{(b)} The frozen max-cosine score separates the populations before any adaptation (means $0.54$ vs.\ $0.40$); the fitted two-component mixture (App.~\ref{app:method}) becomes NOVA's novelty posterior. \textbf{(c)} Per-sample energy (top) and feature norm (bottom) of known (\csid, blue) vs.\ novel (\csood, red) inputs, each panel titled by method: under Tent the populations overlap (detection fails), under NOVA they separate on both axes. \textbf{(d)} Mean softmax confidence on novel inputs (methods as in (a), mean $\pm$ std over $3$ seeds): Tent's rotation inflates it ($0.69\!\to\!0.87$, the pair cited in \S\ref{sec:setup}); NOVA's norm suppression pushes it \emph{below} the un-adapted baseline.}
+\label{fig:diagnostics}
+\end{figure}
+
+\section{Limitations and future work.}
+\label{app:limits}
+% \textbf{Limitations.} Three bound the scope of these claims. \emph{The novel set:} we study a single novel-input source, SVHN under corruption, at a fixed average openness; every claim is tested only there. \emph{Protocol-bound strength:} NOVA's advantage is not universal. Its feature-norm penalty needs several gradient steps to open the norm gap, so under the strict single-pass stream UniEnt's single-step entropy maximization is marginally more sample-efficient (Table~\ref{tab:full}), though NOVA still leads on accuracy. \emph{Foundation of the frozen score:} the detection rule is only as good as the separation present at $t{=}0$. When the corruption itself blurs the known/novel boundary, \texttt{glass\_blur} being the extreme case, no method, ours included, separates the populations well, and there the induced norm margin rests on too weak a foundation to help.
+\textbf{Limitations.} Three bound the scope of these claims. First, we study a single novel-input source, SVHN under corruption, at a fixed average openness, so every claim is tested only there. Second, NOVA's advantage is not universal: its feature-norm penalty needs several gradient steps to open the norm gap, so under the strict single-pass stream UniEnt's single-step entropy maximization is marginally more sample-efficient (Table~\ref{tab:full}), though NOVA still leads on accuracy. Third, the detection rule is only as good as the separation present at $t{=}0$: when the corruption itself blurs the known/novel boundary, \texttt{glass\_blur} being the extreme case, no method, ours included, separates the populations well, and there the induced norm margin rests on too weak a foundation to help.
+
+\textbf{Future work.} Because the diagnosis and the ablation turn on last-layer geometry rather than the identity of the novel set, we expect them to transfer; demonstrating that breadth, across novel sources and openness levels, is future work. A second open problem is the protocol dependence of \S\ref{sec:exp}: NOVA leads given a multi-step budget, UniEnt under a strict single pass, and no variant yet wins both. OSTTA's reliability gate alone does not reconcile them: added on top of NOVA's frozen-score rule it lifts continual detection from $84.6$ to $89.8{\pm}0.7$ AUROC ($3$ seeds, all $15$ corruptions), but costs accuracy ($77.9$ vs.\ $83.4\%$) and still trails the gated entropy losses (UniEnt $97.5$). The more promising open direction is spending the step budget where the posterior is already trustworthy: a confidence-gated learning rate in place of the fixed warm-up.
+
+\end{document}

@@ -1,0 +1,4 @@
+- method=cell_scorer_adapting
+- corruption=jpeg_compression
+- seed=1
+- device=cuda

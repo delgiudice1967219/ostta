@@ -1,0 +1,4 @@
+- method=cell_maxcos_perbatch_l1
+- corruption=impulse_noise
+- seed=0
+- device=cuda

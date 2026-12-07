@@ -1,0 +1,5 @@
+- method=nova
+- corruption=snow
+- method.lam=0.1
+- seed=2
+- device=cuda

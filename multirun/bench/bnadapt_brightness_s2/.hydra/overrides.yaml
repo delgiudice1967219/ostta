@@ -1,0 +1,4 @@
+- method=bnadapt
+- corruption=brightness
+- seed=2
+- device=cuda

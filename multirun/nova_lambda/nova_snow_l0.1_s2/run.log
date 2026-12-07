@@ -1,0 +1,84 @@
+[2026-07-04 13:29:18,835][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.1
+  warmup_K: 10
+  frozen: false
+corruption: snow
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-04 13:29:19,223][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-04 13:29:20,144][__main__][INFO] - Method=nova (frozen=False)
+[2026-07-04 13:30:16,732][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/nova_lambda/nova_snow_l0.1_s2
+[2026-07-04 13:30:16,732][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.750251625,
+    "tT": 0.9512230000000002
+  },
+  "acc": {
+    "t0": 0.8380000591278076,
+    "tT": 0.8545000553131104
+  },
+  "fpr": {
+    "t0": 0.664,
+    "tT": 0.1915
+  },
+  "oscr": {
+    "t0": 0.67825575,
+    "tT": 0.8294929999999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.04514455795288086,
+    "tT": 4.339605808258057
+  },
+  "norm_gap_l1": {
+    "t0": -3.5137710571289062,
+    "tT": 21.82314682006836
+  },
+  "maxcos_id": {
+    "t0": 0.5641207098960876,
+    "tT": 0.597232460975647
+  },
+  "maxcos_ood": {
+    "t0": 0.4250660836696625,
+    "tT": 0.5617849230766296
+  },
+  "conf_ood": {
+    "t0": 0.7203486561775208,
+    "tT": 0.500899076461792
+  },
+  "srccos_ood": {
+    "t0": 0.4246244430541992,
+    "tT": 0.28698116540908813
+  },
+  "cdist_id": {
+    "t0": 2.3107190132141113,
+    "tT": 2.9955713748931885
+  },
+  "cdist_ood": {
+    "t0": 2.793015480041504,
+    "tT": 3.253953695297241
+  }
+}

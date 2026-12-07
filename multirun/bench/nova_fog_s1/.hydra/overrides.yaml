@@ -1,0 +1,4 @@
+- method=nova
+- corruption=fog
+- seed=1
+- device=cuda

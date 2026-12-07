@@ -1,0 +1,97 @@
+[2026-07-04 09:17:39,912][HYDRA] Launching 2 jobs locally
+[2026-07-04 09:17:39,912][HYDRA] 	#0 : method=unient ++method.reliability_gate=False device=cuda seed=1
+[2026-07-04 09:17:39,976][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+severity: 5
+ood_source: svhn_c
+n_examples: 10000
+batch_csid: 100
+seed: 1
+svhnc_cache: true
+device: cuda
+out_dir: null
+corruptions: null
+
+[2026-07-04 09:17:41,737][__main__][INFO] - Method=unient (frozen=False); continual over 15 corruptions
+[2026-07-04 09:18:13,625][__main__][INFO] - [gaussian_noise] {"acc": 0.7901999950408936, "auroc": 0.8775750700000001, "fpr": 0.3932, "oscr": 0.73162317}
+[2026-07-04 09:18:19,000][__main__][INFO] - [shot_noise] {"acc": 0.8202000260353088, "auroc": 0.936258035, "fpr": 0.2553, "oscr": 0.7890088749999999}
+[2026-07-04 09:18:24,333][__main__][INFO] - [impulse_noise] {"acc": 0.73089998960495, "auroc": 0.8299163450000001, "fpr": 0.5193, "oscr": 0.654095745}
+[2026-07-04 09:18:29,604][__main__][INFO] - [defocus_blur] {"acc": 0.8389000296592712, "auroc": 0.8120383, "fpr": 0.6112, "oscr": 0.72570427}
+[2026-07-04 09:18:34,874][__main__][INFO] - [glass_blur] {"acc": 0.7106999754905701, "auroc": 0.63281191, "fpr": 0.8665, "oscr": 0.520760825}
+[2026-07-04 09:18:40,309][__main__][INFO] - [motion_blur] {"acc": 0.8629999756813049, "auroc": 0.855989845, "fpr": 0.5141, "oscr": 0.771784465}
+[2026-07-04 09:18:45,578][__main__][INFO] - [zoom_blur] {"acc": 0.8924000263214111, "auroc": 0.87974828, "fpr": 0.4117, "oscr": 0.8146673550000001}
+[2026-07-04 09:18:50,812][__main__][INFO] - [snow] {"acc": 0.8349000215530396, "auroc": 0.8323293199999999, "fpr": 0.4653, "oscr": 0.74240609}
+[2026-07-04 09:18:56,088][__main__][INFO] - [frost] {"acc": 0.83160001039505, "auroc": 0.83583264, "fpr": 0.4392, "oscr": 0.7494582949999998}
+[2026-07-04 09:19:01,324][__main__][INFO] - [fog] {"acc": 0.8565000295639038, "auroc": 0.9388440250000001, "fpr": 0.2854, "oscr": 0.8219854950000001}
+[2026-07-04 09:19:06,734][__main__][INFO] - [brightness] {"acc": 0.9017000198364258, "auroc": 0.89310026, "fpr": 0.3829, "oscr": 0.831331555}
+[2026-07-04 09:19:12,026][__main__][INFO] - [contrast] {"acc": 0.8819000124931335, "auroc": 0.88904386, "fpr": 0.4454, "oscr": 0.8130256}
+[2026-07-04 09:19:17,215][__main__][INFO] - [elastic_transform] {"acc": 0.8052999973297119, "auroc": 0.8829520700000001, "fpr": 0.426, "oscr": 0.74214622}
+[2026-07-04 09:19:22,482][__main__][INFO] - [pixelate] {"acc": 0.8392000198364258, "auroc": 0.96261517, "fpr": 0.1746, "oscr": 0.81978874}
+[2026-07-04 09:19:27,709][__main__][INFO] - [jpeg_compression] {"acc": 0.7883999943733215, "auroc": 0.877846315, "fpr": 0.4773, "oscr": 0.7248404800000001}
+[2026-07-04 09:19:27,713][__main__][INFO] - Saved summary.json + continual.npz to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/continual_gateless/seed1/unient
+[2026-07-04 09:19:27,713][__main__][INFO] - Summary mean:
+{
+  "acc": 0.8257200082143148,
+  "auroc": 0.8624600963333332,
+  "fpr": 0.4444933333333333,
+  "oscr": 0.7501751453333334
+}
+[2026-07-04 09:19:27,724][HYDRA] 	#1 : method=unient_plus ++method.reliability_gate=False device=cuda seed=1
+[2026-07-04 09:19:27,792][__main__][INFO] - Config:
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+severity: 5
+ood_source: svhn_c
+n_examples: 10000
+batch_csid: 100
+seed: 1
+svhnc_cache: true
+device: cuda
+out_dir: null
+corruptions: null
+
+[2026-07-04 09:19:27,860][__main__][INFO] - Method=unient_plus (frozen=False); continual over 15 corruptions
+[2026-07-04 09:19:32,745][__main__][INFO] - [gaussian_noise] {"acc": 0.7883999943733215, "auroc": 0.87712481, "fpr": 0.3992, "oscr": 0.729593825}
+[2026-07-04 09:19:37,653][__main__][INFO] - [shot_noise] {"acc": 0.8192999958992004, "auroc": 0.9357001300000001, "fpr": 0.2585, "oscr": 0.7883141699999999}
+[2026-07-04 09:19:42,557][__main__][INFO] - [impulse_noise] {"acc": 0.7290999889373779, "auroc": 0.8281229449999999, "fpr": 0.5158, "oscr": 0.65253126}
+[2026-07-04 09:19:47,500][__main__][INFO] - [defocus_blur] {"acc": 0.8396999835968018, "auroc": 0.78947652, "fpr": 0.676, "oscr": 0.708815135}
+[2026-07-04 09:19:52,397][__main__][INFO] - [glass_blur] {"acc": 0.7074000239372253, "auroc": 0.61607536, "fpr": 0.8973, "oscr": 0.50704264}
+[2026-07-04 09:19:57,337][__main__][INFO] - [motion_blur] {"acc": 0.8611999750137329, "auroc": 0.8442372300000001, "fpr": 0.5781, "oscr": 0.760497685}
+[2026-07-04 09:20:02,329][__main__][INFO] - [zoom_blur] {"acc": 0.8913999795913696, "auroc": 0.8805608349999999, "fpr": 0.4184, "oscr": 0.8145783500000001}
+[2026-07-04 09:20:07,239][__main__][INFO] - [snow] {"acc": 0.8343999981880188, "auroc": 0.831429135, "fpr": 0.475, "oscr": 0.74153}
+[2026-07-04 09:20:12,160][__main__][INFO] - [frost] {"acc": 0.8342000246047974, "auroc": 0.8329384099999999, "fpr": 0.4453, "oscr": 0.74821124}
+[2026-07-04 09:20:17,424][__main__][INFO] - [fog] {"acc": 0.8572999835014343, "auroc": 0.93714023, "fpr": 0.287, "oscr": 0.822273755}
+[2026-07-04 09:20:22,408][__main__][INFO] - [brightness] {"acc": 0.8988000154495239, "auroc": 0.8929361400000001, "fpr": 0.3841, "oscr": 0.8299142850000001}
+[2026-07-04 09:20:27,351][__main__][INFO] - [contrast] {"acc": 0.8802000284194946, "auroc": 0.880295385, "fpr": 0.4741, "oscr": 0.805122495}
+[2026-07-04 09:20:32,235][__main__][INFO] - [elastic_transform] {"acc": 0.8034999966621399, "auroc": 0.87562443, "fpr": 0.4397, "oscr": 0.73616891}
+[2026-07-04 09:20:37,149][__main__][INFO] - [pixelate] {"acc": 0.8357999920845032, "auroc": 0.964594935, "fpr": 0.1709, "oscr": 0.8190930300000001}
+[2026-07-04 09:20:42,102][__main__][INFO] - [jpeg_compression] {"acc": 0.7894999980926514, "auroc": 0.8784212499999999, "fpr": 0.473, "oscr": 0.725612805}
+[2026-07-04 09:20:42,106][__main__][INFO] - Saved summary.json + continual.npz to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/continual_gateless/seed1/unient_plus
+[2026-07-04 09:20:42,106][__main__][INFO] - Summary mean:
+{
+  "acc": 0.8246799985567729,
+  "auroc": 0.857645183,
+  "fpr": 0.4594933333333333,
+  "oscr": 0.7459533056666666
+}

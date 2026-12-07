@@ -1,0 +1,6 @@
+- method=tent
+- corruption=brightness
+- seed=0
+- device=cuda
+- method.marginal_lambda=0.0
+- method.warmup_K=10

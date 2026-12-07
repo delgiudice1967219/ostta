@@ -1,0 +1,9 @@
+- method=nova
+- corruption=gaussian_noise
+- device=cpu
+- T=2
+- n_examples=300
+- n_diag=12
+- batch_size=8
+- dump_features=true
+- out_dir=/leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/221b16e3-4991-4428-826a-b69327bab466/scratchpad/tsne_smoke

@@ -1,0 +1,5 @@
+- method=bnadapt
+- corruption=frost
+- seed=2
+- device=cuda
+- ++dump_per_sample=True

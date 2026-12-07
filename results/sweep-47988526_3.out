@@ -1,0 +1,23 @@
+array task 3 -> corruption defocus_blur
+Traceback (most recent call last):
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/run.py", line 8, in <module>
+    import hydra
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/hydra/__init__.py", line 5, in <module>
+    from hydra import utils
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/hydra/utils.py", line 8, in <module>
+    import hydra._internal.instantiate._instantiate2
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/hydra/_internal/instantiate/_instantiate2.py", line 9, in <module>
+    from omegaconf import OmegaConf, SCMode
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/omegaconf/__init__.py", line 1, in <module>
+    from .base import Container, DictKeyType, Node, SCMode, UnionNode
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/omegaconf/base.py", line 9, in <module>
+    from antlr4 import ParserRuleContext
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/antlr4/__init__.py", line 5, in <module>
+    from antlr4.BufferedTokenStream import TokenStream
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/antlr4/BufferedTokenStream.py", line 18, in <module>
+    from antlr4.error.Errors import IllegalStateException
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/antlr4/error/Errors.py", line 38, in <module>
+    from antlr4.ParserRuleContext import ParserRuleContext
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/antlr4/ParserRuleContext.py", line 28, in <module>
+    from antlr4.RuleContext import RuleContext
+ModuleNotFoundError: No module named 'antlr4.RuleContext'

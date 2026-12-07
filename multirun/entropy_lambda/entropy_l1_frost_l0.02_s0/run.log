@@ -1,0 +1,85 @@
+[2026-07-04 11:03:05,504][__main__][INFO] - Config:
+method:
+  name: entropy_l1
+  score: entropy
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.02
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+dump_features: false
+
+[2026-07-04 11:03:05,795][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-04 11:03:06,563][__main__][INFO] - Method=entropy_l1 (frozen=False)
+[2026-07-04 11:04:44,320][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/entropy_lambda/entropy_l1_frost_l0.02_s0
+[2026-07-04 11:04:44,320][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.75346875,
+    "tT": 0.8798422499999999
+  },
+  "acc": {
+    "t0": 0.8260000348091125,
+    "tT": 0.8285000324249268
+  },
+  "fpr": {
+    "t0": 0.5765,
+    "tT": 0.294
+  },
+  "oscr": {
+    "t0": 0.6851703750000001,
+    "tT": 0.77494025
+  },
+  "norm_gap_l2": {
+    "t0": 0.1580367088317871,
+    "tT": 3.3428330421447754
+  },
+  "norm_gap_l1": {
+    "t0": -2.939321517944336,
+    "tT": 15.536934852600098
+  },
+  "maxcos_id": {
+    "t0": 0.5625453591346741,
+    "tT": 0.5934683084487915
+  },
+  "maxcos_ood": {
+    "t0": 0.42119163274765015,
+    "tT": 0.449639230966568
+  },
+  "conf_ood": {
+    "t0": 0.71012943983078,
+    "tT": 0.48675259947776794
+  },
+  "srccos_ood": {
+    "t0": 0.42083778977394104,
+    "tT": 0.37962594628334045
+  },
+  "cdist_id": {
+    "t0": 2.360368013381958,
+    "tT": 2.913804769515991
+  },
+  "cdist_ood": {
+    "t0": 2.7847819328308105,
+    "tT": 3.212944507598877
+  }
+}

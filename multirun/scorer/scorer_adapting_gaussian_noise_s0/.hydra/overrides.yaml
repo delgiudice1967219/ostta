@@ -1,0 +1,4 @@
+- method=cell_scorer_adapting
+- corruption=gaussian_noise
+- seed=0
+- device=cuda

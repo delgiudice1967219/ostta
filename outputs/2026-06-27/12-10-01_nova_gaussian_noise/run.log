@@ -1,0 +1,60 @@
+[2026-06-27 12:10:01,054][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 2
+seed: 0
+n_diag: 8
+batch_size: 200
+device: cuda
+out_dir: results/gpu_smoke_nova
+n_examples: 300
+
+[2026-06-27 12:10:03,513][__main__][INFO] - Loaded csID=300, csOOD=300
+[2026-06-27 12:10:06,522][__main__][INFO] - Method=nova (frozen=False)
+[2026-06-27 12:10:27,829][__main__][INFO] - Saved timetrack.npz + summary.json to results/gpu_smoke_nova
+[2026-06-27 12:10:27,829][__main__][INFO] - Summary:
+{
+  "n_points": 3,
+  "t0": 0,
+  "tT": 2,
+  "auroc": {
+    "t0": 0.796875,
+    "tT": 0.796875
+  },
+  "acc": {
+    "t0": 0.875,
+    "tT": 0.875
+  },
+  "norm_gap_l2": {
+    "t0": 0.11948966979980469,
+    "tT": 0.13675737380981445
+  },
+  "norm_gap_l1": {
+    "t0": -2.3763294219970703,
+    "tT": -2.259082794189453
+  },
+  "maxcos_id": {
+    "t0": 0.5387163162231445,
+    "tT": 0.5395288467407227
+  },
+  "maxcos_ood": {
+    "t0": 0.3488025963306427,
+    "tT": 0.34873804450035095
+  },
+  "conf_ood": {
+    "t0": 0.6067532300949097,
+    "tT": 0.6060417890548706
+  }
+}

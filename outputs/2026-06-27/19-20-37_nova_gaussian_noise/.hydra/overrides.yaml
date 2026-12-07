@@ -1,0 +1,8 @@
+- method=nova
+- corruption=gaussian_noise
+- device=cpu
+- T=2
+- n_examples=300
+- n_ood_examples=300
+- n_diag=8
+- out_dir=/leonardo_scratch/large/userexternal/xdelgiud/tmp/restructure_smoke

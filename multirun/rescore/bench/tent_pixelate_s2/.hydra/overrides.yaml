@@ -1,0 +1,7 @@
+- method=tent
+- corruption=pixelate
+- seed=2
+- device=cuda
+- method.marginal_lambda=0.0
+- method.warmup_K=10
+- ++dump_per_sample=True

@@ -2,12 +2,6 @@ __pycache__/
 *.pyc
 *.egg-info/
 .venv/
-results/
-outputs/
-multirun/
-docs/
-paper/
-tests/
 data/CIFAR-10-C/
 data/models/
 data/content
@@ -17,3 +11,12 @@ data/svhnc_cache/
 data/cifar-10-batches-py
 data/*.tar.gz
 .log
+
+# Rebuildable paper compilation files (keep source, PDFs, and figures).
+/paper/*.aux
+/paper/*.blg
+/paper/*.fdb_latexmk
+/paper/*.fls
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz

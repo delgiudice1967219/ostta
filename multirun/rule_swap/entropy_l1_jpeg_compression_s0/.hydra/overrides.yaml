@@ -1,0 +1,4 @@
+- method=cell_entropy_l1
+- corruption=jpeg_compression
+- seed=0
+- device=cuda

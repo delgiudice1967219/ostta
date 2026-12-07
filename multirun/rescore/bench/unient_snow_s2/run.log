@@ -1,0 +1,87 @@
+[2026-07-06 01:46:44,120][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: snow
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: true
+dump_features: false
+
+[2026-07-06 01:46:44,426][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-06 01:46:45,089][__main__][INFO] - Method=unient (frozen=False)
+[2026-07-06 01:47:18,662][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_snow_s2
+[2026-07-06 01:47:18,827][__main__][INFO] - Saved dump.npz (per-sample=True, features=False) to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_snow_s2
+[2026-07-06 01:47:18,827][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.750251625,
+    "tT": 0.850747
+  },
+  "acc": {
+    "t0": 0.8380000591278076,
+    "tT": 0.8525000214576721
+  },
+  "fpr": {
+    "t0": 0.664,
+    "tT": 0.4475
+  },
+  "oscr": {
+    "t0": 0.67825575,
+    "tT": 0.7649222499999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.04514455795288086,
+    "tT": 1.1065926551818848
+  },
+  "norm_gap_l1": {
+    "t0": -3.5137710571289062,
+    "tT": 2.0912246704101562
+  },
+  "maxcos_id": {
+    "t0": 0.5641207098960876,
+    "tT": 0.5941746830940247
+  },
+  "maxcos_ood": {
+    "t0": 0.4250660836696625,
+    "tT": 0.42717695236206055
+  },
+  "conf_ood": {
+    "t0": 0.7203486561775208,
+    "tT": 0.7090222835540771
+  },
+  "srccos_ood": {
+    "t0": 0.4246244430541992,
+    "tT": 0.4152933359146118
+  },
+  "cdist_id": {
+    "t0": 2.3107190132141113,
+    "tT": 2.5017027854919434
+  },
+  "cdist_ood": {
+    "t0": 2.793015480041504,
+    "tT": 2.7615835666656494
+  }
+}

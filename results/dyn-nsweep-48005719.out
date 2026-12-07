@@ -1,0 +1,116 @@
+/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/robustbench/loaders.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[2026-06-28 14:46:18,645][__main__][INFO] - Config:
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 20
+T: 80
+seed: 0
+n_diag: 2000
+n_examples: 10000
+n_ood_examples: null
+batch_size: 200
+device: cuda
+out_dir: results/dyn_N20
+
+[2026-06-28 14:46:19,691][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 14:46:41,361][__main__][INFO] - Scored stream T=80, D csID=2000 csOOD=2000
+[2026-06-28 14:46:42,928][__main__][INFO] - Saved posterior_quality.npz + summary.json to results/dyn_N20/results/dynamics
+[2026-06-28 14:46:42,928][__main__][INFO] - Summary:
+{
+  "pooled_nll": {
+    "t0": -0.29694071768896385,
+    "tT": -0.5459641568267238,
+    "mean": -0.5414660186529844,
+    "std": 0.03329060629186037
+  },
+  "pooled_split_acc": {
+    "t0": 0.579,
+    "tT": 0.77725,
+    "mean": 0.77800625,
+    "std": 0.02272261315160517
+  },
+  "pooled_auroc": {
+    "t0": 0.8549482499999999,
+    "tT": 0.8581957499999999,
+    "mean": 0.8580429859375001,
+    "std": 0.0006831690018976244
+  },
+  "perbatch_nll": {
+    "t0": -0.4610106493497484,
+    "tT": -0.43046235554156326,
+    "mean": -0.35636468168485996,
+    "std": 0.20635104917694755
+  },
+  "perbatch_split_acc": {
+    "t0": 0.77525,
+    "tT": 0.7769999999999999,
+    "mean": 0.7455093749999999,
+    "std": 0.05326009944939433
+  },
+  "perbatch_auroc": {
+    "t0": 0.8581957499999999,
+    "tT": 0.8581957499999999,
+    "mean": 0.8477439125,
+    "std": 0.04079048247438995
+  }
+}
+/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/robustbench/loaders.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[2026-06-28 14:46:59,272][__main__][INFO] - Config:
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+n_examples: 10000
+n_ood_examples: null
+batch_size: 200
+device: cuda
+out_dir: results/dyn_N200
+
+[2026-06-28 14:46:59,585][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 14:47:00,849][__main__][INFO] - Scored stream T=80, D csID=2000 csOOD=2000
+[2026-06-28 14:47:07,439][__main__][INFO] - Saved posterior_quality.npz + summary.json to results/dyn_N200/results/dynamics
+[2026-06-28 14:47:07,439][__main__][INFO] - Summary:
+{
+  "pooled_nll": {
+    "t0": -0.5661472643188005,
+    "tT": -0.5653830951164279,
+    "mean": -0.5644552812083752,
+    "std": 0.0018035394424691818
+  },
+  "pooled_split_acc": {
+    "t0": 0.77825,
+    "tT": 0.77875,
+    "mean": 0.7788562500000001,
+    "std": 0.0010441615954918054
+  },
+  "pooled_auroc": {
+    "t0": 0.8581957499999999,
+    "tT": 0.8581957499999999,
+    "mean": 0.8581957499999999,
+    "std": 0.0
+  },
+  "perbatch_nll": {
+    "t0": -0.5665939247590727,
+    "tT": -0.5728456240197083,
+    "mean": -0.5563070525639867,
+    "std": 0.014811062253252044
+  },
+  "perbatch_split_acc": {
+    "t0": 0.7769999999999999,
+    "tT": 0.78375,
+    "mean": 0.778725,
+    "std": 0.005055257164576293
+  },
+  "perbatch_auroc": {
+    "t0": 0.8581957499999999,
+    "tT": 0.8581957499999999,
+    "mean": 0.858195578125,
+    "std": 1.2359167586692794e-06
+  }
+}

@@ -1,0 +1,5 @@
+- method=nova
+- corruption=pixelate
+- alpha=0.75
+- seed=0
+- device=cuda

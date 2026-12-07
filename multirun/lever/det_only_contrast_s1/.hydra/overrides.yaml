@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=contrast
+- seed=1
+- device=cuda

@@ -1,0 +1,3 @@
+- method=bnadapt
+- corruption=motion_blur
+- device=cuda

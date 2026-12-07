@@ -1,0 +1,3 @@
+- method=bnadapt
+- device=cuda
+- seed=2

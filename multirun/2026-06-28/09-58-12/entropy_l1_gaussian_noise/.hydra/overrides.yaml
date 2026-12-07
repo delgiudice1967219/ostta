@@ -1,0 +1,3 @@
+- method=cell_entropy_l1
+- corruption=gaussian_noise
+- device=cuda

@@ -1,0 +1,170 @@
+array task 8 -> corruption frost
+[2026-06-28 10:07:02,943][HYDRA] Launching 5 jobs locally
+[2026-06-28 10:07:02,943][HYDRA] 	#0 : method=bnadapt corruption=frost device=cuda
+[2026-06-28 10:07:03,005][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:10:11,979][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 10:10:13,693][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-06-28 10:10:14,697][HYDRA] 	#1 : method=tent corruption=frost device=cuda
+[2026-06-28 10:10:14,759][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:10:14,766][HYDRA] 	#2 : method=nova corruption=frost device=cuda
+[2026-06-28 10:10:14,828][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:10:14,829][HYDRA] 	#3 : method=unient corruption=frost device=cuda
+[2026-06-28 10:10:14,888][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:10:14,889][HYDRA] 	#4 : method=unient_plus corruption=frost device=cuda
+[2026-06-28 10:10:14,949][__main__][INFO] - Config:
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  frozen: false
+corruption: frost
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+Error executing job with overrides: ['method=bnadapt', 'corruption=frost', 'device=cuda']
+Traceback (most recent call last):
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/run.py", line 215, in main
+    run_pipeline(cfg, out_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/run.py", line 189, in run_pipeline
+    trajectory = run_timetrack(
+        backbone, adapter, stream, D, cfg.T, batch_size=cfg.batch_size
+    )
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/eval/timetrack.py", line 130, in run_timetrack
+    trajectory.append(_eval_theta_t(backbone, 0, D, batch_size))
+                      ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/eval/timetrack.py", line 72, in _eval_theta_t
+    feat_id, logits_id, feat_ood, logits_ood = _diag_forward(
+                                               ~~~~~~~~~~~~~^
+        backbone, D.x_csid, D.x_csood, batch_size
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/eval/timetrack.py", line 46, in _diag_forward
+    feat, logits = backbone._forward(x_batch)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/src/models/backbone.py", line 77, in _forward
+    logits = self.model(x)
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/leonardo_work/IscrC_AIM/open-set-tta-dlai/.venv/lib/python3.13/site-packages/robustbench/model_zoo/cifar10.py", line 55, in forward
+    x = (x - self.mu) / self.sigma
+        ~~~~~~~~~~~~~~^~~~~~~~~~~~
+RuntimeError: CUDA error: an illegal instruction was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

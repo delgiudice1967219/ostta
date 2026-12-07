@@ -1,0 +1,87 @@
+[2026-07-06 01:35:32,961][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: shot_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: true
+dump_features: false
+
+[2026-07-06 01:35:33,524][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-06 01:35:34,948][__main__][INFO] - Method=unient (frozen=False)
+[2026-07-06 01:36:08,086][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_shot_noise_s2
+[2026-07-06 01:36:08,258][__main__][INFO] - Saved dump.npz (per-sample=True, features=False) to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/unient_shot_noise_s2
+[2026-07-06 01:36:08,259][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8495305000000001,
+    "tT": 0.9335522500000002
+  },
+  "acc": {
+    "t0": 0.8115000128746033,
+    "tT": 0.8255000114440918
+  },
+  "fpr": {
+    "t0": 0.505,
+    "tT": 0.258
+  },
+  "oscr": {
+    "t0": 0.724597125,
+    "tT": 0.788398125
+  },
+  "norm_gap_l2": {
+    "t0": 0.7965693473815918,
+    "tT": 2.084155559539795
+  },
+  "norm_gap_l1": {
+    "t0": 0.24176597595214844,
+    "tT": 7.220125198364258
+  },
+  "maxcos_id": {
+    "t0": 0.5616011023521423,
+    "tT": 0.5907410979270935
+  },
+  "maxcos_ood": {
+    "t0": 0.3946100175380707,
+    "tT": 0.39545097947120667
+  },
+  "conf_ood": {
+    "t0": 0.6639420390129089,
+    "tT": 0.6414624452590942
+  },
+  "srccos_ood": {
+    "t0": 0.3943501114845276,
+    "tT": 0.3810514211654663
+  },
+  "cdist_id": {
+    "t0": 2.3319449424743652,
+    "tT": 2.649360179901123
+  },
+  "cdist_ood": {
+    "t0": 2.890493631362915,
+    "tT": 2.8498458862304688
+  }
+}

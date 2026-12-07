@@ -1,0 +1,3 @@
+- method=bnadapt
+- corruption=pixelate
+- device=cuda

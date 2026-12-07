@@ -1,0 +1,8 @@
+- method=tent
+- corruption=gaussian_noise
+- seed=0
+- dump_features=true
+- device=cuda
+- method.marginal_lambda=0.0
+- method.warmup_K=10
+- out_dir=multirun/tsne/tent

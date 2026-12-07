@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=motion_blur
+- seed=2
+- device=cuda

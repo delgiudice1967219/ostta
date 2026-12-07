@@ -1,0 +1,4 @@
+- method=cell_energy_l1
+- corruption=contrast
+- seed=2
+- device=cuda

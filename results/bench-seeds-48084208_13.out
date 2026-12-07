@@ -1,0 +1,660 @@
+[2026-06-29 15:21:12,870][HYDRA] Launching 6 jobs locally
+[2026-06-29 15:21:12,871][HYDRA] 	#0 : method=bnadapt corruption=pixelate seed=0 device=cuda
+[2026-06-29 15:21:12,934][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:21:13,920][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:21:16,035][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-06-29 15:21:54,837][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/bnadapt_pixelate_s0
+[2026-06-29 15:21:54,837][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8884697500000001,
+    "tT": 0.8884697500000001
+  },
+  "acc": {
+    "t0": 0.8320000171661377,
+    "tT": 0.8320000171661377
+  },
+  "fpr": {
+    "t0": 0.399,
+    "tT": 0.399
+  },
+  "oscr": {
+    "t0": 0.7669555,
+    "tT": 0.7669555
+  },
+  "norm_gap_l2": {
+    "t0": 1.131765365600586,
+    "tT": 1.131765365600586
+  },
+  "norm_gap_l1": {
+    "t0": 2.637256622314453,
+    "tT": 2.637256622314453
+  },
+  "maxcos_id": {
+    "t0": 0.5538723468780518,
+    "tT": 0.5538723468780518
+  },
+  "maxcos_ood": {
+    "t0": 0.3786497414112091,
+    "tT": 0.3786497414112091
+  },
+  "conf_ood": {
+    "t0": 0.6327183842658997,
+    "tT": 0.6327183842658997
+  }
+}
+[2026-06-29 15:21:54,855][HYDRA] 	#1 : method=bnadapt corruption=pixelate seed=1 device=cuda
+[2026-06-29 15:21:54,919][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:22:00,755][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:22:00,824][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-06-29 15:22:15,474][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/bnadapt_pixelate_s1
+[2026-06-29 15:22:15,475][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.87393275,
+    "tT": 0.87393275
+  },
+  "acc": {
+    "t0": 0.8095000386238098,
+    "tT": 0.8095000386238098
+  },
+  "fpr": {
+    "t0": 0.4665,
+    "tT": 0.4665
+  },
+  "oscr": {
+    "t0": 0.739498375,
+    "tT": 0.739498375
+  },
+  "norm_gap_l2": {
+    "t0": 1.1000494956970215,
+    "tT": 1.1000494956970215
+  },
+  "norm_gap_l1": {
+    "t0": 2.5853137969970703,
+    "tT": 2.5853137969970703
+  },
+  "maxcos_id": {
+    "t0": 0.5465048551559448,
+    "tT": 0.5465048551559448
+  },
+  "maxcos_ood": {
+    "t0": 0.38344720005989075,
+    "tT": 0.38344720005989075
+  },
+  "conf_ood": {
+    "t0": 0.6392144560813904,
+    "tT": 0.6392144560813904
+  }
+}
+[2026-06-29 15:22:15,492][HYDRA] 	#2 : method=bnadapt corruption=pixelate seed=2 device=cuda
+[2026-06-29 15:22:15,555][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:22:20,312][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:22:20,379][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-06-29 15:22:33,790][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/bnadapt_pixelate_s2
+[2026-06-29 15:22:33,790][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8950182500000001,
+    "tT": 0.8950182500000001
+  },
+  "acc": {
+    "t0": 0.8335000276565552,
+    "tT": 0.8335000276565552
+  },
+  "fpr": {
+    "t0": 0.3615,
+    "tT": 0.3615
+  },
+  "oscr": {
+    "t0": 0.7715528749999999,
+    "tT": 0.7715528749999999
+  },
+  "norm_gap_l2": {
+    "t0": 1.1968703269958496,
+    "tT": 1.1968703269958496
+  },
+  "norm_gap_l1": {
+    "t0": 2.982685089111328,
+    "tT": 2.982685089111328
+  },
+  "maxcos_id": {
+    "t0": 0.55492103099823,
+    "tT": 0.55492103099823
+  },
+  "maxcos_ood": {
+    "t0": 0.3774874210357666,
+    "tT": 0.3774874210357666
+  },
+  "conf_ood": {
+    "t0": 0.6240004897117615,
+    "tT": 0.6240004897117615
+  }
+}
+[2026-06-29 15:22:33,808][HYDRA] 	#3 : method=nova corruption=pixelate seed=0 device=cuda
+[2026-06-29 15:22:33,872][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:22:34,147][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:22:34,272][__main__][INFO] - Method=nova (frozen=False)
+[2026-06-29 15:23:02,385][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/nova_pixelate_s0
+[2026-06-29 15:23:02,385][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8884697500000001,
+    "tT": 0.952381
+  },
+  "acc": {
+    "t0": 0.8320000171661377,
+    "tT": 0.8565000295639038
+  },
+  "fpr": {
+    "t0": 0.399,
+    "tT": 0.2315
+  },
+  "oscr": {
+    "t0": 0.7669555,
+    "tT": 0.8317693749999999
+  },
+  "norm_gap_l2": {
+    "t0": 1.131765365600586,
+    "tT": 4.054883003234863
+  },
+  "norm_gap_l1": {
+    "t0": 2.637256622314453,
+    "tT": 21.804866790771484
+  },
+  "maxcos_id": {
+    "t0": 0.5538723468780518,
+    "tT": 0.5998138785362244
+  },
+  "maxcos_ood": {
+    "t0": 0.3786497414112091,
+    "tT": 0.6022464632987976
+  },
+  "conf_ood": {
+    "t0": 0.6327183842658997,
+    "tT": 0.6582043766975403
+  }
+}
+[2026-06-29 15:23:02,403][HYDRA] 	#4 : method=nova corruption=pixelate seed=1 device=cuda
+[2026-06-29 15:23:02,466][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:23:02,784][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:23:02,861][__main__][INFO] - Method=nova (frozen=False)
+[2026-06-29 15:23:26,339][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/nova_pixelate_s1
+[2026-06-29 15:23:26,339][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8739215,
+    "tT": 0.9636560000000001
+  },
+  "acc": {
+    "t0": 0.8095000386238098,
+    "tT": 0.8490000367164612
+  },
+  "fpr": {
+    "t0": 0.4645,
+    "tT": 0.1935
+  },
+  "oscr": {
+    "t0": 0.73949625,
+    "tT": 0.831385375
+  },
+  "norm_gap_l2": {
+    "t0": 1.100008487701416,
+    "tT": 4.3627729415893555
+  },
+  "norm_gap_l1": {
+    "t0": 2.5851268768310547,
+    "tT": 23.375099182128906
+  },
+  "maxcos_id": {
+    "t0": 0.5465012788772583,
+    "tT": 0.5982523560523987
+  },
+  "maxcos_ood": {
+    "t0": 0.38345569372177124,
+    "tT": 0.5645522475242615
+  },
+  "conf_ood": {
+    "t0": 0.6392214298248291,
+    "tT": 0.5853390693664551
+  }
+}
+[2026-06-29 15:23:26,358][HYDRA] 	#5 : method=nova corruption=pixelate seed=2 device=cuda
+[2026-06-29 15:23:26,425][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:23:26,708][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:23:26,784][__main__][INFO] - Method=nova (frozen=False)
+[2026-06-29 15:23:49,998][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/nova_pixelate_s2
+[2026-06-29 15:23:49,998][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.895000375,
+    "tT": 0.969872
+  },
+  "acc": {
+    "t0": 0.8330000638961792,
+    "tT": 0.8650000691413879
+  },
+  "fpr": {
+    "t0": 0.362,
+    "tT": 0.166
+  },
+  "oscr": {
+    "t0": 0.771098625,
+    "tT": 0.84861575
+  },
+  "norm_gap_l2": {
+    "t0": 1.1968741416931152,
+    "tT": 4.392064571380615
+  },
+  "norm_gap_l1": {
+    "t0": 2.98248291015625,
+    "tT": 23.469053268432617
+  },
+  "maxcos_id": {
+    "t0": 0.5549203753471375,
+    "tT": 0.6052032709121704
+  },
+  "maxcos_ood": {
+    "t0": 0.37750154733657837,
+    "tT": 0.5767278671264648
+  },
+  "conf_ood": {
+    "t0": 0.6240666508674622,
+    "tT": 0.5955389738082886
+  }
+}
+[2026-06-29 15:24:05,765][HYDRA] Launching 3 jobs locally
+[2026-06-29 15:24:05,765][HYDRA] 	#0 : method=tent corruption=pixelate seed=0 device=cuda method.marginal_lambda=0.0 method.warmup_K=10
+[2026-06-29 15:24:05,827][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:24:06,136][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:24:06,336][__main__][INFO] - Method=tent (frozen=False)
+[2026-06-29 15:24:24,934][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/tent_pixelate_s0
+[2026-06-29 15:24:24,934][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8884697500000001,
+    "tT": 0.6059025
+  },
+  "acc": {
+    "t0": 0.8320000171661377,
+    "tT": 0.8415000438690186
+  },
+  "fpr": {
+    "t0": 0.399,
+    "tT": 0.837
+  },
+  "oscr": {
+    "t0": 0.7669555,
+    "tT": 0.5601375
+  },
+  "norm_gap_l2": {
+    "t0": 1.131765365600586,
+    "tT": 0.7096786499023438
+  },
+  "norm_gap_l1": {
+    "t0": 2.637256622314453,
+    "tT": 3.090169906616211
+  },
+  "maxcos_id": {
+    "t0": 0.5538723468780518,
+    "tT": 0.580561637878418
+  },
+  "maxcos_ood": {
+    "t0": 0.3786497414112091,
+    "tT": 0.6144750714302063
+  },
+  "conf_ood": {
+    "t0": 0.6327183842658997,
+    "tT": 0.9467177987098694
+  }
+}
+[2026-06-29 15:24:24,952][HYDRA] 	#1 : method=tent corruption=pixelate seed=1 device=cuda method.marginal_lambda=0.0 method.warmup_K=10
+[2026-06-29 15:24:25,018][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:24:25,305][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:24:25,372][__main__][INFO] - Method=tent (frozen=False)
+[2026-06-29 15:24:43,615][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/tent_pixelate_s1
+[2026-06-29 15:24:43,615][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8739215,
+    "tT": 0.54954225
+  },
+  "acc": {
+    "t0": 0.8095000386238098,
+    "tT": 0.8355000615119934
+  },
+  "fpr": {
+    "t0": 0.4645,
+    "tT": 0.952
+  },
+  "oscr": {
+    "t0": 0.73949625,
+    "tT": 0.5073645
+  },
+  "norm_gap_l2": {
+    "t0": 1.100008487701416,
+    "tT": 0.41873884201049805
+  },
+  "norm_gap_l1": {
+    "t0": 2.5851268768310547,
+    "tT": 1.1206779479980469
+  },
+  "maxcos_id": {
+    "t0": 0.5465012788772583,
+    "tT": 0.5821511745452881
+  },
+  "maxcos_ood": {
+    "t0": 0.38345569372177124,
+    "tT": 0.6165943741798401
+  },
+  "conf_ood": {
+    "t0": 0.6392214298248291,
+    "tT": 0.944415271282196
+  }
+}
+[2026-06-29 15:24:43,632][HYDRA] 	#2 : method=tent corruption=pixelate seed=2 device=cuda method.marginal_lambda=0.0 method.warmup_K=10
+[2026-06-29 15:24:43,696][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:24:43,971][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:24:44,037][__main__][INFO] - Method=tent (frozen=False)
+[2026-06-29 15:25:02,277][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/tent_pixelate_s2
+[2026-06-29 15:25:02,277][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.895000375,
+    "tT": 0.61325625
+  },
+  "acc": {
+    "t0": 0.8330000638961792,
+    "tT": 0.8405000567436218
+  },
+  "fpr": {
+    "t0": 0.362,
+    "tT": 0.918
+  },
+  "oscr": {
+    "t0": 0.771098625,
+    "tT": 0.566007625
+  },
+  "norm_gap_l2": {
+    "t0": 1.1968741416931152,
+    "tT": 0.6548185348510742
+  },
+  "norm_gap_l1": {
+    "t0": 2.98248291015625,
+    "tT": 2.296550750732422
+  },
+  "maxcos_id": {
+    "t0": 0.5549203753471375,
+    "tT": 0.5899668335914612
+  },
+  "maxcos_ood": {
+    "t0": 0.37750154733657837,
+    "tT": 0.6193834543228149
+  },
+  "conf_ood": {
+    "t0": 0.6240666508674622,
+    "tT": 0.9480337500572205
+  }
+}
+Could not override 'method.reliability_gate'.
+To append to your config use +method.reliability_gate=false
+Key 'reliability_gate' is not in struct
+    full_key: method.reliability_gate
+    object_type=dict
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

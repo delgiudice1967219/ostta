@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=impulse_noise
+- seed=0
+- device=cuda

@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=fog
+- seed=2
+- device=cuda

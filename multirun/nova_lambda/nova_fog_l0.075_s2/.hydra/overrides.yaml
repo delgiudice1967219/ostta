@@ -1,0 +1,5 @@
+- method=nova
+- corruption=fog
+- seed=2
+- device=cuda
+- method.lam=0.075

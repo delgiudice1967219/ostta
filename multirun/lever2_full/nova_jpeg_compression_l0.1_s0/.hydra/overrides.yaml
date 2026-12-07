@@ -1,0 +1,5 @@
+- method=nova
+- method.lam=0.1
+- corruption=jpeg_compression
+- seed=0
+- device=cuda

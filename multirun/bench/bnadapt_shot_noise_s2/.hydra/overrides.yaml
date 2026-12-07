@@ -1,0 +1,4 @@
+- method=bnadapt
+- corruption=shot_noise
+- seed=2
+- device=cuda

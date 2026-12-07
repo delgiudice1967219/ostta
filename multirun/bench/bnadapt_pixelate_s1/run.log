@@ -1,0 +1,71 @@
+[2026-06-29 15:21:54,919][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: pixelate
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:22:00,755][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:22:00,824][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-06-29 15:22:15,474][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/bnadapt_pixelate_s1
+[2026-06-29 15:22:15,475][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.87393275,
+    "tT": 0.87393275
+  },
+  "acc": {
+    "t0": 0.8095000386238098,
+    "tT": 0.8095000386238098
+  },
+  "fpr": {
+    "t0": 0.4665,
+    "tT": 0.4665
+  },
+  "oscr": {
+    "t0": 0.739498375,
+    "tT": 0.739498375
+  },
+  "norm_gap_l2": {
+    "t0": 1.1000494956970215,
+    "tT": 1.1000494956970215
+  },
+  "norm_gap_l1": {
+    "t0": 2.5853137969970703,
+    "tT": 2.5853137969970703
+  },
+  "maxcos_id": {
+    "t0": 0.5465048551559448,
+    "tT": 0.5465048551559448
+  },
+  "maxcos_ood": {
+    "t0": 0.38344720005989075,
+    "tT": 0.38344720005989075
+  },
+  "conf_ood": {
+    "t0": 0.6392144560813904,
+    "tT": 0.6392144560813904
+  }
+}

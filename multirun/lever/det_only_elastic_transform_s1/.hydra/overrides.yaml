@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=elastic_transform
+- seed=1
+- device=cuda

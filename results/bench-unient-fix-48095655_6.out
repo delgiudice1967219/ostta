@@ -1,0 +1,445 @@
+[2026-06-29 17:27:42,585][HYDRA] Launching 6 jobs locally
+[2026-06-29 17:27:42,586][HYDRA] 	#0 : method=unient corruption=zoom_blur seed=0 device=cuda ++method.reliability_gate=False
+[2026-06-29 17:27:42,650][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 17:27:43,729][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 17:27:45,976][__main__][INFO] - Method=unient (frozen=False)
+[2026-06-29 17:28:33,744][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/unient_zoom_blur_s0
+[2026-06-29 17:28:33,744][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.82239525,
+    "tT": 0.89488
+  },
+  "acc": {
+    "t0": 0.8960000276565552,
+    "tT": 0.905500054359436
+  },
+  "fpr": {
+    "t0": 0.5445,
+    "tT": 0.371
+  },
+  "oscr": {
+    "t0": 0.7722396249999999,
+    "tT": 0.8355625
+  },
+  "norm_gap_l2": {
+    "t0": 0.5138092041015625,
+    "tT": 1.5117707252502441
+  },
+  "norm_gap_l1": {
+    "t0": -1.363861083984375,
+    "tT": 4.124259948730469
+  },
+  "maxcos_id": {
+    "t0": 0.5890156626701355,
+    "tT": 0.6066451668739319
+  },
+  "maxcos_ood": {
+    "t0": 0.4261868894100189,
+    "tT": 0.42055368423461914
+  },
+  "conf_ood": {
+    "t0": 0.6955856084823608,
+    "tT": 0.679642915725708
+  }
+}
+[2026-06-29 17:28:33,765][HYDRA] 	#1 : method=unient corruption=zoom_blur seed=1 device=cuda ++method.reliability_gate=False
+[2026-06-29 17:28:33,832][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 17:28:34,396][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 17:28:34,473][__main__][INFO] - Method=unient (frozen=False)
+[2026-06-29 17:28:54,224][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/unient_zoom_blur_s1
+[2026-06-29 17:28:54,224][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8196304999999999,
+    "tT": 0.8910045000000001
+  },
+  "acc": {
+    "t0": 0.8735000491142273,
+    "tT": 0.8815000653266907
+  },
+  "fpr": {
+    "t0": 0.5505,
+    "tT": 0.3795
+  },
+  "oscr": {
+    "t0": 0.755741,
+    "tT": 0.81475025
+  },
+  "norm_gap_l2": {
+    "t0": 0.4964866638183594,
+    "tT": 1.506518840789795
+  },
+  "norm_gap_l1": {
+    "t0": -1.4560184478759766,
+    "tT": 4.082807540893555
+  },
+  "maxcos_id": {
+    "t0": 0.5873991250991821,
+    "tT": 0.6044216752052307
+  },
+  "maxcos_ood": {
+    "t0": 0.4255809485912323,
+    "tT": 0.42391520738601685
+  },
+  "conf_ood": {
+    "t0": 0.6923314332962036,
+    "tT": 0.6815172433853149
+  }
+}
+[2026-06-29 17:28:54,247][HYDRA] 	#2 : method=unient corruption=zoom_blur seed=2 device=cuda ++method.reliability_gate=False
+[2026-06-29 17:28:54,311][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 17:28:54,814][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 17:28:54,893][__main__][INFO] - Method=unient (frozen=False)
+[2026-06-29 17:29:14,961][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/unient_zoom_blur_s2
+[2026-06-29 17:29:14,961][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8385573749999999,
+    "tT": 0.9101997500000001
+  },
+  "acc": {
+    "t0": 0.8895000219345093,
+    "tT": 0.8960000276565552
+  },
+  "fpr": {
+    "t0": 0.523,
+    "tT": 0.3185
+  },
+  "oscr": {
+    "t0": 0.7784528749999999,
+    "tT": 0.838666375
+  },
+  "norm_gap_l2": {
+    "t0": 0.5908646583557129,
+    "tT": 1.5808935165405273
+  },
+  "norm_gap_l1": {
+    "t0": -1.0377082824707031,
+    "tT": 4.22576904296875
+  },
+  "maxcos_id": {
+    "t0": 0.5930196642875671,
+    "tT": 0.614766001701355
+  },
+  "maxcos_ood": {
+    "t0": 0.4223049581050873,
+    "tT": 0.4118311405181885
+  },
+  "conf_ood": {
+    "t0": 0.6845105290412903,
+    "tT": 0.6657727360725403
+  }
+}
+[2026-06-29 17:29:14,983][HYDRA] 	#3 : method=unient_plus corruption=zoom_blur seed=0 device=cuda ++method.reliability_gate=False
+[2026-06-29 17:29:15,050][__main__][INFO] - Config:
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 17:29:15,363][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 17:29:15,440][__main__][INFO] - Method=unient_plus (frozen=False)
+[2026-06-29 17:29:35,782][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/unient_plus_zoom_blur_s0
+[2026-06-29 17:29:35,782][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.82239525,
+    "tT": 0.89595375
+  },
+  "acc": {
+    "t0": 0.8960000276565552,
+    "tT": 0.9050000309944153
+  },
+  "fpr": {
+    "t0": 0.5445,
+    "tT": 0.373
+  },
+  "oscr": {
+    "t0": 0.7722396249999999,
+    "tT": 0.83680225
+  },
+  "norm_gap_l2": {
+    "t0": 0.5138092041015625,
+    "tT": 1.4830050468444824
+  },
+  "norm_gap_l1": {
+    "t0": -1.363861083984375,
+    "tT": 3.894014358520508
+  },
+  "maxcos_id": {
+    "t0": 0.5890156626701355,
+    "tT": 0.6064553260803223
+  },
+  "maxcos_ood": {
+    "t0": 0.4261868894100189,
+    "tT": 0.4132996201515198
+  },
+  "conf_ood": {
+    "t0": 0.6955856084823608,
+    "tT": 0.6721324324607849
+  }
+}
+[2026-06-29 17:29:35,804][HYDRA] 	#4 : method=unient_plus corruption=zoom_blur seed=1 device=cuda ++method.reliability_gate=False
+[2026-06-29 17:29:35,867][__main__][INFO] - Config:
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 17:29:36,172][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 17:29:36,252][__main__][INFO] - Method=unient_plus (frozen=False)
+[2026-06-29 17:29:56,402][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/unient_plus_zoom_blur_s1
+[2026-06-29 17:29:56,402][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8196304999999999,
+    "tT": 0.894598625
+  },
+  "acc": {
+    "t0": 0.8735000491142273,
+    "tT": 0.8850000500679016
+  },
+  "fpr": {
+    "t0": 0.5505,
+    "tT": 0.3755
+  },
+  "oscr": {
+    "t0": 0.755741,
+    "tT": 0.8204986250000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.4964866638183594,
+    "tT": 1.5034708976745605
+  },
+  "norm_gap_l1": {
+    "t0": -1.4560184478759766,
+    "tT": 4.0378875732421875
+  },
+  "maxcos_id": {
+    "t0": 0.5873991250991821,
+    "tT": 0.6058839559555054
+  },
+  "maxcos_ood": {
+    "t0": 0.4255809485912323,
+    "tT": 0.4182567894458771
+  },
+  "conf_ood": {
+    "t0": 0.6923314332962036,
+    "tT": 0.6778314709663391
+  }
+}
+[2026-06-29 17:29:56,424][HYDRA] 	#5 : method=unient_plus corruption=zoom_blur seed=2 device=cuda ++method.reliability_gate=False
+[2026-06-29 17:29:56,487][__main__][INFO] - Config:
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  reliability_gate: false
+  frozen: false
+corruption: zoom_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 17:29:56,839][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 17:29:56,921][__main__][INFO] - Method=unient_plus (frozen=False)
+[2026-06-29 17:30:17,256][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/bench/unient_plus_zoom_blur_s2
+[2026-06-29 17:30:17,257][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8385573749999999,
+    "tT": 0.90690575
+  },
+  "acc": {
+    "t0": 0.8895000219345093,
+    "tT": 0.8980000615119934
+  },
+  "fpr": {
+    "t0": 0.523,
+    "tT": 0.3455
+  },
+  "oscr": {
+    "t0": 0.7784528749999999,
+    "tT": 0.83792875
+  },
+  "norm_gap_l2": {
+    "t0": 0.5908646583557129,
+    "tT": 1.512343406677246
+  },
+  "norm_gap_l1": {
+    "t0": -1.0377082824707031,
+    "tT": 3.7515716552734375
+  },
+  "maxcos_id": {
+    "t0": 0.5930196642875671,
+    "tT": 0.6155514121055603
+  },
+  "maxcos_ood": {
+    "t0": 0.4223049581050873,
+    "tT": 0.40989065170288086
+  },
+  "conf_ood": {
+    "t0": 0.6845105290412903,
+    "tT": 0.6678296327590942
+  }
+}

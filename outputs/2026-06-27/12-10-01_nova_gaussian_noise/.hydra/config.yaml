@@ -1,0 +1,21 @@
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 2
+seed: 0
+n_diag: 8
+batch_size: 200
+device: cuda
+out_dir: results/gpu_smoke_nova
+n_examples: 300

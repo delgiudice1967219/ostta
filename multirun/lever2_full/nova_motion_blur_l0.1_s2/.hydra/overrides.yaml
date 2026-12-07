@@ -1,0 +1,5 @@
+- method=nova
+- method.lam=0.1
+- corruption=motion_blur
+- seed=2
+- device=cuda

@@ -1,0 +1,4 @@
+- method=cell_det_only
+- corruption=pixelate
+- seed=0
+- device=cuda

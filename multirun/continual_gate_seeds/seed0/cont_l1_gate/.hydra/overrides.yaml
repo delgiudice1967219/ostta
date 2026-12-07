@@ -1,0 +1,3 @@
+- method=cont_l1_gate
+- device=cuda
+- seed=0

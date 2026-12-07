@@ -1,0 +1,5 @@
+- method=cell_entropy_l1
+- corruption=fog
+- seed=2
+- device=cuda
+- method.lam=0.01

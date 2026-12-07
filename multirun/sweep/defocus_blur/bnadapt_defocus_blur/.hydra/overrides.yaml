@@ -1,0 +1,3 @@
+- method=bnadapt
+- corruption=defocus_blur
+- device=cuda

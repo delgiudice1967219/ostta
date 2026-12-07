@@ -1,0 +1,7 @@
+- method=nova
+- corruption=gaussian_noise
+- device=cuda
+- T=2
+- n_examples=300
+- n_diag=8
+- out_dir=results/gpu_smoke_nova

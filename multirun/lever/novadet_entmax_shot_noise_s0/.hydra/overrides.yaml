@@ -1,0 +1,4 @@
+- method=cell_novadet_entmax
+- corruption=shot_noise
+- seed=0
+- device=cuda

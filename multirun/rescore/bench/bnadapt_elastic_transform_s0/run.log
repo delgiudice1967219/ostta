@@ -1,0 +1,85 @@
+[2026-07-06 01:26:50,046][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: elastic_transform
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: true
+dump_features: false
+
+[2026-07-06 01:26:50,359][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-07-06 01:26:51,150][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-07-06 01:27:11,441][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/bnadapt_elastic_transform_s0
+[2026-07-06 01:27:11,606][__main__][INFO] - Saved dump.npz (per-sample=True, features=False) to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/rescore/bench/bnadapt_elastic_transform_s0
+[2026-07-06 01:27:11,607][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8195804999999999,
+    "tT": 0.8195804999999999
+  },
+  "acc": {
+    "t0": 0.7820000648498535,
+    "tT": 0.7820000648498535
+  },
+  "fpr": {
+    "t0": 0.5225,
+    "tT": 0.5225
+  },
+  "oscr": {
+    "t0": 0.6866456249999999,
+    "tT": 0.6866456249999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.7292804718017578,
+    "tT": 0.7292804718017578
+  },
+  "norm_gap_l1": {
+    "t0": 1.5659351348876953,
+    "tT": 1.5659351348876953
+  },
+  "maxcos_id": {
+    "t0": 0.5456327199935913,
+    "tT": 0.5456327199935913
+  },
+  "maxcos_ood": {
+    "t0": 0.40500035881996155,
+    "tT": 0.40500035881996155
+  },
+  "conf_ood": {
+    "t0": 0.6869655251502991,
+    "tT": 0.6869655251502991
+  },
+  "srccos_ood": {
+    "t0": 0.4046282470226288,
+    "tT": 0.4046282470226288
+  },
+  "cdist_id": {
+    "t0": 2.449056386947632,
+    "tT": 2.449056386947632
+  },
+  "cdist_ood": {
+    "t0": 2.904496192932129,
+    "tT": 2.904496192932129
+  }
+}

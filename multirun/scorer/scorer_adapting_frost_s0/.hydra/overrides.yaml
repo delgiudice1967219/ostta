@@ -1,0 +1,4 @@
+- method=cell_scorer_adapting
+- corruption=frost
+- seed=0
+- device=cuda

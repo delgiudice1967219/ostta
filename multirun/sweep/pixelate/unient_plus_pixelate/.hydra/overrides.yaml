@@ -1,0 +1,3 @@
+- method=unient_plus
+- corruption=pixelate
+- device=cuda

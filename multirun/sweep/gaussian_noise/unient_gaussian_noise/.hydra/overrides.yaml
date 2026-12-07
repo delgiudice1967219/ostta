@@ -1,0 +1,3 @@
+- method=unient
+- corruption=gaussian_noise
+- device=cuda

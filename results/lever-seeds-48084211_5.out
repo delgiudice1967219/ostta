@@ -1,0 +1,439 @@
+[2026-06-29 15:28:01,827][HYDRA] Launching 6 jobs locally
+[2026-06-29 15:28:01,828][HYDRA] 	#0 : method=cell_det_only corruption=motion_blur seed=0 device=cuda
+[2026-06-29 15:28:01,899][__main__][INFO] - Config:
+method:
+  name: det_only
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.0
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:28:02,798][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:28:03,682][__main__][INFO] - Method=det_only (frozen=False)
+[2026-06-29 15:28:41,407][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever/det_only_motion_blur_s0
+[2026-06-29 15:28:41,407][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8001455,
+    "tT": 0.8106264999999999
+  },
+  "acc": {
+    "t0": 0.8655000329017639,
+    "tT": 0.8855000138282776
+  },
+  "fpr": {
+    "t0": 0.6115,
+    "tT": 0.6255
+  },
+  "oscr": {
+    "t0": 0.729128,
+    "tT": 0.7536231250000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.6127448081970215,
+    "tT": 1.0380706787109375
+  },
+  "norm_gap_l1": {
+    "t0": -0.07382011413574219,
+    "tT": 2.0213069915771484
+  },
+  "maxcos_id": {
+    "t0": 0.5679860711097717,
+    "tT": 0.6064962148666382
+  },
+  "maxcos_ood": {
+    "t0": 0.431356281042099,
+    "tT": 0.5248322486877441
+  },
+  "conf_ood": {
+    "t0": 0.6984188556671143,
+    "tT": 0.822095513343811
+  }
+}
+[2026-06-29 15:28:41,422][HYDRA] 	#1 : method=cell_det_only corruption=motion_blur seed=1 device=cuda
+[2026-06-29 15:28:41,486][__main__][INFO] - Config:
+method:
+  name: det_only
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.0
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:28:41,907][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:28:41,986][__main__][INFO] - Method=det_only (frozen=False)
+[2026-06-29 15:29:05,777][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever/det_only_motion_blur_s1
+[2026-06-29 15:29:05,777][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.78225425,
+    "tT": 0.8116140000000001
+  },
+  "acc": {
+    "t0": 0.8370000123977661,
+    "tT": 0.8685000538825989
+  },
+  "fpr": {
+    "t0": 0.637,
+    "tT": 0.596
+  },
+  "oscr": {
+    "t0": 0.698585375,
+    "tT": 0.7430414999999999
+  },
+  "norm_gap_l2": {
+    "t0": 0.552215576171875,
+    "tT": 0.9187040328979492
+  },
+  "norm_gap_l1": {
+    "t0": -0.3733100891113281,
+    "tT": 1.1746025085449219
+  },
+  "maxcos_id": {
+    "t0": 0.5626333355903625,
+    "tT": 0.6096901893615723
+  },
+  "maxcos_ood": {
+    "t0": 0.4340324401855469,
+    "tT": 0.5046266317367554
+  },
+  "conf_ood": {
+    "t0": 0.7041527628898621,
+    "tT": 0.8098470568656921
+  }
+}
+[2026-06-29 15:29:05,793][HYDRA] 	#2 : method=cell_det_only corruption=motion_blur seed=2 device=cuda
+[2026-06-29 15:29:05,856][__main__][INFO] - Config:
+method:
+  name: det_only
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.0
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:29:06,238][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:29:06,315][__main__][INFO] - Method=det_only (frozen=False)
+[2026-06-29 15:29:29,867][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever/det_only_motion_blur_s2
+[2026-06-29 15:29:29,867][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.809779625,
+    "tT": 0.82943775
+  },
+  "acc": {
+    "t0": 0.8660000562667847,
+    "tT": 0.8865000605583191
+  },
+  "fpr": {
+    "t0": 0.6165,
+    "tT": 0.5895
+  },
+  "oscr": {
+    "t0": 0.736589625,
+    "tT": 0.769995125
+  },
+  "norm_gap_l2": {
+    "t0": 0.6651573181152344,
+    "tT": 1.0941624641418457
+  },
+  "norm_gap_l1": {
+    "t0": 0.17209434509277344,
+    "tT": 2.0923728942871094
+  },
+  "maxcos_id": {
+    "t0": 0.5681595802307129,
+    "tT": 0.6121130585670471
+  },
+  "maxcos_ood": {
+    "t0": 0.4276942014694214,
+    "tT": 0.5097640752792358
+  },
+  "conf_ood": {
+    "t0": 0.6924253106117249,
+    "tT": 0.8053532242774963
+  }
+}
+[2026-06-29 15:29:29,884][HYDRA] 	#3 : method=cell_novadet_entmax corruption=motion_blur seed=0 device=cuda
+[2026-06-29 15:29:29,951][__main__][INFO] - Config:
+method:
+  name: novadet_entmax
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:29:30,231][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:29:30,311][__main__][INFO] - Method=novadet_entmax (frozen=False)
+[2026-06-29 15:29:53,801][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever/novadet_entmax_motion_blur_s0
+[2026-06-29 15:29:53,801][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8001455,
+    "tT": 0.86607175
+  },
+  "acc": {
+    "t0": 0.8655000329017639,
+    "tT": 0.8785000443458557
+  },
+  "fpr": {
+    "t0": 0.6115,
+    "tT": 0.512
+  },
+  "oscr": {
+    "t0": 0.729128,
+    "tT": 0.7903188750000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.6127448081970215,
+    "tT": 1.4983644485473633
+  },
+  "norm_gap_l1": {
+    "t0": -0.07382011413574219,
+    "tT": 4.4724578857421875
+  },
+  "maxcos_id": {
+    "t0": 0.5679860711097717,
+    "tT": 0.6001086831092834
+  },
+  "maxcos_ood": {
+    "t0": 0.431356281042099,
+    "tT": 0.4592101573944092
+  },
+  "conf_ood": {
+    "t0": 0.6984188556671143,
+    "tT": 0.7258433699607849
+  }
+}
+[2026-06-29 15:29:53,819][HYDRA] 	#4 : method=cell_novadet_entmax corruption=motion_blur seed=1 device=cuda
+[2026-06-29 15:29:53,881][__main__][INFO] - Config:
+method:
+  name: novadet_entmax
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 1
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:29:54,162][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:29:54,241][__main__][INFO] - Method=novadet_entmax (frozen=False)
+[2026-06-29 15:30:17,734][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever/novadet_entmax_motion_blur_s1
+[2026-06-29 15:30:17,735][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.78225425,
+    "tT": 0.86175275
+  },
+  "acc": {
+    "t0": 0.8370000123977661,
+    "tT": 0.8525000214576721
+  },
+  "fpr": {
+    "t0": 0.637,
+    "tT": 0.4985
+  },
+  "oscr": {
+    "t0": 0.698585375,
+    "tT": 0.76742675
+  },
+  "norm_gap_l2": {
+    "t0": 0.552215576171875,
+    "tT": 1.4839744567871094
+  },
+  "norm_gap_l1": {
+    "t0": -0.3733100891113281,
+    "tT": 4.337612152099609
+  },
+  "maxcos_id": {
+    "t0": 0.5626333355903625,
+    "tT": 0.593653678894043
+  },
+  "maxcos_ood": {
+    "t0": 0.4340324401855469,
+    "tT": 0.4498797357082367
+  },
+  "conf_ood": {
+    "t0": 0.7041527628898621,
+    "tT": 0.7218329906463623
+  }
+}
+[2026-06-29 15:30:17,753][HYDRA] 	#5 : method=cell_novadet_entmax corruption=motion_blur seed=2 device=cuda
+[2026-06-29 15:30:17,821][__main__][INFO] - Config:
+method:
+  name: novadet_entmax
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.0
+  warmup_K: 10
+  frozen: false
+corruption: motion_blur
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 2
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+alpha: 0.5
+dump_per_sample: false
+
+[2026-06-29 15:30:18,101][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-29 15:30:18,181][__main__][INFO] - Method=novadet_entmax (frozen=False)
+[2026-06-29 15:30:41,713][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/lever/novadet_entmax_motion_blur_s2
+[2026-06-29 15:30:41,713][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.809779625,
+    "tT": 0.87709525
+  },
+  "acc": {
+    "t0": 0.8660000562667847,
+    "tT": 0.8845000267028809
+  },
+  "fpr": {
+    "t0": 0.6165,
+    "tT": 0.461
+  },
+  "oscr": {
+    "t0": 0.736589625,
+    "tT": 0.8029837500000001
+  },
+  "norm_gap_l2": {
+    "t0": 0.6651573181152344,
+    "tT": 1.6097688674926758
+  },
+  "norm_gap_l1": {
+    "t0": 0.17209434509277344,
+    "tT": 5.072013854980469
+  },
+  "maxcos_id": {
+    "t0": 0.5681595802307129,
+    "tT": 0.600878894329071
+  },
+  "maxcos_ood": {
+    "t0": 0.4276942014694214,
+    "tT": 0.4488009214401245
+  },
+  "conf_ood": {
+    "t0": 0.6924253106117249,
+    "tT": 0.7123351693153381
+  }
+}

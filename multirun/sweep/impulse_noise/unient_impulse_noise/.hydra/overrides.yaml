@@ -1,0 +1,3 @@
+- method=unient
+- corruption=impulse_noise
+- device=cuda

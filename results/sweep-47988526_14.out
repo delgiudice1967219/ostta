@@ -1,0 +1,314 @@
+array task 14 -> corruption jpeg_compression
+[2026-06-28 10:07:02,945][HYDRA] Launching 5 jobs locally
+[2026-06-28 10:07:02,945][HYDRA] 	#0 : method=bnadapt corruption=jpeg_compression device=cuda
+[2026-06-28 10:07:03,025][__main__][INFO] - Config:
+method:
+  name: bnadapt
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: true
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:07:12,219][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 10:07:12,859][__main__][INFO] - Method=bnadapt (frozen=True)
+[2026-06-28 10:07:36,811][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/sweep/jpeg_compression/bnadapt_jpeg_compression
+[2026-06-28 10:07:36,811][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.82613425,
+    "tT": 0.82613425
+  },
+  "acc": {
+    "t0": 0.7925000190734863,
+    "tT": 0.7925000190734863
+  },
+  "norm_gap_l2": {
+    "t0": 0.579559326171875,
+    "tT": 0.579559326171875
+  },
+  "norm_gap_l1": {
+    "t0": -0.41403770446777344,
+    "tT": -0.41403770446777344
+  },
+  "maxcos_id": {
+    "t0": 0.5499817728996277,
+    "tT": 0.5499817728996277
+  },
+  "maxcos_ood": {
+    "t0": 0.4069255292415619,
+    "tT": 0.4069255292415619
+  },
+  "conf_ood": {
+    "t0": 0.6707958579063416,
+    "tT": 0.6707958579063416
+  }
+}
+[2026-06-28 10:07:36,827][HYDRA] 	#1 : method=tent corruption=jpeg_compression device=cuda
+[2026-06-28 10:07:36,890][__main__][INFO] - Config:
+method:
+  name: tent
+  score: null
+  gmm_fit: none
+  ood_op: none
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:07:37,205][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 10:07:37,277][__main__][INFO] - Method=tent (frozen=False)
+[2026-06-28 10:07:57,546][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/sweep/jpeg_compression/tent_jpeg_compression
+[2026-06-28 10:07:57,547][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8261942499999999,
+    "tT": 0.62308975
+  },
+  "acc": {
+    "t0": 0.7925000190734863,
+    "tT": 0.8145000338554382
+  },
+  "norm_gap_l2": {
+    "t0": 0.5796356201171875,
+    "tT": 0.509981632232666
+  },
+  "norm_gap_l1": {
+    "t0": -0.4138469696044922,
+    "tT": 1.740875244140625
+  },
+  "maxcos_id": {
+    "t0": 0.5499873757362366,
+    "tT": 0.5781683921813965
+  },
+  "maxcos_ood": {
+    "t0": 0.40691205859184265,
+    "tT": 0.5863490700721741
+  },
+  "conf_ood": {
+    "t0": 0.670793354511261,
+    "tT": 0.9042164087295532
+  }
+}
+[2026-06-28 10:07:57,566][HYDRA] 	#2 : method=nova corruption=jpeg_compression device=cuda
+[2026-06-28 10:07:57,632][__main__][INFO] - Config:
+method:
+  name: nova
+  score: maxcos
+  gmm_fit: pooled
+  ood_op: l1_norm
+  label: soft
+  lr: 0.001
+  lam: 0.03
+  warmup_K: 10
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:07:57,930][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 10:07:58,012][__main__][INFO] - Method=nova (frozen=False)
+[2026-06-28 10:08:18,328][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/sweep/jpeg_compression/nova_jpeg_compression
+[2026-06-28 10:08:18,328][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8261942499999999,
+    "tT": 0.9200955
+  },
+  "acc": {
+    "t0": 0.7925000190734863,
+    "tT": 0.8160000443458557
+  },
+  "norm_gap_l2": {
+    "t0": 0.5796356201171875,
+    "tT": 2.661905288696289
+  },
+  "norm_gap_l1": {
+    "t0": -0.4138469696044922,
+    "tT": 12.64607048034668
+  },
+  "maxcos_id": {
+    "t0": 0.5499873757362366,
+    "tT": 0.5970414280891418
+  },
+  "maxcos_ood": {
+    "t0": 0.40691205859184265,
+    "tT": 0.5623971223831177
+  },
+  "conf_ood": {
+    "t0": 0.670793354511261,
+    "tT": 0.7252902984619141
+  }
+}
+[2026-06-28 10:08:18,348][HYDRA] 	#3 : method=unient corruption=jpeg_compression device=cuda
+[2026-06-28 10:08:18,412][__main__][INFO] - Config:
+method:
+  name: unient
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: hard
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:08:18,719][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 10:08:18,803][__main__][INFO] - Method=unient (frozen=False)
+[2026-06-28 10:08:34,916][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/sweep/jpeg_compression/unient_jpeg_compression
+[2026-06-28 10:08:34,917][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8261942499999999,
+    "tT": 0.8990842500000001
+  },
+  "acc": {
+    "t0": 0.7925000190734863,
+    "tT": 0.8130000233650208
+  },
+  "norm_gap_l2": {
+    "t0": 0.5796356201171875,
+    "tT": 1.4973750114440918
+  },
+  "norm_gap_l1": {
+    "t0": -0.4138469696044922,
+    "tT": 4.6392059326171875
+  },
+  "maxcos_id": {
+    "t0": 0.5499873757362366,
+    "tT": 0.5779409408569336
+  },
+  "maxcos_ood": {
+    "t0": 0.40691205859184265,
+    "tT": 0.4279477596282959
+  },
+  "conf_ood": {
+    "t0": 0.670793354511261,
+    "tT": 0.701103687286377
+  }
+}
+[2026-06-28 10:08:34,934][HYDRA] 	#4 : method=unient_plus corruption=jpeg_compression device=cuda
+[2026-06-28 10:08:34,997][__main__][INFO] - Config:
+method:
+  name: unient_plus
+  score: maxcos
+  gmm_fit: perbatch
+  ood_op: entropy_max
+  label: soft
+  lr: 0.001
+  lam: 0.2
+  marginal_lambda: 0.2
+  warmup_K: 0
+  frozen: false
+corruption: jpeg_compression
+severity: 5
+ood_source: svhn_c
+'N': 200
+T: 80
+seed: 0
+n_diag: 2000
+batch_size: 200
+device: cuda
+out_dir: null
+n_examples: 10000
+n_ood_examples: null
+
+[2026-06-28 10:08:35,293][__main__][INFO] - Loaded csID=10000, csOOD=26032
+[2026-06-28 10:08:35,373][__main__][INFO] - Method=unient_plus (frozen=False)
+[2026-06-28 10:08:51,489][__main__][INFO] - Saved timetrack.npz + summary.json to /leonardo_work/IscrC_AIM/open-set-tta-dlai/multirun/sweep/jpeg_compression/unient_plus_jpeg_compression
+[2026-06-28 10:08:51,489][__main__][INFO] - Summary:
+{
+  "n_points": 81,
+  "t0": 0,
+  "tT": 80,
+  "auroc": {
+    "t0": 0.8261942499999999,
+    "tT": 0.89779325
+  },
+  "acc": {
+    "t0": 0.7925000190734863,
+    "tT": 0.8110000491142273
+  },
+  "norm_gap_l2": {
+    "t0": 0.5796356201171875,
+    "tT": 1.4149041175842285
+  },
+  "norm_gap_l1": {
+    "t0": -0.4138469696044922,
+    "tT": 4.018587112426758
+  },
+  "maxcos_id": {
+    "t0": 0.5499873757362366,
+    "tT": 0.5797156691551208
+  },
+  "maxcos_ood": {
+    "t0": 0.40691205859184265,
+    "tT": 0.420777291059494
+  },
+  "conf_ood": {
+    "t0": 0.670793354511261,
+    "tT": 0.6965383887290955
+  }
+}

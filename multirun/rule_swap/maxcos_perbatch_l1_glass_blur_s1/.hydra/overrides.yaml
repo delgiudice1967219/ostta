@@ -1,0 +1,4 @@
+- method=cell_maxcos_perbatch_l1
+- corruption=glass_blur
+- seed=1
+- device=cuda

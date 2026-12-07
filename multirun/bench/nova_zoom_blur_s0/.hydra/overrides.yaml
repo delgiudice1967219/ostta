@@ -1,0 +1,4 @@
+- method=nova
+- corruption=zoom_blur
+- seed=0
+- device=cuda

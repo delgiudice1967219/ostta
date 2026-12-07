@@ -1,0 +1,5 @@
+- method=unient_plus
+- method.reliability_gate=False
+- corruption=shot_noise
+- seed=0
+- device=cuda

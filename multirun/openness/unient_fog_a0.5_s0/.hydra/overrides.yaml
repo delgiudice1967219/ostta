@@ -1,0 +1,6 @@
+- method=unient
+- corruption=fog
+- alpha=0.5
+- seed=0
+- device=cuda
+- ++method.reliability_gate=False

@@ -1,0 +1,4 @@
+- method=nova
+- corruption=impulse_noise
+- seed=0
+- device=cuda

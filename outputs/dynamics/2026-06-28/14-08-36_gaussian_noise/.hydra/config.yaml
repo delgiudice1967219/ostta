@@ -1,0 +1,12 @@
+corruption: gaussian_noise
+severity: 5
+ood_source: svhn_c
+'N': 40
+T: 4
+seed: 0
+n_diag: 120
+n_examples: 400
+n_ood_examples: 400
+batch_size: 80
+device: cpu
+out_dir: /leonardo_scratch/large/userexternal/xdelgiud/tmp/claude-131679/-leonardo-work-IscrC-AIM-open-set-tta-dlai/12a2d38c-00e8-42d2-9b7f-1307b8062a2a/scratchpad/dyn_smoke
